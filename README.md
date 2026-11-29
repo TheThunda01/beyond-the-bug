@@ -1,20 +1,19 @@
 # Beyond the Bug
 
-A Quarto book about antimicrobial resistance surveillance and the evidence behind it. The book is being developed to bring together the *Beyond the Bug* APE and ILE manuscripts, with reproducible Python figures.
+[Read the first chapter](https://thethunda01.github.io/beyond-the-bug/chapters/reporting.html) · [Open the GitHub reading copy](chapters/reporting.md)
 
-The [first chapter](chapters/reporting.qmd) follows two published WHO counts from their source to a figure and asks what a change in participation can tell us.
+In 2016, 25 countries reported to the World Health Organization’s antimicrobial resistance surveillance system. By 2023, 104 countries reported. What can that change tell us about the resistance estimates drawn from those reports?
 
-![Countries reporting to WHO GLASS in 2016 and 2023](figures/glass-participation.svg)
+The first chapter traces the two observations from WHO’s publication to a reproducible figure. This is a preview of Brandon Huynh’s *Beyond the Bug* book. The Applied Learning Experience and Integrative Learning Experience manuscripts are planned for a later edition.
 
-## Read the rendered book
+![Countries reporting to WHO GLASS. Horizontal bars show 25 in 2016 and 104 in 2023.](figures/glass-participation.svg)
 
-Open a successful run under [Render the book](https://github.com/TheThunda01/beyond-the-bug/actions/workflows/render-book.yml). Sign in to GitHub to download the `beyond-the-bug-html` artifact from the run summary. Extract the ZIP, then open `index.html`. The figures and CSV are included.
+[Two observations in CSV format](data/glass-participation.csv) · [Source and attribution](data/README.md) · [Figure script](scripts/participation_figure.py)
 
-## Build the example locally
+## Build the book
 
-1. Compare the [two observations](data/glass-participation.csv) with the [source note](data/README.md).
-2. Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/).
-3. From the repository root, run `quarto render`. The pre-render script redraws the figure from the CSV using Python’s standard library.
-4. Open `_book/index.html`, or run `quarto preview` to read while editing.
+Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). From the repository root, run `quarto render`. Quarto redraws the figure from the CSV before rendering. Open `_book/index.html` or run `quarto preview` to read the built edition locally.
 
-To redraw the figure alone, run `python3 scripts/participation_figure.py`.
+To redraw just the figure, run `python3 scripts/participation_figure.py`.
+
+To publish a new edition from a checked-out copy of `main`, run `quarto publish gh-pages`. GitHub Pages serves the rendered files from the `gh-pages` branch.
