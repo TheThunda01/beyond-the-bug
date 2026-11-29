@@ -1,6 +1,6 @@
 # Beyond the Bug
 
-[Read the first chapter on GitHub](chapters/reporting.md)
+[Read the first chapter](https://thethunda01.github.io/beyond-the-bug/chapters/reporting.html) · [Open the GitHub reading copy](chapters/reporting.md)
 
 In 2016, 25 countries reported to the World Health Organization’s antimicrobial resistance surveillance system. By 2023, 104 countries reported. What can that change tell us about the resistance estimates drawn from those reports?
 
@@ -15,3 +15,5 @@ The first chapter traces the two observations from WHO’s publication to a repr
 Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). From the repository root, run `quarto render`. Quarto redraws the figure from the CSV before rendering. Open `_book/index.html` or run `quarto preview` to read the built edition locally.
 
 To redraw just the figure, run `python3 scripts/participation_figure.py`.
+
+To publish a new edition from a checked-out copy of `main`, run `quarto publish gh-pages`. GitHub Pages serves the rendered files from the `gh-pages` branch.
