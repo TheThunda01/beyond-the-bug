@@ -2,7 +2,7 @@
 
 In 2016, 25 countries reported to the World Health Organization’s Global Antimicrobial Resistance and Use Surveillance System (GLASS). By 2023, 104 countries contributed. Before comparing resistance figures across those years, consider who had the opportunity to appear in each figure.
 
-![Countries reporting to WHO GLASS. Horizontal bars show 25 in 2016 and 104 in 2023.](../figures/glass-participation.svg){#fig-participation}
+![Countries reporting to WHO GLASS. Horizontal bars show 25 in 2016 and 104 in 2023.](../figures/glass-participation.svg)
 
 ## Read the change
 
