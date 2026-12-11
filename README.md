@@ -1,14 +1,18 @@
 # Beyond the Bug
 
+**Book preview · Chapter 1**
+
 [Read the first chapter](https://thethunda01.github.io/beyond-the-bug/chapters/reporting.html) · [Open the GitHub reading copy](chapters/reporting.md)
 
 In 2016, 25 countries reported to the World Health Organization’s antimicrobial resistance surveillance system. By 2023, 104 countries reported. What can that change tell us about the resistance estimates drawn from those reports?
 
-The first chapter traces the two observations from WHO’s publication to a reproducible figure. This is a preview of Brandon Huynh’s *Beyond the Bug* book. The Applied Learning Experience and Integrative Learning Experience manuscripts are planned for a later edition.
+In this preview of Brandon Huynh’s *Beyond the Bug*, follow the two counts from WHO’s publication to the figure below. More countries contributed reports. These counts alone cannot tell us whether resistance increased or decreased.
+
+The Applied Learning Experience and Integrative Learning Experience manuscripts are planned for a later edition.
 
 ![Countries reporting to WHO GLASS. Horizontal bars show 25 in 2016 and 104 in 2023.](figures/glass-participation.svg)
 
-[Two observations in CSV format](data/glass-participation.csv) · [Source and attribution](data/README.md) · [Figure script](scripts/participation_figure.py)
+[Two observations in CSV format](data/glass-participation.csv) · [Source and attribution](data/README.md) · [Figure script](scripts/participation_figure.py) · [Build the book](#build-the-book)
 
 ## Build the book
 
