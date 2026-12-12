@@ -12,6 +12,10 @@ def draw() -> None:
     if not rows or len({year for year, _ in rows}) != len(rows) or any(count < 0 for _, count in rows):
         raise ValueError("Expected unique years with nonnegative reporting counts")
     rows.sort()
+    # The chapter interprets precisely these two WHO observations. A data
+    # refresh needs a new source comparison before it can change the chart.
+    if rows != [(2016, 25), (2023, 104)]:
+        raise ValueError("Reporting counts differ from the two WHO endpoints cited in the chapter")
     axis_max = max(25, ((max(count for _, count in rows) + 24) // 25) * 25)
     height = 98 + 44 * len(rows)
     svg = ET.Element("svg", xmlns="http://www.w3.org/2000/svg", viewBox=f"0 0 560 {height}",

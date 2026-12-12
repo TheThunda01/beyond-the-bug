@@ -1,17 +1,30 @@
 # Who contributed to the count?
 
-In 2016, 25 countries reported to the World Health Organization’s Global Antimicrobial Resistance and Use Surveillance System (GLASS). By 2023, 104 countries contributed. Before comparing resistance figures across those years, consider who had the opportunity to appear in each figure.
+The World Health Organization (WHO) counted **25 reporting countries in 2016** and **104 in 2023** in its Global Antimicrobial Resistance and Use Surveillance System (GLASS). Both numbers describe participation. Neither tells us how many infections were resistant to an antibiotic. [WHO published the comparison on 13 October 2025.](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide)
 
-![Countries reporting to WHO GLASS. Horizontal bars show 25 in 2016 and 104 in 2023.](../figures/glass-participation.svg)
+<img src="../figures/glass-participation.svg" alt="Countries reporting to WHO GLASS increased from 25 in 2016 to 104 in 2023. Both bars start at zero.">
+
+[Download the two counts as CSV](../data/glass-participation.csv) · [Open the chart as SVG](../figures/glass-participation.svg)
 
 ## Read the change
 
-The later count includes 79 more reporting countries. That is a net difference. The totals alone cannot tell us which countries joined, which stopped reporting, or how many laboratories submitted results within each country. WHO also reports that 48% of countries supplied no data to GLASS in 2023.
+| Question | Math | Meaning |
+| --- | ---: | --- |
+| How many more countries reported? | 104 − 25 = 79 | The later count was higher by 79 countries. |
+| How large was the later count relative to the earlier one? | 104 ÷ 25 = 4.16 | The 2023 count was 4.16 times the 2016 count. |
 
-Imagine two summaries of the same surveillance program. If the second draws on a different group of laboratories, its overall result can change even when each continuing laboratory reports the same proportion as before. To investigate a change in resistance over time, a reader would need comparable testing definitions, reporting sites and numbers tested in each period.
+The increase of 79 is a **net change**. To count countries that began reporting between those years, we would need the membership lists. Some countries in the first list could be absent from the second. The two totals also leave the intervening years open.
+
+## Before comparing resistance
+
+In the same release, [WHO reported that 48% of countries supplied no GLASS data in 2023](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide). That percentage is a separate observation from WHO. The two counts in the chart do not supply its denominator.
+
+A resistance proportion needs different information. For a given infection and antibiotic, check which specimens and reporting sites contributed results, how resistance was defined and how many results were tested. A change in who contributed can change the pooled proportion. The participation chart alone cannot tell us whether resistance increased or decreased.
 
 ## Check the source
 
-Open the [two-row CSV](../data/glass-participation.csv) and compare each value with the paragraph about country participation in WHO’s October 2025 release. The table contains the two endpoints WHO published in that paragraph. The years between them are left open.
+1. Find the paragraph about country participation in the [WHO release](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide).
+2. Compare each year and country count with the [two-row CSV](../data/glass-participation.csv).
+3. Consult WHO’s [Global antibiotic resistance surveillance report 2025](https://www.who.int/publications/b/81385) for the scope of the surveillance data. Keep the reporting period separate from the publication year.
 
-Source: World Health Organization, 13 October 2025. [WHO warns of widespread resistance to common antibiotics worldwide](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide).
+[How the chart was made](https://github.com/TheThunda01/beyond-the-bug/blob/main/data/README.md) · [View the figure script](https://github.com/TheThunda01/beyond-the-bug/blob/main/scripts/participation_figure.py)
