@@ -1,0 +1,62 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Beyond the Bug",
+    "section": "",
+    "text": "About this book\nA surveillance count depends on who contributed data. In this preview of Beyond the Bug, Brandon Huynh examines that question through the World Health Organization’s reporting on antimicrobial resistance.\nRead chapter 1 · Who contributed to the count?",
+    "crumbs": [
+      "About this book"
+    ]
+  },
+  {
+    "objectID": "index.html#what-you-can-check",
+    "href": "index.html#what-you-can-check",
+    "title": "Beyond the Bug",
+    "section": "What you can check",
+    "text": "What you can check\n\nRead the chart. Compare the number of countries reporting in 2016 and 2023.\nCheck the arithmetic. Use the two published observations to calculate the change.\nTrace the source. Compare the counts with WHO’s October 2025 release and identify the information needed to interpret a resistance trend.\n\nThis edition contains one chapter. The source repository includes the figure script and the data attribution.",
+    "crumbs": [
+      "About this book"
+    ]
+  },
+  {
+    "objectID": "chapters/reporting.html",
+    "href": "chapters/reporting.html",
+    "title": "1  Who contributed to the count?",
+    "section": "",
+    "text": "1.1 Read the change\nThe World Health Organization (WHO) counted 25 reporting countries in 2016 and 104 in 2023 in its Global Antimicrobial Resistance and Use Surveillance System (GLASS). Both numbers describe participation. Neither tells us how many infections were resistant to an antibiotic. WHO published the comparison on 13 October 2025.\nDownload the two counts as CSV · Open the chart as SVG\nThe increase of 79 is a net change. To count countries that began reporting between those years, we would need the membership lists. Some countries in the first list could be absent from the second. The two totals also leave the intervening years open.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Who contributed to the count?</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/reporting.html#read-the-change",
+    "href": "chapters/reporting.html#read-the-change",
+    "title": "1  Who contributed to the count?",
+    "section": "",
+    "text": "Question\nMath\nMeaning\n\n\n\n\nHow many more countries reported?\n104 − 25 = 79\nThe later count was higher by 79 countries.\n\n\nHow large was the later count relative to the earlier one?\n104 ÷ 25 = 4.16\nThe 2023 count was 4.16 times the 2016 count.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Who contributed to the count?</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/reporting.html#before-comparing-resistance",
+    "href": "chapters/reporting.html#before-comparing-resistance",
+    "title": "1  Who contributed to the count?",
+    "section": "1.2 Before comparing resistance",
+    "text": "1.2 Before comparing resistance\nIn the same release, WHO reported that 48% of countries supplied no GLASS data in 2023. That percentage is a separate observation from WHO. The two counts in the chart do not supply its denominator.\nA resistance proportion needs different information. For a given infection and antibiotic, check which specimens and reporting sites contributed results, how resistance was defined and how many results were tested. A change in who contributed can change the pooled proportion. The participation chart alone cannot tell us whether resistance increased or decreased.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Who contributed to the count?</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/reporting.html#check-the-source",
+    "href": "chapters/reporting.html#check-the-source",
+    "title": "1  Who contributed to the count?",
+    "section": "1.3 Check the source",
+    "text": "1.3 Check the source\n\nFind the paragraph about country participation in the WHO release.\nCompare each year and country count with the two-row CSV.\nConsult WHO’s Global antibiotic resistance surveillance report 2025 for the scope of the surveillance data. Keep the reporting period separate from the publication year.\n\nHow the chart was made · View the figure script",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Who contributed to the count?</span>"
+    ]
+  }
+]
