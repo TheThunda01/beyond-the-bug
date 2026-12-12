@@ -1,0 +1,45 @@
+/* Shared reading styles for the preview and its single chapter. */
+:root {
+  --reading-ink: #16333e;
+  --reading-teal: #115f5f;
+}
+main.content {
+  color: var(--reading-ink);
+  font-size: 1.07rem;
+  line-height: 1.7;
+  padding-bottom: 2.5rem;
+}
+main.content h1, main.content h2, .quarto-title .title {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.13;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.quarto-title .title { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+main.content h2 { margin-top: 1.8rem; }
+main.content a { color: var(--reading-teal); text-underline-offset: .2em; }
+main.content a.chapter-link {
+  display: inline-block;
+  background: var(--reading-teal);
+  color: white;
+  line-height: 1.4;
+  border-radius: .3rem;
+  padding: .8rem 1rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+main.content a.chapter-link:hover { text-decoration: underline; }
+main.content img { display: block; max-width: 100%; width: 100%; height: auto; margin: 1.2rem auto; }
+main.content table { font-variant-numeric: tabular-nums; }
+main.content table thead { color: var(--reading-ink); background-color: #edf5f3; }
+main.content li { margin-bottom: .5rem; }
+#TOC .header-section-number, #TOC a, .sidebar-item-text .chapter-number,
+.main-container .header-section-number, nav.page-navigation .chapter-number { color: #3a565e; }
+#TOC a.active { color: #075c5c; font-weight: 650; }
+a:focus-visible { outline: 3px solid #0c5f74; outline-offset: 4px; }
+@media (max-width: 540px) {
+  main.content { font-size: 1rem; line-height: 1.6; }
+  main.content table { width: 100%; table-layout: fixed; font-size: .9rem; }
+  main.content table th, main.content table td { padding: .55rem .3rem; overflow-wrap: anywhere; }
+  main.content table :is(th, td):nth-child(2) { width: 29%; }
+}

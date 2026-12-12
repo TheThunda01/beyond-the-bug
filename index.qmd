@@ -1,7 +1,13 @@
 # About this book {.unnumbered}
 
-How far can a surveillance result travel beyond the places that contributed data? *Beyond the Bug* examines that question through antimicrobial resistance reporting and genomic epidemiology.
+A surveillance count depends on who contributed data. In this preview of *Beyond the Bug*, Brandon Huynh examines that question through the World Health Organization’s reporting on antimicrobial resistance.
 
-Start with [Who contributed to the count?](chapters/reporting.md). A short comparison from the World Health Organization shows how the set of reporting countries changed between two published observations. The [underlying table](data/glass-participation.csv) has one row per observation.
+[Read chapter 1 · Who contributed to the count?](chapters/reporting.md){.chapter-link}
 
-The larger book is intended to bring together the *Beyond the Bug* APE and ILE manuscripts. The first chapter is a standalone source-reading exercise. The manuscripts have yet to be added to this edition.
+## What you can check
+
+- **Read the chart.** Compare the number of countries reporting in 2016 and 2023.
+- **Check the arithmetic.** Use the [two published observations](data/glass-participation.csv) to calculate the change.
+- **Trace the source.** Compare the counts with [WHO’s October 2025 release](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide) and identify the information needed to interpret a resistance trend.
+
+This edition contains one chapter. The [source repository](https://github.com/TheThunda01/beyond-the-bug) includes the figure script and the data attribution.
