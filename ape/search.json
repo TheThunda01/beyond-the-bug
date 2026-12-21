@@ -1,0 +1,352 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Beyond the Bug",
+    "section": "",
+    "text": "About the guide\nApplied Practice Experience (APE)\nOriginal capstone, December 2025. Public teaching edition, December 2026.",
+    "crumbs": [
+      "About the guide"
+    ]
+  },
+  {
+    "objectID": "index.html#abstract",
+    "href": "index.html#abstract",
+    "title": "Beyond the Bug",
+    "section": "Abstract",
+    "text": "Abstract\nTwo summaries of the same eight investigations each contain six rows. They disagree about which records to keep. A second example assigns four observations to two isolates. Changing the link creates four false pairings while preserving the number of distinct isolates. A third example shows why two detection percentages can legitimately add up to 150%.\nThis guide follows these fictional examples through record selection, linkage, visualization, and review. It proposes checks for Excel, Data-flo, and Microreact that a reader can also perform on paper. Each check starts with a question about what one row represents. The examples demonstrate how an error could arise and how to find it. They provide no estimate of performance in a working surveillance system.\nKeywords: antimicrobial resistance, public health informatics, record linkage, data quality",
+    "crumbs": [
+      "About the guide"
+    ]
+  },
+  {
+    "objectID": "index.html#how-to-use-this-edition",
+    "href": "index.html#how-to-use-this-edition",
+    "title": "Beyond the Bug",
+    "section": "How to use this edition",
+    "text": "How to use this edition\nBegin with the eight records. Choose the record you would keep for each person and month before comparing the two rules. Then follow a laboratory observation into a chart. Ask which observation you would lose if you saved only the summary.\n\nChoosing a record\n1. Which records reached the export?\n2. Scope and methods\n3. Reconstructing an export\n\n\nFrom observation to release\n4. Preserving relationships between observations\n5. From source files to a reviewed export\n6. What a visualization can show\n7. Deciding who can receive a release\n\n\nEvaluation and interpretation\n8. How to evaluate the workflow\n9. Discussion\n10. Conclusion\nReferences",
+    "crumbs": [
+      "About the guide"
+    ]
+  },
+  {
+    "objectID": "question.html",
+    "href": "question.html",
+    "title": "1. Which records reached the export?",
+    "section": "",
+    "text": "A record and a view\nAn analyst has two versions of a monthly report. The number of people agrees. The number of months agrees. Even the number of records with a laboratory link agrees. A colleague opens a record and finds a different investigation. Which version answers the question the team meant to ask?\nThe answer depends on the event that defines the report. A team studying when specimens were collected might want the first collection of the month. Someone measuring when information first became available might want the first report. The two dates can occur in a different order. Keeping only one record for both purposes would erase that distinction.\nThe choice matters in antimicrobial resistance (AMR) surveillance. A single investigation can include several specimens. A single isolate can generate several laboratory observations. An investigation team may need all of them to interpret a finding even when a chart calls for just one observation per person. Metadata preparation and linkage determine which of those relationships a team can recover later (Afolayan et al., 2021; Harron et al., 2017).\nIn this Applied Practice Experience, a manifest lists the eligible investigations. An export is a view of that list prepared for a specified purpose. A display may restrict the export again. A person can appear once in a monthly chart, twice in the manifest, and several times in a table of observations. Calling every row a case would conceal the difference.\nThe practical test runs in both directions. Start with a point on a chart and find the observation behind it. Then start with an observation that has no point and explain where it left the display. The second task is impossible if selection overwrites the only copy of the data.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>1. Which records reached the export?</span>"
+    ]
+  },
+  {
+    "objectID": "question.html#three-questions-to-carry-through-the-guide",
+    "href": "question.html#three-questions-to-carry-through-the-guide",
+    "title": "1. Which records reached the export?",
+    "section": "Three questions to carry through the guide",
+    "text": "Three questions to carry through the guide\n\nWhich date and tie rule determine the representative record in a group?\nWhich key attaches each result to the right isolate?\nWhich isolates belong in the denominator for each target?\n\nEach question has a separate invented dataset. Letters and numbers used in one example have no relationship to those in another.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>1. Which records reached the export?</span>"
+    ]
+  },
+  {
+    "objectID": "methods.html",
+    "href": "methods.html",
+    "title": "2. Scope and methods",
+    "section": "",
+    "text": "Design and scope\nThis public edition uses synthetic records throughout. A targeted review of published research and technical documentation informed the design. It covers data organization, linkage, surveillance, implementation, and communication. The selection of sources follows those questions and does not constitute a systematic review.\nThe first exercise compares two deterministic rules on a fixed manifest. The second uses known ownership of each laboratory observation to assess the pairs produced by two joins. The third compares detection among interpretable results with assessment coverage. In each exercise the input, expected relationship, and calculation are available for inspection.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>2. Scope and methods</span>"
+    ]
+  },
+  {
+    "objectID": "methods.html#defining-the-population",
+    "href": "methods.html#defining-the-population",
+    "title": "2. Scope and methods",
+    "section": "Defining the population",
+    "text": "Defining the population\nA surveillance definition can distinguish a clinical specimen from a screening specimen and specify when observations count together. The U.S. definition for carbapenemase-producing organisms illustrates the role of the organism, mechanism, and purpose of collection (Centers for Disease Control and Prevention, 2023). The grouping rules in this guide are invented for teaching. A real report needs its program’s current definition.\nThe manifest uses letters for people, relative month numbers, and days within each month. A person-month is one distinct combination of person and month. Each investigation has its own record identifier. The link flag records whether a counterpart is present in the example. It says nothing about the laboratory finding or the correctness of the link.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>2. Scope and methods</span>"
+    ]
+  },
+  {
+    "objectID": "methods.html#what-counts-as-evidence",
+    "href": "methods.html#what-counts-as-evidence",
+    "title": "2. Scope and methods",
+    "section": "What counts as evidence",
+    "text": "What counts as evidence\nThree questions from the data quality literature guided the assessment (Kahn et al., 2016). Do fields and relationships conform to their definitions? Are expected observations present? Are the values plausible in context? The proposed evaluation adds a fourth question drawn from research on linkage (Harron et al., 2017). Where independent evidence exists, do the recorded relationships agree with it? A workbook can meet the first three conditions and still associate a result with the wrong person.\nThe calculations can be reproduced from the example files without a spreadsheet application or an account. The figure code reads the inputs, and separate checks compare the results with hand-worked expectations. These checks do not run Excel, Data-flo, or Microreact.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>2. Scope and methods</span>"
+    ]
+  },
+  {
+    "objectID": "selection.html",
+    "href": "selection.html",
+    "title": "3. Reconstructing an export",
+    "section": "",
+    "text": "Apply two rules\nTable 1 gives eight fictional investigations for four people. Count each investigation once in the manifest. For the summary, keep one representative for each person and month. Both operations are useful. They count different things.\nUnder the collection rule, choose the earliest collection day in each person-month. Under the reporting rule, choose the earliest report day. If two eligible rows tie on the chosen day, take the smaller record identifier in alphabetical order. This final step makes the exercise repeatable. It gives the identifier no clinical meaning.\nFor A in month 1, R01 was collected first and R02 was reported first. For B in month 2, R05 and R06 share a collection day, so the tie rule selects R05. The reporting rule selects R06. Each of the other four groups has one candidate.\nThe collection rule keeps R01, R03, R04, R05, R07, and R08. The reporting rule keeps R02, R03, R04, R06, R07, and R08. Figure 1 shows the two sets side by side. A rule can select a representative without establishing that any two records describe the same event.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>3. Reconstructing an export</span>"
+    ]
+  },
+  {
+    "objectID": "selection.html#apply-two-rules",
+    "href": "selection.html#apply-two-rules",
+    "title": "3. Reconstructing an export",
+    "section": "",
+    "text": "Figure 1. Which record represents each person-month?\n\nNote. The slash separates person from month. The short horizontal lines mark the two groups whose selected identifiers differ.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>3. Reconstructing an export</span>"
+    ]
+  },
+  {
+    "objectID": "selection.html#which-fraction-answers-the-question",
+    "href": "selection.html#which-fraction-answers-the-question",
+    "title": "3. Reconstructing an export",
+    "section": "Which fraction answers the question?",
+    "text": "Which fraction answers the question?\nFour of eight investigations have a laboratory link (50%). The linked investigations belong to A, B, and C, so three of four people have at least one link (75%). Both six-row summaries contain three linked investigations (50%). A loses a link in month 1 when the rule changes, and B gains one in month 2. The two changes cancel in the total.\nA reviewer looking only at percentages would miss both substitutions. Reporting by person, investigation, and selected record clarifies the different denominators. Checking the identities within each group reveals which substitutions produced the result.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>3. Reconstructing an export</span>"
+    ]
+  },
+  {
+    "objectID": "observations.html",
+    "href": "observations.html",
+    "title": "4. Preserving relationships between observations",
+    "section": "",
+    "text": "One question, one counting unit\nThe proposed design treats the manifest as a view assembled for a particular question. The underlying records retain their own identities. This approach follows the principle that different observational units often belong in different tables (Hertz & McNeill, 2024; Wickham, 2014). Table 2 shows how the same source history can support several legitimate counts.\nConsider a laboratory report that later receives an amendment. A laboratory reviewer needs to see the original observation, the replacement, and the authority for the change. An epidemiologist may need only the current interpretation in a weekly summary. Retaining both versions supports both uses. A rule that simply keeps the last row cannot reliably distinguish an amendment from a delayed copy of an older file.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>4. Preserving relationships between observations</span>"
+    ]
+  },
+  {
+    "objectID": "observations.html#one-question-one-counting-unit",
+    "href": "observations.html#one-question-one-counting-unit",
+    "title": "4. Preserving relationships between observations",
+    "section": "",
+    "text": "Table 2. Records that must remain distinguishable\n\n\n\n\n\n\n\n\nRecord\nWhat one row describes\nWhy a separate identity matters\n\n\n\n\nPerson or source\nA person or a defined nonhuman source\nSeveral collection events may belong to one source. An environmental record needs no invented patient.\n\n\nInvestigation\nAn event under a program definition\nAn investigation can involve more than one specimen. The association needs documentation.\n\n\nSpecimen and isolate\nA collection event and, separately, an organism recovered from that specimen\nA repeat collection and a repeat observation on an existing isolate answer different questions.\n\n\nLaboratory observation\nA result for a defined target, method, and report version\nA correction can replace the current interpretation while the original remains traceable.\n\n\nAnalysis membership\nAn isolate’s inclusion in a particular analysis or attempt\nA repeat attempt increases the count of attempts without adding another isolate.\n\n\nRelease\nA reviewed version of a defined view\nTwo reports built from the same data can differ legitimately in their scope and audience.\n\n\n\nNote. Proposed record types. A separate source identifier allows the design to represent a nonhuman source.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>4. Preserving relationships between observations</span>"
+    ]
+  },
+  {
+    "objectID": "observations.html#identifiers-and-repeated-fields",
+    "href": "observations.html#identifiers-and-repeated-fields",
+    "title": "4. Preserving relationships between observations",
+    "section": "Identifiers and repeated fields",
+    "text": "Identifiers and repeated fields\nAn identifier is meaningful within the system that issued it. A leading zero can be part of the identifier. A suffix may distinguish related observations. The proposed crosswalk therefore retains the original value, issuing system, type of record, proposed local identity, evidence for the match, reviewer, decision date, and version. A plausible match remains pending when two source values collapse to the same local identifier. Increasing the number of matches by removing a suffix can reduce the accuracy of the result (Gilbert et al., 2018; Harron et al., 2017).\nSuppose a source records three isolate identifiers and leaves the middle collection date empty. Removing the blank from the list of dates shifts the third date next to the second identifier. Both lists may look complete to someone reading the final cell. The relationship has already been lost.\nWhen the source definition confirms that field positions correspond, the proposal keeps the source row and position together, including the empty date. When that correspondence is unknown, the question goes back to the data steward. An attractive display string can always be generated later. It is a poor place to store the only surviving evidence of which values belong together.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>4. Preserving relationships between observations</span>"
+    ]
+  },
+  {
+    "objectID": "observations.html#a-test-that-the-row-count-alone-cannot-pass",
+    "href": "observations.html#a-test-that-the-row-count-alone-cannot-pass",
+    "title": "4. Preserving relationships between observations",
+    "section": "A test that the row count alone cannot pass",
+    "text": "A test that the row count alone cannot pass\nIn a separate exercise, Figure 2 gives one person two isolates and assigns two observations to each. Matching on the person alone pairs each isolate with all four observations. Four of those eight pairings are false. An isolate-level match retains the four intended associations. The change in row count flags the problem. Checking which results belong to each isolate reveals the error (Harron et al., 2017).\n\nFigure 2. Which observations belong to each isolate?\n\nNote. Author’s synthetic example. Each mark represents a pairing in the result. The two panels use the same four observations. Only the matching rule changes.\n\nThe example suggests a practical test for the workbook. Before expanding the results of a merge, a reviewer should know whether a result can legitimately have no counterpart, one counterpart, or several. After expansion, the reviewer can inspect both the number of distinct entities and the observations attached to a sample of them. Two incorrect assignments can offset one another and leave the total unchanged.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>4. Preserving relationships between observations</span>"
+    ]
+  },
+  {
+    "objectID": "export.html",
+    "href": "export.html",
+    "title": "5. From source files to a reviewed export",
+    "section": "",
+    "text": "What the workbook must preserve\nAn Excel workbook with Power Query can flag a change in an incoming extract. A useful record of a refresh includes the source, extraction period, expected fields, file version, and known exclusions. A familiar filename cannot establish any of those properties. If an expected laboratory extract is empty, a zero on the resulting chart would obscure the distinction between a quiet period and a missing report.\nIdentifiers should retain their text representation from the moment of import. Dates need their source convention and precision. A month without a day cannot be placed on the first of the month without creating an artificial event. Simple spreadsheet conventions and explicit data types reduce avoidable ambiguity (Broman & Woo, 2018; Microsoft, 2026c). Templates can also reveal unexpected categories, although a value can conform to a template and still be wrong for a particular specimen (Gill et al., 2023).\nThe proposed review of a merged table uses the number of matches before expansion to flag missing, unexpected, or ambiguous relationships (Microsoft, 2026a). This check complements a comparison of source and output records. It allows a reviewer to ask why one investigation acquired several results before a wider table hides those separate observations.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>5. From source files to a reviewed export</span>"
+    ]
+  },
+  {
+    "objectID": "export.html#what-a-laboratory-result-can-support",
+    "href": "export.html#what-a-laboratory-result-can-support",
+    "title": "5. From source files to a reviewed export",
+    "section": "What a laboratory result can support",
+    "text": "What a laboratory result can support\nA value reported as &gt;8 mg/L places a measurement above a boundary (Kowalska-Krochmal & Dudek-Wicher, 2021). Substituting 8 changes the observation. The proposed record carries the source text, qualifier, units, method, target, and reporting status alongside any numeric field. A laboratory’s interpretation retains its applicable standard and version. An integration rule cannot supply a clinical judgment that the laboratory did not report.\nTable 3 distinguishes a test outcome from the reason a result is absent. The distinction matters whenever a proportion uses the number of interpretable results as its denominator. In a study of Salmonella isolates, agreement between predicted and observed susceptibility varied by drug (Sherry et al., 2023). That study evaluated a specific laboratory application.\n\nTable 3. How report status changes a denominator\n\n\n\n\n\n\n\n\nStatus\nWhat the evidence supports\nTreatment in a final summary\n\n\n\n\nDetected\nA positive finding for the stated target\nCount once for the eligible unit and target under review.\n\n\nNot detected\nAn interpretable negative for the assessed target\nInclude in that target’s denominator. Do not extend the result to other targets.\n\n\nNot performed or pending\nTesting did not occur or the result is still open\nShow each state separately outside a final tested denominator.\n\n\nIndeterminate or failed\nThe observation cannot answer the question\nKeep the reason visible. A failed observation supplies no negative evidence.\n\n\nMissing from extract\nTesting status is unknown from this source\nReview coverage and linkage before assigning a status.\n\n\nAmended or superseded\nThe reporting history changed\nUse the authorized current result and retain its relationship to earlier versions.\n\n\n\nNote. Proposed reporting vocabulary. The laboratory remains the authority on how its source terms map to these states.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>5. From source files to a reviewed export</span>"
+    ]
+  },
+  {
+    "objectID": "export.html#repeated-events-and-analytical-selection",
+    "href": "export.html#repeated-events-and-analytical-selection",
+    "title": "5. From source files to a reviewed export",
+    "section": "Repeated events and analytical selection",
+    "text": "Repeated events and analytical selection\nA repeated copy of one event, a corrected report, and a second specimen collected in the same month require different treatment. The first can be consolidated with its provenance intact. The second preserves a history. The third remains a distinct event even if a particular summary selects only the first eligible specimen.\nA selection rule should specify the population, purpose, priority, and treatment of ties. Power Query’s documentation cautions that removing duplicates does not generally guarantee which record survives (Microsoft, 2026b). More fundamentally, a row with a geographic coordinate may be convenient for mapping while another row better represents the observation under review. A preference for map completeness cannot decide that scientific question. For each group, the proposed review records the eligible investigations, the intended choice, the saved choice, and the reason for any difference. Where the specified criteria leave an exact tie, the reviewer needs an explicit rule for resolving it.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>5. From source files to a reviewed export</span>"
+    ]
+  },
+  {
+    "objectID": "export.html#what-travels-through-data-flo",
+    "href": "export.html#what-travels-through-data-flo",
+    "title": "5. From source files to a reviewed export",
+    "section": "What travels through Data-flo",
+    "text": "What travels through Data-flo\nOnce a view has a defined unit, the exported file needs an independent check. A reviewer can compare field names, key values, row counts, and missing values after reading the file back. This catches changes in quoting, encoding, line breaks, or interpretation of text that may be invisible in the workbook. Any copy prepared for spreadsheet viewing needs to preserve the authoritative data separately from changes made for safe display (OWASP Foundation, n.d.-a).\nIn this design, Data-flo receives the reviewed material for further transformation and preparation of the Microreact project. The public documentation describes a file or URL input for project export and a separate CSV export function (Centre for Genomic Pathogen Surveillance, n.d.-c; Centre for Genomic Pathogen Surveillance, n.d.-d). These descriptions clarify the handoff. The local team would still need to establish which versions are installed and whether the received file means the same thing as the approved table.\nBefore sending a file, check which project will receive it, whether the action will create or update a project, and who can retrieve the result. If the destination or the audience is uncertain, hold that transfer for review. A successful transfer alone establishes neither.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>5. From source files to a reviewed export</span>"
+    ]
+  },
+  {
+    "objectID": "visualization.html",
+    "href": "visualization.html",
+    "title": "6. What a visualization can show",
+    "section": "",
+    "text": "The limits of a shared tree\nSuppose a designer attaches two independently estimated trees to a new root so both will fit in one panel. The layout now connects the groups. No analysis has estimated the relationship represented by that new branch. A reader measuring a path across the two trees would be interpreting a design choice as evidence.\nThe proposed alternative gives each comparison its own view, legend, and statement of scope. A shared index can help users move between views. Within each, the reviewer needs to know which organisms and records were eligible, what a tip represents, which analytical version was accepted, and what the branch lengths mean. A reference included for context must be recognizable as such and excluded from local surveillance counts. A failed analysis remains in the inventory with its status visible. Absence from the tree leaves relatedness unresolved.\nA comparison may raise several different epidemiological questions. A small distance can justify reviewing shared exposures under stated assumptions. In a model of outbreaks from a single food or environmental source, expected distances varied with outbreak duration and mutation rate. The model excluded person-to-person transmission (Duval et al., 2023). Applying it to infer who infected whom in a hospital would exceed its scope. A shared gene across species raises a different question again. In a published investigation involving 19 isolates from 15 patients across seven species, investigators considered both bacterial and plasmid relationships alongside epidemiological evidence (Raabe et al., 2024). A matching gene name in two rows would supply only part of that evidence.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>6. What a visualization can show</span>"
+    ]
+  },
+  {
+    "objectID": "visualization.html#connecting-a-label-to-a-record",
+    "href": "visualization.html#connecting-a-label-to-a-record",
+    "title": "6. What a visualization can show",
+    "section": "Connecting a label to a record",
+    "text": "Connecting a label to a record\nThe proposed review starts with the original labels of the accepted analysis. Every displayed tip should resolve to the intended analytical record. In the other direction, every eligible record absent from the view needs an explanation. Background references, unresolved identifiers, failed analyses, and deliberately omitted observations require distinct explanations. If two source labels become identical after a change in formatting, their identity remains unresolved until a reviewer can distinguish them.\nThis distinction protects the interpretation of a linked display. Selecting a tip in Microreact can bring its associated time, place, and other information into view (Argimón et al., 2016). A false match can therefore create agreement across several panels at once. Seeing a consistent date, map point, and organism after a selection offers little reassurance if all three came from the same incorrectly linked row.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>6. What a visualization can show</span>"
+    ]
+  },
+  {
+    "objectID": "visualization.html#dates-maps-and-filters",
+    "href": "visualization.html#dates-maps-and-filters",
+    "title": "6. What a visualization can show",
+    "section": "Dates, maps, and filters",
+    "text": "Dates, maps, and filters\nA collection date marks a sampling event. A notification date marks when information reached a recipient. A switch between them can alter the apparent pace of an investigation. A timeline should identify the event it uses and account for records that lack a usable date. If only the month is known, the display needs to reflect that uncertainty.\nLikewise, assigning a point from a ZIP lookup does not establish a residence, facility visit, or place of acquisition. The Census Bureau describes ZIP Code Tabulation Areas as generalized geographic representations. Some represent ZIP codes used only for post office boxes, and some valid ZIP codes have no corresponding area (U.S. Census Bureau, 2023). If a lookup fails, check the code, reference file, and geographic vintage before assigning a cause.\nEach panel should identify its unit, eligible records, filters, and definitions of time and place. A custom chart should respond predictably to changes in eligibility (Centre for Genomic Pathogen Surveillance, n.d.-b; Vega-Lite, n.d.). An empty group needs a different label from a group with no detections.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>6. What a visualization can show</span>"
+    ]
+  },
+  {
+    "objectID": "visualization.html#a-denominator-that-survives-filtering",
+    "href": "visualization.html#a-denominator-that-survives-filtering",
+    "title": "6. What a visualization can show",
+    "section": "A denominator that survives filtering",
+    "text": "A denominator that survives filtering\nFigure 3 illustrates the issue with six invented isolates, independent of the example in Figure 2. Four have interpretable results for both targets. Two have both targets detected, one has KPC alone, and one has NDM alone. Of the two others, one was untested and the other has a pending result.\n\nFigure 3. Two overlapping findings in a six-isolate example\n\nNote. Original synthetic illustration. KPC denotes Klebsiella pneumoniae carbapenemase and NDM denotes New Delhi metallo-β-lactamase (Centers for Disease Control and Prevention, 2026). The same two isolates contribute to both detection counts. The untested and pending records remain visible outside the denominator.\n\nEach target appears in three of the four interpretable isolates, or 75%. The percentages add to 150% because the categories overlap. Dividing by six would answer a different question about documented findings among all records. When targets have different testing coverage, the calculation requires a separate eligible denominator for each. An author can make this distinction visible by printing the fraction beside the percentage.\nFilter the example to isolates 3 and 4. Each target now appears in one of the two interpretable isolates. If the view contains only isolates 5 and 6, neither target has an eligible result. Display “No interpretable results” for that view. Reporting 0% would imply that a test answered the question.\nA reader should also be able to recover the result without relying on color or hovering over a mark. A short text explanation and a table of values support that reading. Keyboard access, contrast, and the behavior of interactive controls still require evaluation in the environment in which people use the display (World Wide Web Consortium, 2024).",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>6. What a visualization can show</span>"
+    ]
+  },
+  {
+    "objectID": "release.html",
+    "href": "release.html",
+    "title": "7. Deciding who can receive a release",
+    "section": "",
+    "text": "Access to the underlying records\nA dashboard user may see only a handful of fields and still have access to the entire underlying file. Microreact’s documentation explains that anyone who can open a project can also access the data it uses (Centre for Genomic Pathogen Surveillance, n.d.-a). Each deployment needs its own review. The person responsible for a release must consider what an intended recipient can obtain through downloads, linked files, tooltips, saved copies, and any associated services.\nFor a public demonstration, construct new records with a known answer. Combinations of dates, small geographic areas, care histories, and rare findings can reveal identities even after direct identifiers have been replaced (Lulamba et al., 2025). Federal guidance describes two methods for meeting the HIPAA Privacy Rule’s de-identification standard, Expert Determination and Safe Harbor. Institutional reviewers must determine the authority and safeguards appropriate to the proposed use (U.S. Department of Health and Human Services, Office for Civil Rights, n.d.).\nData stewardship extends beyond individual privacy. A useful data description can remain discoverable while access to the records requires authorization (Wilkinson et al., 2016). Agreements about secondary use, attribution, and the roles of contributing partners still govern how findings travel (Griffiths et al., 2024). Where Tribal data or interests are involved, the CARE Principles foreground collective benefit, authority to control, responsibility, and ethics (Carroll et al., 2020). Including those considerations in a design does not establish that consultation occurred.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>7. Deciding who can receive a release</span>"
+    ]
+  },
+  {
+    "objectID": "release.html#who-decides-when-a-finding-is-ready",
+    "href": "release.html#who-decides-when-a-finding-is-ready",
+    "title": "7. Deciding who can receive a release",
+    "section": "Who decides when a finding is ready?",
+    "text": "Who decides when a finding is ready?\nTable 4 separates a decision about the validity of a record from a decision about who may see it. An institution would need to identify the responsible reviewers and their alternates.\n\nTable 4. Proposed decisions and responsibilities before release\n\n\n\n\n\n\n\n\nReviewer\nEvidence needed for a decision\nWhen to pause or escalate\n\n\n\n\nData steward\nSource coverage, counts, mappings, and explanations for exclusions\nA result cannot be linked to its source with confidence.\n\n\nLaboratory reviewer\nTest scope, current report, and amendment history\nTwo reports conflict or the meaning of a result is unclear.\n\n\nGenomic analyst\nAccepted comparison, membership, labels, and scale\nAn apparent relationship falls outside the analysis.\n\n\nWorkflow owner\nReconciled file, destination, intended project, and recoverable version\nA refresh changes an unexplained count or targets an uncertain project.\n\n\nGovernance and IT staff\nAudience, permitted use, access, and dependent services\nA recipient could obtain more information than authorized.\n\n\nPublic health lead\nInterpretation, urgency, and intended action\nA required notification must proceed while a display is on hold.\n\n\n\nNote. These are proposed functions. One person may fill several functions under a locally approved arrangement.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>7. Deciding who can receive a release</span>"
+    ]
+  },
+  {
+    "objectID": "release.html#correction-and-recovery",
+    "href": "release.html#correction-and-recovery",
+    "title": "7. Deciding who can receive a release",
+    "section": "Correction and recovery",
+    "text": "Correction and recovery\nThe release record should identify the data version, comparison, definitions, intended recipients, and approvals. A change to a source record may need a new release even if the number of rows is unchanged. A reviewer needs to know which result changed, what interpretation changed with it, and whether anyone acted on the earlier version.\nThe workflow owner would retain the prior approved version under local retention rules and record how to withdraw a misleading view. Credentials belong in approved institutional controls, outside shared workbooks, figures, and review materials (OWASP Foundation, n.d.-b). If an access problem occurs, the response requires a named owner who can restrict access, communicate with recipients, and document recovery. None of these arrangements can be assumed from the appearance of a project page.\nA hold on a visualization has a narrow purpose. An uncertain mapping might prevent a claim about a ward exposure from appearing in the next display. It should not delay a required notification about the underlying laboratory finding through established channels.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>7. Deciding who can receive a release</span>"
+    ]
+  },
+  {
+    "objectID": "evaluation.html",
+    "href": "evaluation.html",
+    "title": "8. How to evaluate the workflow",
+    "section": "",
+    "text": "Start with what can be checked\nThe three exercises provide known answers. Two valid selections have identical counts and different memberships. Four correct pairings become eight apparent pairings under the person-only join. Two overlapping targets each appear in three of four eligible isolates. A check of the total alone is insufficient in every exercise.\nA reviewer can first sort the manifest in reverse order and repeat the selections. Explicit tie rules should give the same identifiers. Next, replace the isolate key with the person key and check the ownership of every result. Finally, restrict the target summary to records with no interpretable result. An undefined percentage must remain distinguishable from a measured zero.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>8. How to evaluate the workflow</span>"
+    ]
+  },
+  {
+    "objectID": "evaluation.html#review-a-sample-against-an-independent-source",
+    "href": "evaluation.html#review-a-sample-against-an-independent-source",
+    "title": "8. How to evaluate the workflow",
+    "section": "Review a sample against an independent source",
+    "text": "Review a sample against an independent source\nA validation sample would need routine records alongside harder cases, including multiple isolates per investigation, amendments, partial dates, and links crossing laboratories. An authorized reviewer could compare proposed links to the records that establish which specimen and result belong together. A second reviewer could assess disputed links without treating a prior export as the answer key. If the evidence remains equivocal, the report should preserve that category and show how much it affects the estimate.\nSampling only accepted matches would miss a central failure mode. The team also needs to examine unlinked records for counterparts that should have been found. If difficult cases are deliberately oversampled, results for that subset should be reported separately or weighted to reflect the population of interest. Otherwise the apparent error rate will depend as much on the sample design as on the system being assessed (Gilbert et al., 2018; Harron et al., 2017).",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>8. How to evaluate the workflow</span>"
+    ]
+  },
+  {
+    "objectID": "evaluation.html#define-each-measure-before-setting-a-target",
+    "href": "evaluation.html#define-each-measure-before-setting-a-target",
+    "title": "8. How to evaluate the workflow",
+    "section": "Define each measure before setting a target",
+    "text": "Define each measure before setting a target\nTable 5 distinguishes how much information arrives, how reliably it links, and what happens after a reviewer receives it. The proposed measures need a time window and a defined population. Their purpose is to locate where an error or delay arises so the person responsible can address it.\n\nTable 5. Candidate measures for a local evaluation\n\n\n\n\n\n\n\n\nMeasure\nProposed calculation\nInterpretive limit\n\n\n\n\nSource receipt\nRequired extracts received divided by required extracts expected\nReceipt alone does not establish complete contents.\n\n\nLinkage yield\nEligible entities that matched divided by entities expected to have a counterpart\nA match can still be wrong.\n\n\nLinkage precision\nConfirmed correct links divided by proposed links reviewed against a reference\nDescribe the sample and report unresolved decisions separately.\n\n\nMisses among unlinked records\nReviewed unlinked records with a confirmed counterpart divided by eligible unlinked records reviewed\nThis conditional fraction is different from sensitivity across all true links.\n\n\nInterpretation delay\nElapsed time from a named event to reviewed interpretation, reported as a distribution\nInclude coverage and reasons for missing timestamps.\n\n\nCorrection frequency\nReviewed releases needing any correction divided by releases reviewed\nSeparate source amendments from integration errors.\n\n\nDecision use\nEvaluated signals with a recorded decision divided by all signals evaluated\nA recorded decision may be to take no further action.\n\n\n\nNote. These are proposed definitions, informed by linkage and implementation research (Gilbert et al., 2018; Harron et al., 2017; Proctor et al., 2011). A zero denominator leaves a proportion undefined.\n\nThe program could add a practical usability assessment. A reviewer might ask staff to identify the eligible group behind a percentage, find the reason for an omission, and describe what would change their interpretation. A fast report that consistently leads readers to count rows as people would fail that assessment. User feedback can then be compared with observed performance on those tasks.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>8. How to evaluate the workflow</span>"
+    ]
+  },
+  {
+    "objectID": "evaluation.html#what-other-programs-have-measured",
+    "href": "evaluation.html#what-other-programs-have-measured",
+    "title": "8. How to evaluate the workflow",
+    "section": "What other programs have measured",
+    "text": "What other programs have measured\nA Washington State pilot paired a summary with an epidemiologist’s interpretation and an interactive Microreact display. Its authors describe the delay between detection and sharing a genomic analysis (Torres et al., 2025). A shorter refresh time in Excel would address only part of that interval. Separate the time spent awaiting a result, resolving its identity, interpreting it, and communicating it to someone who can act.\nIn Cambridge, a review of methicillin-resistant Staphylococcus aureus prompted additional infection prevention activity in some situations and reduced activity in others (Blane et al., 2024). Counting only escalations would overlook one use of the evidence.\nA hospital surveillance study reported observed clusters and then modeled infections and deaths averted under a comparison with standard practice (Sundermann et al., 2026). Those modeled outcomes depend on assumptions about what would have happened without the program. Counts of decisions, estimates of benefit, and results from fictional records serve separate purposes.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>8. How to evaluate the workflow</span>"
+    ]
+  },
+  {
+    "objectID": "discussion.html",
+    "href": "discussion.html",
+    "title": "9. Discussion",
+    "section": "",
+    "text": "The cost of keeping a record open\nAn unresolved match takes time to review. Assigning it a negative result makes that work disappear from the queue, but the uncertainty resurfaces as soon as someone asks whether the specimen was tested. The proposed design moves those questions into the review of the source records, while there is still an opportunity to answer them.\nThat approach creates work. Someone must maintain mappings, investigate exceptions, and decide which omissions change the interpretation of a report. A small team may reasonably start with a few linked tables and a short exception log. The most useful entries identify the affected observation, the decision it could change, the evidence still needed, and the person who can resolve it. Measuring how long exceptions remain open would help distinguish a manageable review process from a growing backlog.\nOne proposed framework calls for laboratory, clinical, and epidemiological teams to interpret their findings together (Laufer Halpin et al., 2025). A separate review recommends adapting reports to the needs of the people who use them (Sherry et al., 2025). In the example, an analyst preparing a timeliness report would choose the first report. Another analyst studying the first specimen collection would choose a different representative for two groups. A colleague needs the reason for the choice as well as the rule.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>9. Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "discussion.html#interpreting-change-over-time",
+    "href": "discussion.html#interpreting-change-over-time",
+    "title": "9. Discussion",
+    "section": "Interpreting change over time",
+    "text": "Interpreting change over time\nA rising detection count after a change in reporting can reflect broader testing or improved linkage. A decline can follow a gap in referrals. Even a consistently calculated fraction may change when a new facility begins contributing a different mix of records. The World Health Organization’s 2025 surveillance report, which includes estimates for 2023, illustrates the need to distinguish observation period, reporting coverage, and publication date (World Health Organization, 2025). Global results do not supply a local denominator.\nAn evaluation of health effects would need information on screening, referral practices, case mix, concurrent interventions, and follow-up. Repeated observations with a credible comparison group would help assess alternative explanations. A cost assessment would also need staff time, training, infrastructure, repeat review, and maintenance. Adoption and sustainability are meaningful outcomes in their own right (Proctor et al., 2011). They cannot substitute for evidence that the program changed disease occurrence.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>9. Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "discussion.html#strengths-and-limits",
+    "href": "discussion.html#strengths-and-limits",
+    "title": "9. Discussion",
+    "section": "Strengths and limits",
+    "text": "Strengths and limits\nThe examples make the intended relationships explicit. That makes an incorrect assignment visible even when totals agree. In practice, the relationship itself can be disputed, so a reviewer needs evidence independent of the output under review. Table 6 summarizes the limits of these checks.\n\nTable 6. What the exercises can and cannot establish\n\n\n\n\n\n\n\n\nQuestion\nWhat the example shows\nWhat a real evaluation needs\n\n\n\n\nWhy did the row count fall?\nEight investigations form six person-months.\nA definition of the unit and a record of every inclusion and exclusion.\n\n\nWhy did the selected rows differ?\nCollection dates, report dates, and a tie rule determine the choices.\nA dated selection rule and the identifiers chosen in each run.\n\n\nDid the results land on the right isolates?\nThe person-only join adds four false pairs.\nAn independently reviewed specimen and result history.\n\n\nDoes an empty chart mean zero detections?\nAn untested record and a pending record give no eligible result.\nTarget-specific eligibility and the meaning of each status.\n\n\n\nNote. All counts in this table refer to separate fictional exercises.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>9. Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "conclusion.html",
+    "href": "conclusion.html",
+    "title": "10. Conclusion",
+    "section": "",
+    "text": "Ethics and data availability\nBoth summaries retain six records and three laboratory links, yet two records change. A surveillance report should identify the unit it counts, the rule it uses to select observations, and the evidence that each retained result belongs to the displayed record.\nA reviewer should be able to trace a displayed result through Data-flo and the workbook to its specimen, then follow an omitted observation forward to the decision that kept it out of view. That second step requires a record of the selection itself.\nThe three exercises use invented records, dates, identifiers, and counts. The guide presents a proposed review process and draws on published research. It contains no institutional findings or patient records. Its examples cannot establish the accuracy, safety, or effectiveness of any operational system.\nThe three public input tables and verification instructions accompany this edition.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>10. Conclusion</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Afolayan, A. O., Bernal, J. F., Gayeta, J. M., Masim, M. L., Shamanna, V., Abrudan, M., Abudahab, K., Argimón, S., Carlos, C. C., Sia, S., Ravikumar, K. L., Okeke, I. N., Donado-Godoy, P., Aanensen, D. M., Underwood, A., & NIHR Global Health Research Unit on Genomic Surveillance of Antimicrobial Resistance. (2021). Overcoming data bottlenecks in genomic pathogen surveillance. Clinical Infectious Diseases, 73(Suppl. 4), S267–S274. doi:10.1093/cid/ciab785 · PubMed\n\n\nArgimón, S., Abudahab, K., Goater, R. J. E., Fedosejev, A., Bhai, J., Glasner, C., Feil, E. J., Holden, M. T. G., Yeats, C. A., Grundmann, H., Spratt, B. G., & Aanensen, D. M. (2016). Microreact: Visualizing and sharing data for genomic epidemiology and phylogeography. Microbial Genomics, 2(11), Article e000093. doi:10.1099/mgen.0.000093 · PubMed\n\n\nBlane, B., Raven, K. E., Brown, N. M., Harrison, E. M., Coll, F., Thaxter, R., Enoch, D. A., Gouliouris, T., Leek, D., Girgis, S. T., Akram, A., Matuszewska, M., Rhodes, P., Parkhill, J., & Peacock, S. J. (2024). Evaluating the impact of genomic epidemiology of methicillin-resistant Staphylococcus aureus (MRSA) on hospital infection prevention and control decisions. Microbial Genomics, 10(4), Article 001235. doi:10.1099/mgen.0.001235 · PubMed\n\n\nBroman, K. W., & Woo, K. H. (2018). Data organization in spreadsheets. The American Statistician, 72(1), 2–10. doi:10.1080/00031305.2017.1375989\n\n\nCarroll, S. R., Garba, I., Figueroa-Rodríguez, O. L., Holbrook, J., Lovett, R., Materechera, S., Parsons, M., Raseroka, K., Rodriguez-Lonebear, D., Rowe, R., Sara, R., Walker, J. D., Anderson, J., & Hudson, M. (2020). The CARE principles for Indigenous data governance. Data Science Journal, 19(1), Article 43. doi:10.5334/dsj-2020-043\n\n\nCenters for Disease Control and Prevention. (2023). Carbapenemase-producing organisms (CPO): 2023 case definition. ndc.services.cdc.gov\n\n\nCenters for Disease Control and Prevention. (2026, November 20). Laboratory testing for Klebsiella pneumoniae carbapenemase (KPC) and New Delhi metallo-β-lactamase (NDM) in Gram-negative bacteria. www.cdc.gov\n\n\nCentre for Genomic Pathogen Surveillance. (n.d.-a). Access control and project sharing. Microreact. Retrieved December 21, 2026, from docs.microreact.org\n\n\nCentre for Genomic Pathogen Surveillance. (n.d.-b). Custom charts. Microreact. Retrieved December 21, 2026, from docs.microreact.org\n\n\nCentre for Genomic Pathogen Surveillance. (n.d.-c). export-to-csv-file. Data-flo. Retrieved December 21, 2026, from cgps.gitbook.io\n\n\nCentre for Genomic Pathogen Surveillance. (n.d.-d). export-to-microreact-project. Data-flo. Retrieved December 21, 2026, from cgps.gitbook.io\n\n\nDuval, A., Opatowski, L., & Brisse, S. (2023). Defining genomic epidemiology thresholds for common-source bacterial outbreaks: A modelling study. The Lancet Microbe, 4(5), e349–e357. doi:10.1016/S2666-5247(22)00380-9 · PubMed\n\n\nGilbert, R., Lafferty, R., Hagger-Johnson, G., Harron, K., Zhang, L.-C., Smith, P., Dibben, C., & Goldstein, H. (2018). GUILD: GUidance for Information about Linking Data sets. Journal of Public Health, 40(1), 191–198. doi:10.1093/pubmed/fdx037 · PubMed\n\n\nGill, I. S., Griffiths, E. J., Dooley, D., Cameron, R., Savić Kallesøe, S., John, N. S., Sehar, A., Gosal, G., Alexander, D., Chapel, M., Croxen, M. A., Delisle, B., Di Tullio, R., Gaston, D., Duggan, A., Guthrie, J. L., Horsman, M., Joshi, E., Kearny, L., … Hsiao, W. W. L. (2023). The DataHarmonizer: A tool for faster data harmonization, validation, aggregation and analysis of pathogen genomics contextual information. Microbial Genomics, 9(1), Article 000908. doi:10.1099/mgen.0.000908 · PubMed\n\n\nGriffiths, E. J., van Heusden, P., Tamuhla, T., Lulamba, E. T., Bedeker, A., Nichols, M., Christoffels, A., Tiffin, N., & Public Health Alliance for Genomic Epidemiology (PHA4GE) Ethics and Data Sharing Working Group. (2024). The PHA4GE Microbial Data-Sharing Accord: Establishing baseline consensus microbial data-sharing norms to facilitate cross-sectoral collaboration. BMJ Global Health, 9(10), Article e016474. doi:10.1136/bmjgh-2024-016474 · PubMed\n\n\nHarron, K. L., Doidge, J. C., Knight, H. E., Gilbert, R. E., Goldstein, H., Cromwell, D. A., & van der Meulen, J. H. (2017). A guide to evaluating linkage quality for the analysis of linked data. International Journal of Epidemiology, 46(5), 1699–1710. doi:10.1093/ije/dyx177 · PubMed\n\n\nHertz, M. I., & McNeill, A. S. (2024). Eleven quick tips for properly handling tabular data. PLOS Computational Biology, 20(11), Article e1012604. doi:10.1371/journal.pcbi.1012604 · PubMed\n\n\nKahn, M. G., Callahan, T. J., Barnard, J., Bauck, A. E., Brown, J., Davidson, B. N., Estiri, H., Goerg, C., Holve, E., Johnson, S. G., Liaw, S.-T., Hamilton-Lopez, M., Meeker, D., Ong, T. C., Ryan, P., Shang, N., Weiskopf, N. G., Weng, C., Zozus, M. N., & Schilling, L. (2016). A harmonized data quality assessment terminology and framework for the secondary use of electronic health record data. eGEMs, 4(1), Article 1244. doi:10.13063/2327-9214.1244 · PubMed\n\n\nKowalska-Krochmal, B., & Dudek-Wicher, R. (2021). The minimum inhibitory concentration of antibiotics: Methods, interpretation, clinical relevance. Pathogens, 10(2), Article 165. doi:10.3390/pathogens10020165 · PubMed\n\n\nLaufer Halpin, A., Mathers, A. J., Walsh, T. R., Zingg, W., Okeke, I. N., McDonald, L. C., Elkins, C. A., Harbarth, S., Peacock, S. J., Srinivasan, A., Bell, M., Pittet, D., Cardo, D., & 3rd Geneva Infection Prevention and Control Think Tank. (2025). A framework towards implementation of sequencing for antimicrobial-resistant and other health-care-associated pathogens. The Lancet Infectious Diseases, 25(4), e235–e244. doi:10.1016/S1473-3099(24)00729-1 · PubMed\n\n\nLulamba, T. E., Mutemaringa, T., & Tiffin, N. (2025). Ten quick tips for protecting health data using de-identification and perturbation of structured datasets. PLOS Computational Biology, 21(9), Article e1013507. doi:10.1371/journal.pcbi.1013507 · PubMed\n\n\nMicrosoft. (2026a, April 9). Merge queries overview. Microsoft Learn. learn.microsoft.com\n\n\nMicrosoft. (2026b, August 13). Table.Distinct. Microsoft Learn. learn.microsoft.com\n\n\nMicrosoft. (2026c, August 14). Data types in Power Query. Microsoft Learn. learn.microsoft.com\n\n\nOWASP Foundation. (n.d.-a). CSV injection. OWASP. Retrieved December 21, 2026, from community.owasp.org\n\n\nOWASP Foundation. (n.d.-b). Secrets management cheat sheet. OWASP Cheat Sheet Series. Retrieved December 21, 2026, from cheatsheetseries.owasp.org\n\n\nProctor, E., Silmere, H., Raghavan, R., Hovmand, P., Aarons, G., Bunger, A., Griffey, R., & Hensley, M. (2011). Outcomes for implementation research: Conceptual distinctions, measurement challenges, and research agenda. Administration and Policy in Mental Health and Mental Health Services Research, 38(2), 65–76. doi:10.1007/s10488-010-0319-7 · PubMed\n\n\nRaabe, N. J., Valek, A. L., Griffith, M. P., Mills, E., Waggle, K., Srinivasa, V. R., Ayres, A. M., Bradford, C., Creager, H. M., Pless, L. L., Sundermann, A. J., Van Tyne, D., Snyder, G. M., & Harrison, L. H. (2024). Real-time genomic epidemiologic investigation of a multispecies plasmid-associated hospital outbreak of NDM-5-producing Enterobacterales infections. International Journal of Infectious Diseases, 142, Article 106971. doi:10.1016/j.ijid.2024.02.014 · PubMed\n\n\nSherry, N. L., Horan, K. A., Ballard, S. A., Gonçalves da Silva, A., Gorrie, C. L., Schultz, M. B., Stevens, K., Valcanis, M., Sait, M. L., Stinear, T. P., Howden, B. P., & Seemann, T. (2023). An ISO-certified genomics workflow for identification and surveillance of antimicrobial resistance. Nature Communications, 14, Article 60. doi:10.1038/s41467-022-35713-4 · PubMed\n\n\nSherry, N. L., Lee, J. Y. H., Giulieri, S. G., Connor, C. H., Horan, K., Lacey, J. A., Lane, C. R., Carter, G. P., Seemann, T., Egli, A., Stinear, T. P., & Howden, B. P. (2025). Genomics for antimicrobial resistance—progress and future directions. Antimicrobial Agents and Chemotherapy, 69(5), Article e01082-24. doi:10.1128/aac.01082-24 · PubMed\n\n\nSundermann, A. J., Kumar, P., Griffith, M. P., Waggle, K. D., Rangachar Srinivasa, V., Raabe, N., Mills, E. G., Coyle, H., Ereifej, D., Creager, H. M., Ayres, A., Van Tyne, D., Pless, L. L., Snyder, G. M., Roberts, M., & Harrison, L. H. (2026). Real-time genomic surveillance for enhanced healthcare outbreak detection and control: Clinical and economic impact. Clinical Infectious Diseases, 82(1), 134–141. doi:10.1093/cid/ciaf216 · PubMed\n\n\nTorres, L. M., Johnson, J., Valentine, A., Brezak, A., Schneider, E. C., D’Angeli, M., Morgan, J., Brostrom-Smith, C., Hua, C. N., Tran, M., Lucas, D., De Leon, J. G., MacKellar, D., Dykema, P., Kauber, K. J., & Black, A. (2025). Integrating genomic data into public health surveillance for multidrug-resistant organisms, Washington, USA. Emerging Infectious Diseases, 31(13), 25–34. doi:10.3201/eid3113.241227 · PubMed\n\n\nU.S. Census Bureau. (2023, August 10). ZIP Code Tabulation Areas (ZCTAs). www.census.gov\n\n\nU.S. Department of Health and Human Services, Office for Civil Rights. (n.d.). Guidance regarding methods for de-identification of protected health information in accordance with the Health Insurance Portability and Accountability Act (HIPAA) Privacy Rule. Retrieved December 21, 2026, from www.hhs.gov\n\n\nVega-Lite. (n.d.). Aggregation. Retrieved December 21, 2026, from vega.github.io\n\n\nWickham, H. (2014). Tidy data. Journal of Statistical Software, 59(10), 1–23. doi:10.18637/jss.v059.i10\n\n\nWilkinson, M. D., Dumontier, M., Aalbersberg, I. J. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., … Mons, B. (2016). The FAIR guiding principles for scientific data management and stewardship. Scientific Data, 3, Article 160018. doi:10.1038/sdata.2016.18 · PubMed · Addendum\n\n\nWorld Health Organization. (2025). Global antibiotic resistance surveillance report 2025. www.who.int\n\n\nWorld Wide Web Consortium. (2024, December 12). Web Content Accessibility Guidelines (WCAG) 2.2. www.w3.org",
+    "crumbs": [
+      "References"
+    ]
+  }
+]

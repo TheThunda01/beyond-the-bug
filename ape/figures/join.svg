@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 344" width="580" height="344" role="img" aria-labelledby="title desc">
+<title id="title">Matching four observations to two isolates</title>
+<desc id="desc">A1 and A2 belong to A. B1 and B2 belong to B. A match on person adds four false pairs.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, DejaVu Sans, Libertinus Serif, sans-serif" fill="#142f3c">
+<text x="8" y="24" font-size="18" fill="#142f3c" font-weight="700" text-anchor="start">Match on isolate</text>
+<text x="256" y="24" font-size="17" fill="#142f3c" font-weight="700" text-anchor="middle">A1</text>
+<text x="337" y="24" font-size="17" fill="#142f3c" font-weight="700" text-anchor="middle">A2</text>
+<text x="418" y="24" font-size="17" fill="#142f3c" font-weight="700" text-anchor="middle">B1</text>
+<text x="499" y="24" font-size="17" fill="#142f3c" font-weight="700" text-anchor="middle">B2</text>
+<rect x="6" y="40" width="565" height="38" fill="#edf5f3"/>
+<text x="16" y="65" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Isolate A</text>
+<circle cx="256" cy="59" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<circle cx="337" cy="59" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<rect x="6" y="81" width="565" height="38" fill="#f4f6f7"/>
+<text x="16" y="106" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Isolate B</text>
+<circle cx="418" cy="100" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<circle cx="499" cy="100" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<text x="8" y="173" font-size="18" fill="#142f3c" font-weight="700" text-anchor="start">Match on person</text>
+<text x="256" y="173" font-size="17" fill="#142f3c" font-weight="700" text-anchor="middle">A1</text>
+<text x="337" y="173" font-size="17" fill="#142f3c" font-weight="700" text-anchor="middle">A2</text>
+<text x="418" y="173" font-size="17" fill="#142f3c" font-weight="700" text-anchor="middle">B1</text>
+<text x="499" y="173" font-size="17" fill="#142f3c" font-weight="700" text-anchor="middle">B2</text>
+<rect x="6" y="189" width="565" height="38" fill="#edf5f3"/>
+<text x="16" y="214" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Isolate A</text>
+<circle cx="256" cy="208" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<circle cx="337" cy="208" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<line x1="411" y1="201" x2="425" y2="215" stroke="#953b20" stroke-width="3"/>
+<line x1="411" y1="215" x2="425" y2="201" stroke="#953b20" stroke-width="3"/>
+<line x1="492" y1="201" x2="506" y2="215" stroke="#953b20" stroke-width="3"/>
+<line x1="492" y1="215" x2="506" y2="201" stroke="#953b20" stroke-width="3"/>
+<rect x="6" y="230" width="565" height="38" fill="#f4f6f7"/>
+<text x="16" y="255" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Isolate B</text>
+<line x1="249" y1="242" x2="263" y2="256" stroke="#953b20" stroke-width="3"/>
+<line x1="249" y1="256" x2="263" y2="242" stroke="#953b20" stroke-width="3"/>
+<line x1="330" y1="242" x2="344" y2="256" stroke="#953b20" stroke-width="3"/>
+<line x1="330" y1="256" x2="344" y2="242" stroke="#953b20" stroke-width="3"/>
+<circle cx="418" cy="249" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<circle cx="499" cy="249" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<circle cx="18" cy="316" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<text x="38" y="322" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Assigned correctly</text>
+<line x1="264" y1="309" x2="278" y2="323" stroke="#953b20" stroke-width="3"/>
+<line x1="264" y1="323" x2="278" y2="309" stroke="#953b20" stroke-width="3"/>
+<text x="294" y="322" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Assigned to the wrong isolate</text>
+</g>
+</svg>

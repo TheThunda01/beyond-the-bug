@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 318" width="580" height="318" role="img" aria-labelledby="title desc">
+<title id="title">KPC and NDM findings in six fictional isolates</title>
+<desc id="desc">Each target is detected in three of four assessed isolates. Isolates 1 and 2 have both.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, DejaVu Sans, Libertinus Serif, sans-serif" fill="#142f3c">
+<text x="10" y="22" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">Isolate</text>
+<text x="133" y="22" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">KPC</text>
+<text x="225" y="22" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">NDM</text>
+<text x="315" y="22" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">Status</text>
+<rect x="5" y="35" width="570" height="34" fill="#edf5f3"/>
+<text x="28" y="58" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">1</text>
+<text x="315" y="58" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Interpretable</text>
+<circle cx="150" cy="52" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<circle cx="245" cy="52" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<rect x="5" y="71" width="570" height="34" fill="#edf5f3"/>
+<text x="28" y="94" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">2</text>
+<text x="315" y="94" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Interpretable</text>
+<circle cx="150" cy="88" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<circle cx="245" cy="88" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<rect x="5" y="107" width="570" height="34" fill="#edf5f3"/>
+<text x="28" y="130" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">3</text>
+<text x="315" y="130" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Interpretable</text>
+<circle cx="150" cy="124" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<circle cx="245" cy="124" r="6" fill="#fff" stroke="#006864" stroke-width="2"/>
+<rect x="5" y="143" width="570" height="34" fill="#edf5f3"/>
+<text x="28" y="166" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">4</text>
+<text x="315" y="166" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Interpretable</text>
+<circle cx="150" cy="160" r="6" fill="#fff" stroke="#006864" stroke-width="2"/>
+<circle cx="245" cy="160" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<rect x="5" y="179" width="570" height="34" fill="#f3f2ee"/>
+<text x="28" y="202" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">5</text>
+<text x="315" y="202" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Not performed</text>
+<line x1="142" y1="196" x2="158" y2="196" stroke="#385562" stroke-width="2"/>
+<line x1="237" y1="196" x2="253" y2="196" stroke="#385562" stroke-width="2"/>
+<rect x="5" y="215" width="570" height="34" fill="#f3f2ee"/>
+<text x="28" y="238" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">6</text>
+<text x="315" y="238" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Pending</text>
+<line x1="142" y1="232" x2="158" y2="232" stroke="#385562" stroke-width="2"/>
+<line x1="237" y1="232" x2="253" y2="232" stroke="#385562" stroke-width="2"/>
+<circle cx="18" cy="284" r="6" fill="#006864" stroke="#006864" stroke-width="2"/>
+<text x="36" y="290" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Detected</text>
+<circle cx="175" cy="284" r="6" fill="#fff" stroke="#006864" stroke-width="2"/>
+<text x="192" y="290" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Not detected</text>
+<line x1="368" y1="284" x2="384" y2="284" stroke="#385562" stroke-width="2"/>
+<text x="394" y="290" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">No final result</text>
+</g>
+</svg>

@@ -4,29 +4,29 @@
     "href": "index.html",
     "title": "Beyond the Bug",
     "section": "",
-    "text": "About this book\nWhen more countries contribute data, an average can change even if the mean among those present in both years moves in the opposite direction. In Beyond the Bug, Brandon Huynh examines how to read antimicrobial resistance surveillance through two worked examples.",
+    "text": "Books\nBrandon Huynh · December 2026 editions",
     "crumbs": [
-      "About this book"
+      "Books"
     ]
   },
   {
-    "objectID": "index.html#who-contributed-to-the-count",
-    "href": "index.html#who-contributed-to-the-count",
+    "objectID": "index.html#books",
+    "href": "index.html#books",
     "title": "Beyond the Bug",
-    "section": "1. Who contributed to the count?",
-    "text": "1. Who contributed to the count?\nWHO counted 25 reporting countries in 2016 and 104 in 2023. Try the overlap exercise to see why a net increase of 79 cannot tell us how many countries reported for the first time.\nRead chapter 1",
+    "section": "",
+    "text": "Applied Practice Experience · APE\n\nA Reproducible Framework for Antimicrobial Resistance Data Integration and Genomic Visualization\nTwo reports each show six records and three laboratory links. Did they keep the same records? Follow three synthetic examples through selection, linkage, and display.\n\nRead the APE PDF EPUB\n\n\n\n\n\n\n\n\n\nIntegrative Learning Experience · ILE\n\nGenomic Epidemiology for Antimicrobial Resistance: Evidence, Workflows, and Public Health Practice\nSeven isolates raise a question about a shared exposure. Weigh the evidence from a fictional hospital and decide what to investigate next.\n\nRead the ILE PDF EPUB",
     "crumbs": [
-      "About this book"
+      "Books"
     ]
   },
   {
-    "objectID": "index.html#can-the-direction-change",
-    "href": "index.html#can-the-direction-change",
+    "objectID": "index.html#studies",
+    "href": "index.html#studies",
     "title": "Beyond the Bug",
-    "section": "2. Can the direction change?",
-    "text": "2. Can the direction change?\nCompare two bloodstream infection indicators over nine years. Changing the group of reporters reverses the direction of the mean change for some pairs of years. Look up a comparison, then see what happens when you omit each reporter in turn.\nRead chapter 2",
+    "section": "Interactive studies",
+    "text": "Interactive studies\nThe two companion chapters use public data from the World Health Organization (WHO). Both include a worked example and a downloadable dataset.\n\n1. Who contributed to the count?\nWHO counted 25 reporting countries in 2016 and 104 in 2023. Try the overlap exercise to see why a net increase of 79 cannot tell us how many countries reported for the first time.\nRead chapter 1\n\n\n2. Can the direction change?\nCompare two bloodstream infection indicators over nine years. Changing the group of reporters reverses the direction of the mean change for some pairs of years. Look up a comparison, then see what happens when you omit each reporter in turn.\nRead chapter 2",
     "crumbs": [
-      "About this book"
+      "Books"
     ]
   },
   {
@@ -36,7 +36,7 @@
     "section": "Check the calculations",
     "text": "Check the calculations\nThe source repository includes the two participation counts, 72 indicator comparisons, study methods and acknowledgements.",
     "crumbs": [
-      "About this book"
+      "Books"
     ]
   },
   {
