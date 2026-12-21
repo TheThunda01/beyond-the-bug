@@ -1,0 +1,45 @@
+# About the guide {.unnumbered}
+
+::: {.content-visible when-format="html" unless-format="epub"}
+::: {.edition-links}
+[All books](../index.html) [PDF](beyond-the-bug-ape.pdf){download="beyond-the-bug-ape.pdf"} [EPUB](beyond-the-bug-ape.epub){download="beyond-the-bug-ape.epub"}
+:::
+:::
+
+**Applied Practice Experience (APE)**\
+Original capstone, December 2025. Public teaching edition, December 2026.
+
+## Abstract
+
+Two summaries of the same eight investigations each contain six rows. They disagree about which records to keep. A second example assigns four observations to two isolates. Changing the link creates four false pairings while preserving the number of distinct isolates. A third example shows why two detection percentages can legitimately add up to 150%.
+
+This guide follows these fictional examples through record selection, linkage, visualization, and review. It proposes checks for Excel, Data-flo, and Microreact that a reader can also perform on paper. Each check starts with a question about what one row represents. The examples demonstrate how an error could arise and how to find it. They provide no estimate of performance in a working surveillance system.
+
+*Keywords:* antimicrobial resistance, public health informatics, record linkage, data quality
+
+## How to use this edition
+
+Begin with [the eight records](selection.qmd#table-groups). Choose the record you would keep for each person and month before comparing the two rules. Then follow a laboratory observation into a chart. Ask which observation you would lose if you saved only the summary.
+
+::: {.content-visible when-format="html" unless-format="epub"}
+### Choosing a record
+
+[1. Which records reached the export?](question.qmd#ch-question)\
+[2. Scope and methods](methods.qmd#ch-methods)\
+[3. Reconstructing an export](selection.qmd#ch-selection)
+
+### From observation to release
+
+[4. Preserving relationships between observations](observations.qmd#ch-observations)\
+[5. From source files to a reviewed export](export.qmd#ch-export)\
+[6. What a visualization can show](visualization.qmd#ch-visualization)\
+[7. Deciding who can receive a release](release.qmd#ch-release)
+
+### Evaluation and interpretation
+
+[8. How to evaluate the workflow](evaluation.qmd#ch-evaluation)\
+[9. Discussion](discussion.qmd#ch-discussion)\
+[10. Conclusion](conclusion.qmd#ch-conclusion)
+
+[References](references.qmd#ch-references)
+:::

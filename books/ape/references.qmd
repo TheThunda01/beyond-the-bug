@@ -1,0 +1,157 @@
+# References {#ch-references .unnumbered}
+
+::: {#bib-afolayan-2021 .book-entry}
+Afolayan, A. O., Bernal, J. F., Gayeta, J. M., Masim, M. L., Shamanna, V., Abrudan, M., Abudahab, K., Argimón, S., Carlos, C. C., Sia, S., Ravikumar, K. L., Okeke, I. N., Donado-Godoy, P., Aanensen, D. M., Underwood, A., & NIHR Global Health Research Unit on Genomic Surveillance of Antimicrobial Resistance. (2021). Overcoming data bottlenecks in genomic pathogen surveillance. *Clinical Infectious Diseases, 73*(Suppl. 4), S267–S274. [doi:10.1093/cid/ciab785](https://doi.org/10.1093/cid/ciab785) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/34850839/)
+:::
+
+::: {#bib-argimon-2016 .book-entry}
+Argimón, S., Abudahab, K., Goater, R. J. E., Fedosejev, A., Bhai, J., Glasner, C., Feil, E. J., Holden, M. T. G., Yeats, C. A., Grundmann, H., Spratt, B. G., & Aanensen, D. M. (2016). Microreact: Visualizing and sharing data for genomic epidemiology and phylogeography. *Microbial Genomics, 2*(11), Article e000093. [doi:10.1099/mgen.0.000093](https://doi.org/10.1099/mgen.0.000093) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/28348833/)
+:::
+
+::: {#bib-blane-2024 .book-entry}
+Blane, B., Raven, K. E., Brown, N. M., Harrison, E. M., Coll, F., Thaxter, R., Enoch, D. A., Gouliouris, T., Leek, D., Girgis, S. T., Akram, A., Matuszewska, M., Rhodes, P., Parkhill, J., & Peacock, S. J. (2024). Evaluating the impact of genomic epidemiology of methicillin-resistant *Staphylococcus aureus* (MRSA) on hospital infection prevention and control decisions. *Microbial Genomics, 10*(4), Article 001235. [doi:10.1099/mgen.0.001235](https://doi.org/10.1099/mgen.0.001235) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38630616/)
+:::
+
+::: {#bib-bromanwoo-2018 .book-entry}
+Broman, K. W., & Woo, K. H. (2018). Data organization in spreadsheets. *The American Statistician, 72*(1), 2–10. [doi:10.1080/00031305.2017.1375989](https://doi.org/10.1080/00031305.2017.1375989)
+:::
+
+::: {#bib-carroll-2020 .book-entry}
+Carroll, S. R., Garba, I., Figueroa-Rodríguez, O. L., Holbrook, J., Lovett, R., Materechera, S., Parsons, M., Raseroka, K., Rodriguez-Lonebear, D., Rowe, R., Sara, R., Walker, J. D., Anderson, J., & Hudson, M. (2020). The CARE principles for Indigenous data governance. *Data Science Journal, 19*(1), Article 43. [doi:10.5334/dsj-2020-043](https://doi.org/10.5334/dsj-2020-043)
+:::
+
+::: {#bib-cdc-2023 .book-entry}
+Centers for Disease Control and Prevention. (2023). *Carbapenemase-producing organisms (CPO): 2023 case definition*. [ndc.services.cdc.gov](https://ndc.services.cdc.gov/case-definitions/carbapenemase-producing-organisms-cpo-2023/)
+:::
+
+::: {#bib-cdc-2026 .book-entry}
+Centers for Disease Control and Prevention. (2026, November 20). *Laboratory testing for Klebsiella pneumoniae carbapenemase (KPC) and New Delhi metallo-β-lactamase (NDM) in Gram-negative bacteria*. [www.cdc.gov](https://www.cdc.gov/gram-negative-bacteria/php/laboratories/index.html)
+:::
+
+::: {#bib-cgps-nda .book-entry}
+Centre for Genomic Pathogen Surveillance. (n.d.-a). *Access control and project sharing*. Microreact. Retrieved December 21, 2026, from [docs.microreact.org](https://docs.microreact.org/instructions/access-control-and-project-sharing)
+:::
+
+::: {#bib-cgps-ndb .book-entry}
+Centre for Genomic Pathogen Surveillance. (n.d.-b). *Custom charts*. Microreact. Retrieved December 21, 2026, from [docs.microreact.org](https://docs.microreact.org/instructions/adding-and-editing-panels/charts-panel/custom-charts)
+:::
+
+::: {#bib-cgps-ndc .book-entry}
+Centre for Genomic Pathogen Surveillance. (n.d.-c). *export-to-csv-file*. Data-flo. Retrieved December 21, 2026, from [cgps.gitbook.io](https://cgps.gitbook.io/data-flo/reference-guide/export-to-csv-file)
+:::
+
+::: {#bib-cgps-ndd .book-entry}
+Centre for Genomic Pathogen Surveillance. (n.d.-d). *export-to-microreact-project*. Data-flo. Retrieved December 21, 2026, from [cgps.gitbook.io](https://cgps.gitbook.io/data-flo/reference-guide/export-to-microreact-project)
+:::
+
+::: {#bib-duval-2023 .book-entry}
+Duval, A., Opatowski, L., & Brisse, S. (2023). Defining genomic epidemiology thresholds for common-source bacterial outbreaks: A modelling study. *The Lancet Microbe, 4*(5), e349–e357. [doi:10.1016/S2666-5247(22)00380-9](https://doi.org/10.1016/S2666-5247(22)00380-9) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/37003286/)
+:::
+
+::: {#bib-gilbert-2018 .book-entry}
+Gilbert, R., Lafferty, R., Hagger-Johnson, G., Harron, K., Zhang, L.-C., Smith, P., Dibben, C., & Goldstein, H. (2018). GUILD: GUidance for Information about Linking Data sets. *Journal of Public Health, 40*(1), 191–198. [doi:10.1093/pubmed/fdx037](https://doi.org/10.1093/pubmed/fdx037) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/28369581/)
+:::
+
+::: {#bib-gill-2023 .book-entry}
+Gill, I. S., Griffiths, E. J., Dooley, D., Cameron, R., Savić Kallesøe, S., John, N. S., Sehar, A., Gosal, G., Alexander, D., Chapel, M., Croxen, M. A., Delisle, B., Di Tullio, R., Gaston, D., Duggan, A., Guthrie, J. L., Horsman, M., Joshi, E., Kearny, L., … Hsiao, W. W. L. (2023). The DataHarmonizer: A tool for faster data harmonization, validation, aggregation and analysis of pathogen genomics contextual information. *Microbial Genomics, 9*(1), Article 000908. [doi:10.1099/mgen.0.000908](https://doi.org/10.1099/mgen.0.000908) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36748616/)
+:::
+
+::: {#bib-griffiths-2024 .book-entry}
+Griffiths, E. J., van Heusden, P., Tamuhla, T., Lulamba, E. T., Bedeker, A., Nichols, M., Christoffels, A., Tiffin, N., & Public Health Alliance for Genomic Epidemiology (PHA4GE) Ethics and Data Sharing Working Group. (2024). The PHA4GE Microbial Data-Sharing Accord: Establishing baseline consensus microbial data-sharing norms to facilitate cross-sectoral collaboration. *BMJ Global Health, 9*(10), Article e016474. [doi:10.1136/bmjgh-2024-016474](https://doi.org/10.1136/bmjgh-2024-016474) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39477336/)
+:::
+
+::: {#bib-harron-2017 .book-entry}
+Harron, K. L., Doidge, J. C., Knight, H. E., Gilbert, R. E., Goldstein, H., Cromwell, D. A., & van der Meulen, J. H. (2017). A guide to evaluating linkage quality for the analysis of linked data. *International Journal of Epidemiology, 46*(5), 1699–1710. [doi:10.1093/ije/dyx177](https://doi.org/10.1093/ije/dyx177) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/29025131/)
+:::
+
+::: {#bib-hertzmcneill-2024 .book-entry}
+Hertz, M. I., & McNeill, A. S. (2024). Eleven quick tips for properly handling tabular data. *PLOS Computational Biology, 20*(11), Article e1012604. [doi:10.1371/journal.pcbi.1012604](https://doi.org/10.1371/journal.pcbi.1012604) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39602455/)
+:::
+
+::: {#bib-kahn-2016 .book-entry}
+Kahn, M. G., Callahan, T. J., Barnard, J., Bauck, A. E., Brown, J., Davidson, B. N., Estiri, H., Goerg, C., Holve, E., Johnson, S. G., Liaw, S.-T., Hamilton-Lopez, M., Meeker, D., Ong, T. C., Ryan, P., Shang, N., Weiskopf, N. G., Weng, C., Zozus, M. N., & Schilling, L. (2016). A harmonized data quality assessment terminology and framework for the secondary use of electronic health record data. *eGEMs, 4*(1), Article 1244. [doi:10.13063/2327-9214.1244](https://doi.org/10.13063/2327-9214.1244) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/27713905/)
+:::
+
+::: {#bib-kowalskakrochmaldudekwicher-2021 .book-entry}
+Kowalska-Krochmal, B., & Dudek-Wicher, R. (2021). The minimum inhibitory concentration of antibiotics: Methods, interpretation, clinical relevance. *Pathogens, 10*(2), Article 165. [doi:10.3390/pathogens10020165](https://doi.org/10.3390/pathogens10020165) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33557078/)
+:::
+
+::: {#bib-lauferhalpin-2025 .book-entry}
+Laufer Halpin, A., Mathers, A. J., Walsh, T. R., Zingg, W., Okeke, I. N., McDonald, L. C., Elkins, C. A., Harbarth, S., Peacock, S. J., Srinivasan, A., Bell, M., Pittet, D., Cardo, D., & 3rd Geneva Infection Prevention and Control Think Tank. (2025). A framework towards implementation of sequencing for antimicrobial-resistant and other health-care-associated pathogens. *The Lancet Infectious Diseases, 25*(4), e235–e244. [doi:10.1016/S1473-3099(24)00729-1](https://doi.org/10.1016/S1473-3099(24)00729-1) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39832513/)
+:::
+
+::: {#bib-lulamba-2025 .book-entry}
+Lulamba, T. E., Mutemaringa, T., & Tiffin, N. (2025). Ten quick tips for protecting health data using de-identification and perturbation of structured datasets. *PLOS Computational Biology, 21*(9), Article e1013507. [doi:10.1371/journal.pcbi.1013507](https://doi.org/10.1371/journal.pcbi.1013507) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40986522/)
+:::
+
+::: {#bib-microsoft-2026a .book-entry}
+Microsoft. (2026a, April 9). *Merge queries overview*. Microsoft Learn. [learn.microsoft.com](https://learn.microsoft.com/en-us/power-query/merge-queries-overview)
+:::
+
+::: {#bib-microsoft-2026b .book-entry}
+Microsoft. (2026b, August 13). *Table.Distinct*. Microsoft Learn. [learn.microsoft.com](https://learn.microsoft.com/en-us/powerquery-m/table-distinct)
+:::
+
+::: {#bib-microsoft-2026c .book-entry}
+Microsoft. (2026c, August 14). *Data types in Power Query*. Microsoft Learn. [learn.microsoft.com](https://learn.microsoft.com/en-us/power-query/data-types)
+:::
+
+::: {#bib-owaspfoundation-nda .book-entry}
+OWASP Foundation. (n.d.-a). *CSV injection*. OWASP. Retrieved December 21, 2026, from [community.owasp.org](https://community.owasp.org/attacks/CSV_Injection)
+:::
+
+::: {#bib-owaspfoundation-ndb .book-entry}
+OWASP Foundation. (n.d.-b). *Secrets management cheat sheet*. OWASP Cheat Sheet Series. Retrieved December 21, 2026, from [cheatsheetseries.owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
+:::
+
+::: {#bib-proctor-2011 .book-entry}
+Proctor, E., Silmere, H., Raghavan, R., Hovmand, P., Aarons, G., Bunger, A., Griffey, R., & Hensley, M. (2011). Outcomes for implementation research: Conceptual distinctions, measurement challenges, and research agenda. *Administration and Policy in Mental Health and Mental Health Services Research, 38*(2), 65–76. [doi:10.1007/s10488-010-0319-7](https://doi.org/10.1007/s10488-010-0319-7) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/20957426/)
+:::
+
+::: {#bib-raabe-2024 .book-entry}
+Raabe, N. J., Valek, A. L., Griffith, M. P., Mills, E., Waggle, K., Srinivasa, V. R., Ayres, A. M., Bradford, C., Creager, H. M., Pless, L. L., Sundermann, A. J., Van Tyne, D., Snyder, G. M., & Harrison, L. H. (2024). Real-time genomic epidemiologic investigation of a multispecies plasmid-associated hospital outbreak of NDM-5-producing Enterobacterales infections. *International Journal of Infectious Diseases, 142*, Article 106971. [doi:10.1016/j.ijid.2024.02.014](https://doi.org/10.1016/j.ijid.2024.02.014) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38373647/)
+:::
+
+::: {#bib-sherry-2023 .book-entry}
+Sherry, N. L., Horan, K. A., Ballard, S. A., Gonçalves da Silva, A., Gorrie, C. L., Schultz, M. B., Stevens, K., Valcanis, M., Sait, M. L., Stinear, T. P., Howden, B. P., & Seemann, T. (2023). An ISO-certified genomics workflow for identification and surveillance of antimicrobial resistance. *Nature Communications, 14*, Article 60. [doi:10.1038/s41467-022-35713-4](https://doi.org/10.1038/s41467-022-35713-4) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36599823/)
+:::
+
+::: {#bib-sherry-2025 .book-entry}
+Sherry, N. L., Lee, J. Y. H., Giulieri, S. G., Connor, C. H., Horan, K., Lacey, J. A., Lane, C. R., Carter, G. P., Seemann, T., Egli, A., Stinear, T. P., & Howden, B. P. (2025). Genomics for antimicrobial resistance—progress and future directions. *Antimicrobial Agents and Chemotherapy, 69*(5), Article e01082-24. [doi:10.1128/aac.01082-24](https://doi.org/10.1128/aac.01082-24) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40227048/)
+:::
+
+::: {#bib-sundermann-2026 .book-entry}
+Sundermann, A. J., Kumar, P., Griffith, M. P., Waggle, K. D., Rangachar Srinivasa, V., Raabe, N., Mills, E. G., Coyle, H., Ereifej, D., Creager, H. M., Ayres, A., Van Tyne, D., Pless, L. L., Snyder, G. M., Roberts, M., & Harrison, L. H. (2026). Real-time genomic surveillance for enhanced healthcare outbreak detection and control: Clinical and economic impact. *Clinical Infectious Diseases, 82*(1), 134–141. [doi:10.1093/cid/ciaf216](https://doi.org/10.1093/cid/ciaf216) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40302215/)
+:::
+
+::: {#bib-torres-2025 .book-entry}
+Torres, L. M., Johnson, J., Valentine, A., Brezak, A., Schneider, E. C., D’Angeli, M., Morgan, J., Brostrom-Smith, C., Hua, C. N., Tran, M., Lucas, D., De Leon, J. G., MacKellar, D., Dykema, P., Kauber, K. J., & Black, A. (2025). Integrating genomic data into public health surveillance for multidrug-resistant organisms, Washington, USA. *Emerging Infectious Diseases, 31*(13), 25–34. [doi:10.3201/eid3113.241227](https://doi.org/10.3201/eid3113.241227) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40359067/)
+:::
+
+::: {#bib-uscensusbureau-2023 .book-entry}
+U.S. Census Bureau. (2023, August 10). *ZIP Code Tabulation Areas (ZCTAs)*. [www.census.gov](https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html)
+:::
+
+::: {#bib-hhs-nd .book-entry}
+U.S. Department of Health and Human Services, Office for Civil Rights. (n.d.). *Guidance regarding methods for de-identification of protected health information in accordance with the Health Insurance Portability and Accountability Act (HIPAA) Privacy Rule*. Retrieved December 21, 2026, from [www.hhs.gov](https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html)
+:::
+
+::: {#bib-vegalite-nd .book-entry}
+Vega-Lite. (n.d.). *Aggregation*. Retrieved December 21, 2026, from [vega.github.io](https://vega.github.io/vega-lite/docs/aggregate.html)
+:::
+
+::: {#bib-wickham-2014 .book-entry}
+Wickham, H. (2014). Tidy data. *Journal of Statistical Software, 59*(10), 1–23. [doi:10.18637/jss.v059.i10](https://doi.org/10.18637/jss.v059.i10)
+:::
+
+::: {#bib-wilkinson-2016 .book-entry}
+Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., … Mons, B. (2016). The FAIR guiding principles for scientific data management and stewardship. *Scientific Data, 3*, Article 160018. [doi:10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/26978244/) · [Addendum](https://doi.org/10.1038/s41597-019-0009-6)
+:::
+
+::: {#bib-worldhealthorganization-2025 .book-entry}
+World Health Organization. (2025). *Global antibiotic resistance surveillance report 2025*. [www.who.int](https://www.who.int/publications/i/item/9789240116337)
+:::
+
+::: {#bib-worldwidewebconsortium-2024 .book-entry}
+World Wide Web Consortium. (2024, December 12). *Web Content Accessibility Guidelines (WCAG) 2.2*. [www.w3.org](https://www.w3.org/TR/2024/REC-WCAG22-20241212/)
+:::

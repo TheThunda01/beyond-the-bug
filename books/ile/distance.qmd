@@ -1,0 +1,33 @@
+# 4. How close is closely related? {#ch-distance}
+
+## Teach
+
+In a hypothetical example, two laboratories each report two allele differences between a pair of isolates. One comparison covered 2,000 loci and the other covered 600. The counts agree. The amount of information behind them differs, and there is no guarantee that the two laboratories assessed the same regions. Even dividing by the number of loci would leave that problem unresolved.
+
+Classical multilocus sequence typing (MLST) assigns a sequence type to an allele profile at a defined set of loci. A shared type supplies a useful lineage name, but considerable diversity may remain elsewhere. Core-genome and whole-genome MLST extend the comparison across larger sets of loci. One changed allele can contain several nucleotide differences, and missing loci can reduce the set available for comparison ([Jolley et al., 2018](references.qmd#bib-jolley-2018); [Jolley & Maiden, 2010](references.qmd#bib-jolleymaiden-2010)). A report should name the scheme and its version and explain how it handled missing information.
+
+A comparison based on single-nucleotide polymorphisms (SNPs) asks about eligible nucleotide positions. Reference choice, data quality, and exclusions determine which positions contribute. A genome-wide label can obscure how few positions qualified for comparison ([Croucher et al., 2015](references.qmd#bib-croucher-2015); [Didelot & Wilson, 2015](references.qmd#bib-didelotwilson-2015)). A different approach estimates overall similarity from a sample of short sequence words called k-mers ([Ondov et al., 2016](references.qmd#bib-ondov-2016)). That estimate cannot be read as the number of observed nucleotide differences between two isolates.
+
+Recombination complicates the relationship between distance and time. A single imported region can account for many differences. Counting each as an independent change along a lineage could make recent relatives appear more distant. A dense block of differences alone cannot establish how it arose. Excluding a region from a comparison of clonal ancestry can also set aside information relevant to the history of resistance ([Croucher et al., 2015](references.qmd#bib-croucher-2015); [Didelot & Wilson, 2015](references.qmd#bib-didelotwilson-2015)).
+
+## Do
+
+In the fictional hospital, E01 shares the NDM-5 finding with several *K. pneumoniae* isolates. A comparison of bacterial lineages within *K. pneumoniae* leaves a separate question unanswered. Could the resistance determinant in E01 and those in the other species share a history? A plasmid is a genetic element that can carry a resistance gene. A shared gene name alone cannot establish that two isolates carry the same plasmid ([Djordjevic et al., 2024](references.qmd#bib-djordjevic-2024); [Raabe et al., 2024](references.qmd#bib-raabe-2024)).
+
+A published hospital investigation illustrates how much more evidence that claim requires. Investigators reported 19 isolates from 15 patients across seven bacterial species carrying the same NDM-5 plasmid. They combined genomic and epidemiological evidence to examine the movement of the plasmid alongside the spread of bacterial strains. The fictional case provides only the shared resistance finding across species. The evidence needed to draw the published study’s conclusion is absent here ([Raabe et al., 2024](references.qmd#bib-raabe-2024)).
+
+[Figure 2](#diagram-network) gives a separate mathematical example. A network connects pairs with at most two differences. A and B differ by two, B and C by two, and A and C by four. All three belong to one connected group because a path runs through B. A and C fail the pairwise criterion. Coloring the three alike can conceal that distinction, even when every line in the diagram is correct.
+
+::: {#diagram-network .book-exhibit}
+**Figure 2. One connected group with two qualifying pairs**
+
+![](figures/network.svg){fig-alt="A and B differ by two, as do B and C. A and C are four apart and have no direct edge." width=100%}
+
+*Note.* Author’s synthetic network. The teal lines show pairs that meet the example rule. The lower bracket reports the endpoint distance. The rule has no clinical interpretation.
+:::
+
+## Act
+
+A useful report states why the team chose a particular comparison and what consequence follows from a qualifying result. A rule for deciding which records deserve review needs different evidence from a claim that two people shared an exposure. In a model of single-strain outbreaks from a common food or environmental source, the expected distances depended on outbreak duration and mutation rate. The model excluded person-to-person transmission ([Duval et al., 2023](references.qmd#bib-duval-2023)). That model cannot resolve the route of exposure in this hospital.
+
+For the hospital team, the most useful description names the isolates compared, the available information, the treatment of missing regions and recombination, and the basis for grouping. It also explains which background isolates were available. A lineage common in the surrounding population may appear distinctive in a display limited to one ward. A European survey drew on a much wider comparison group, with clinical isolates from 244 hospitals in 32 countries ([David et al., 2019](references.qmd#bib-david-2019)). Describing the population behind the display helps the reader judge how much weight to give a close match ([Jamal et al., 2021](references.qmd#bib-jamal-2021); [Snitkin et al., 2012](references.qmd#bib-snitkin-2012); [Torres et al., 2025](references.qmd#bib-torres-2025)).

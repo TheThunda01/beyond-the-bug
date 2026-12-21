@@ -1,2 +1,4 @@
 data/reporter-comparison.csv text eol=lf
 figures/reporter-comparison.svg text eol=lf
+books/**/*.csv text eol=lf
+books/**/*.svg text eol=lf

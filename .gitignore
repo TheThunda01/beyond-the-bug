@@ -4,3 +4,11 @@ __pycache__/
 
 **/*.quarto_ipynb
 /scripts/panel-data.js
+
+/books/*/_book/
+/books/*/.quarto/
+/books/*/reader.css
+/books/*/epub.css
+/books/*/index.typ
+/books/*/cover.png
+/books/*/catalog.xml

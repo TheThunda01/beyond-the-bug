@@ -1,0 +1,25 @@
+# 5. When does the evidence justify a shared-exposure investigation? {#ch-exposure}
+
+## Teach
+
+The hospital team can now distinguish three questions. Which isolates appear closely related? Which people or sources had a plausible opportunity for contact? How much evidence supports a particular route and direction of transmission? A convincing answer to the first question can coexist with unresolved answers to the other two.
+
+In the published investigation at the National Institutes of Health Clinical Center, investigators examined variation within patients alongside the movements of patients through the hospital. Possible unrecognized carriage helped explain why the order of detection alone could not reconstruct the outbreak. Several histories can fit the same sampled organisms when people or intermediate events escape observation ([Snitkin et al., 2012](references.qmd#bib-snitkin-2012)).
+
+The strength of a proposed link also depends on how investigators gathered the evidence. A suspected ward exposure may determine which isolates enter the comparison. A genomic finding may then determine whose records receive close attention. Agreement between the two sources remains informative, but the exposure history and genomic result are less independent than they might appear. A report should describe how the investigation narrowed its focus ([Jamal et al., 2021](references.qmd#bib-jamal-2021); [Torres et al., 2025](references.qmd#bib-torres-2025)).
+
+## Do
+
+P01 and P02 had overlapping stays in Unit A. Their isolates, K01 and K02, differ by one in the synthetic comparison. Together, those findings justify investigating a shared exposure. P01 later stayed in Unit B during part of P03’s stay. Once K03 has an accepted comparison, that second overlap gives the team a reason to look beyond Unit A. The evidence leaves open a common source, an unobserved intermediary, and separate introductions of a circulating lineage.
+
+P04 also spent time in Unit A while P02 was there. Yet K04 carries a different listed mechanism and is farther from the other four isolates in the comparison. The findings weigh against including K04 in the proposed close clonal group. That judgment addresses one hypothesis. P04 still warrants the individual response appropriate to the finding, and the team can consider other exposures separately.
+
+Device D is the hardest observation to interpret because the genomic agreement looks so compelling. A device could have exposed several people, acquired the organism from someone who used it, or encountered the same source as the patients. The hospital has a collection date for ENV01 and no established sequence of device use. An unavailable equipment log would leave an exposure unassessable. A complete log showing no compatible use would weigh against that particular explanation.
+
+## Act
+
+A defensible interim assessment would prioritize review of the overlapping stays and equipment histories across Units A and B. The infection prevention lead could identify the encounters under review, document which records were available, and revisit the assessment when the device history becomes available. Any precautions or notifications required by local policy remain in effect while those questions are open ([Centers for Disease Control and Prevention, 2025](references.qmd#bib-cdc-2025)).
+
+Genomic evidence can also help a team narrow an investigation. In a published study of methicillin-resistant *Staphylococcus aureus*, review prompted additional infection prevention actions in 14 of 17 clusters consistent with hospital transmission. In a separate set of 38 suspected outbreaks, patients had overlapping ward stays but unrelated isolates. Investigators scaled back their response in six of those situations. The study documented changes in decisions. The counts alone cannot establish how many infections those decisions prevented ([Blane et al., 2024](references.qmd#bib-blane-2024)).
+
+For the fictional hospital, a useful record would retain both the initial uncertainty about K03 and the later evidence for including it. It would distinguish that change from the evidence against including K04 and from the open question about Device D. Preserving those three judgments requires a data structure that keeps an isolate, an analysis, and an exposure separate even when they appear together in one report.

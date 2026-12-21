@@ -257,3 +257,70 @@ nav .breadcrumb-item > a { display: inline-block; min-height: 26px; line-height:
 @media print {
   .panel-controls, #panel-grid, .panel-bottom, .panel-compass, .panel-help, #panel-choice { display: none; }
 }
+
+/* The two book covers share their typography with the downloadable editions. */
+#books > h2 { margin-bottom: .65rem; }
+#books > p { font-size: .97rem; margin-block: .35rem 1.2rem; color: #415b68; }
+.volume {
+  --volume-color: #006864;
+  display: grid;
+  grid-template-columns: minmax(110px, 23%) minmax(0, 1fr);
+  gap: clamp(1.35rem, 2.7vw, 2rem);
+  padding: 1.5rem .15rem;
+  align-items: center;
+  border-block-start: 2px solid var(--volume-color);
+}
+.volume.integrative { --volume-color: #923f22; }
+.volume-art p, .volume-copy p { margin: 0; }
+main.content .volume-art img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  margin: .4rem auto;
+  border: 1px solid #ccd8d9;
+  box-shadow: 1px 2px 0 #c4d0d2, 3px 5px 0 #f9f9f5, 5px 7px 0 #d6dfe0, 6px 15px 22px #17333e18;
+}
+.volume .series {
+  font-size: .83rem;
+  font-weight: 700;
+  color: var(--volume-color);
+  letter-spacing: .047em;
+}
+.volume-copy h3 {
+  font: 600 clamp(1.24rem, 2vw, 1.55rem)/1.21 Georgia, "Times New Roman", serif;
+  letter-spacing: -.015em;
+  margin: .24rem 0 .72rem;
+  text-wrap: balance;
+}
+.volume-copy p { font-size: 1rem; line-height: 1.56; }
+.volume .formats p { display: flex; flex-wrap: wrap; gap: .15rem .8rem; margin-top: 1rem; align-items: center; }
+.volume .formats a {
+  color: var(--volume-color);
+  font-size: .96rem;
+  padding: .66rem .3rem;
+  min-height: 44px;
+  font-weight: 650;
+}
+main.content .volume .formats .chapter-link {
+  color: white;
+  background: var(--volume-color);
+  padding: .7rem .95rem;
+}
+@media (max-width: 570px) {
+  .volume { display: block; padding-block: 1.25rem; }
+  .volume-art { display: none; }
+  .volume .series { font-size: .81rem; letter-spacing: .02em; }
+  .volume .formats p { column-gap: .52rem; }
+  .volume-copy h3 { margin-top: .5rem; font-size: 1.3rem; }
+}
+
+/* The title metadata also feeds search engines and ebook readers. */
+#title-block-header .description { display: none; }
+.sidebar .quarto-navigation-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  min-height: 36px;
+}
+main.content .anchored { padding-inline-end: .85rem; }

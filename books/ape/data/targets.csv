@@ -1,0 +1,7 @@
+isolate,status,KPC,NDM
+1,interpretable,detected,detected
+2,interpretable,detected,detected
+3,interpretable,detected,not_detected
+4,interpretable,not_detected,detected
+5,not_performed,,
+6,pending,,

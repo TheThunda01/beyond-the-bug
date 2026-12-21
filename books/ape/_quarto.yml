@@ -1,0 +1,79 @@
+project:
+  type: book
+  pre-render:
+    - python3 ../../scripts/edition_styles.py
+  post-render:
+    - python3 ../../scripts/reader.py
+
+book:
+  title: "Beyond the Bug"
+  subtitle: "A Reproducible Framework for Antimicrobial Resistance Data Integration and Genomic Visualization"
+  author: "Brandon Huynh"
+  date: "2026-12-21"
+  date-format: "YYYY-MM-DD"
+  description: "An applied guide to selecting, linking and displaying antimicrobial resistance observations, with synthetic examples by Brandon Huynh."
+  output-file: "beyond-the-bug-ape"
+  site-url: "https://thethunda01.github.io/beyond-the-bug/ape/"
+  downloads: [epub]
+  search: true
+  page-navigation: true
+  sidebar:
+    title: "APE · Data integration"
+    collapse-level: 2
+    tools:
+      - icon: collection
+        text: "All books and studies"
+        href: "../index.html"
+      - icon: file-earmark-pdf
+        text: "Read the PDF"
+        href: "beyond-the-bug-ape.pdf"
+  chapters:
+    - index.qmd
+    - question.qmd
+    - methods.qmd
+    - selection.qmd
+    - observations.qmd
+    - export.qmd
+    - visualization.qmd
+    - release.qmd
+    - evaluation.qmd
+    - discussion.qmd
+    - conclusion.qmd
+    - references.qmd
+
+volume-label: "Applied Practice Experience"
+lang: en
+number-sections: false
+link-citations: true
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    css: reader.css
+    toc-title: "On this page"
+    anchor-sections: true
+    lightbox: true
+    code-copy: false
+  epub:
+    date-format: "YYYY-MM-DD"
+    identifier: "https://thethunda01.github.io/beyond-the-bug/ape/"
+    toc: true
+    toc-depth: 1
+    css: epub.css
+    epub-title-page: true
+    epub-cover-image: cover.png
+    epub-metadata: catalog.xml
+  typst:
+    toc: true
+    toc-depth: 1
+    mainfont: "Libertinus Serif"
+    fontsize: 11.5pt
+    papersize: us-letter
+    margin:
+      left: 0.9in
+      right: 0.9in
+      top: 0.82in
+      bottom: 0.8in
+    template: ../layout.typ

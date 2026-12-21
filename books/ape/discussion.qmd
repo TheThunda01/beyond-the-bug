@@ -1,0 +1,32 @@
+# 9. Discussion {#ch-discussion}
+
+## The cost of keeping a record open
+
+An unresolved match takes time to review. Assigning it a negative result makes that work disappear from the queue, but the uncertainty resurfaces as soon as someone asks whether the specimen was tested. The proposed design moves those questions into the review of the source records, while there is still an opportunity to answer them.
+
+That approach creates work. Someone must maintain mappings, investigate exceptions, and decide which omissions change the interpretation of a report. A small team may reasonably start with a few linked tables and a short exception log. The most useful entries identify the affected observation, the decision it could change, the evidence still needed, and the person who can resolve it. Measuring how long exceptions remain open would help distinguish a manageable review process from a growing backlog.
+
+One proposed framework calls for laboratory, clinical, and epidemiological teams to interpret their findings together ([Laufer Halpin et al., 2025](references.qmd#bib-lauferhalpin-2025)). A separate review recommends adapting reports to the needs of the people who use them ([Sherry et al., 2025](references.qmd#bib-sherry-2025)). In the example, an analyst preparing a timeliness report would choose the first report. Another analyst studying the first specimen collection would choose a different representative for two groups. A colleague needs the reason for the choice as well as the rule.
+
+## Interpreting change over time
+
+A rising detection count after a change in reporting can reflect broader testing or improved linkage. A decline can follow a gap in referrals. Even a consistently calculated fraction may change when a new facility begins contributing a different mix of records. The World Health Organization’s 2025 surveillance report, which includes estimates for 2023, illustrates the need to distinguish observation period, reporting coverage, and publication date ([World Health Organization, 2025](references.qmd#bib-worldhealthorganization-2025)). Global results do not supply a local denominator.
+
+An evaluation of health effects would need information on screening, referral practices, case mix, concurrent interventions, and follow-up. Repeated observations with a credible comparison group would help assess alternative explanations. A cost assessment would also need staff time, training, infrastructure, repeat review, and maintenance. Adoption and sustainability are meaningful outcomes in their own right ([Proctor et al., 2011](references.qmd#bib-proctor-2011)). They cannot substitute for evidence that the program changed disease occurrence.
+
+## Strengths and limits
+
+The examples make the intended relationships explicit. That makes an incorrect assignment visible even when totals agree. In practice, the relationship itself can be disputed, so a reviewer needs evidence independent of the output under review. [Table 6](#table-questions) summarizes the limits of these checks.
+
+::: {#table-questions .book-exhibit}
+**Table 6. What the exercises can and cannot establish**
+
+| Question | What the example shows | What a real evaluation needs |
+| ------------------------- | ---------------------------------- | ----------------------------------------- |
+| Why did the row count fall? | Eight investigations form six person-months. | A definition of the unit and a record of every inclusion and exclusion. |
+| Why did the selected rows differ? | Collection dates, report dates, and a tie rule determine the choices. | A dated selection rule and the identifiers chosen in each run. |
+| Did the results land on the right isolates? | The person-only join adds four false pairs. | An independently reviewed specimen and result history. |
+| Does an empty chart mean zero detections? | An untested record and a pending record give no eligible result. | Target-specific eligibility and the meaning of each status. |
+
+*Note.* All counts in this table refer to separate fictional exercises.
+:::

@@ -1,0 +1,41 @@
+# 7. Reproducing a report with Data-flo {#ch-reporting}
+
+## Teach
+
+A familiar spreadsheet may produce a different list of isolates a month later. A laboratory may have amended a result, or an analyst may have corrected a link. The software or reference data may also have changed. An account of the inputs, decisions, and versions used at the time can explain why the reports differ ([Afolayan et al., 2021](references.qmd#bib-afolayan-2021); [Gilbert et al., 2018](references.qmd#bib-gilbert-2018); [Wratten et al., 2021](references.qmd#bib-wratten-2021)).
+
+In a multicountry project, teams used Data-flo to bring together contextual information, susceptibility results, and outputs from separate genomic analyses. Training helped staff work across those sources ([Afolayan et al., 2021](references.qmd#bib-afolayan-2021)). The example illustrates a practical division of responsibilities. A workbook can support review of source records. Data-flo can prepare linked information for a defined purpose ([Centre for Genomic Pathogen Surveillance, n.d.-a](references.qmd#bib-cgps-nda)). Microreact can display selected findings alongside their context ([Argimón et al., 2016](references.qmd#bib-argimon-2016)). Judgment about the validity of a relationship remains with the people interpreting the evidence.
+
+The educational design described here gives each source a short specification. It identifies the unit of observation, the system that issues each identifier, how the source represents missing values and amendments, and what period the export covers. A reviewer can then distinguish an export with no eligible records from one that omitted an expected facility. Both may yield an empty table.
+
+## Do
+
+Consider two versions of the fictional investigation. The first records that the initial analysis of K03 could not support the comparison. The second includes the accepted repeat. A report restricted to assessable isolates may now include K03 for the first time. A report counting all seven isolates should show no increase. If both totals rise, the reviewer has reason to ask whether the repeat entered the inventory as a new isolate.
+
+P01 poses a different test. A person-level summary may show one record for P01, while the isolate history retains K01 and K05. An analyst who removes the later observation from the source table to produce the person count makes it impossible for a colleague to revisit the second specimen. The choice of an observation for one summary belongs in the description of that summary.
+
+[Table 3](#table-reports) asks the reviewer to predict which counts should change before looking at the report. The answers depend on what happened to the source record, even when two changes produce very similar rows.
+
+::: {#table-reports .book-exhibit}
+**Table 3. What should change between two versions of a report?**
+
+| Change | Expected effect | Evidence to preserve |
+| ---------------------------- | ---------------------------------- | -------------------------------------- |
+| A copy of a source row arrives. | No change to the event count. | The source identity and how the repeated copy was recognized. |
+| K03 has an accepted repeat. | One more assessable isolate if previously ineligible. No new isolate. | Both attempts and the review that changed eligibility. |
+| P01 contributes K05. | A further isolate and specimen, with no additional person. | The second collection date and the correct stay for each specimen. |
+| A laboratory report is amended. | The reported finding may change even when no count changes. | The prior value, replacement, and authority for the change. |
+| An identity remains uncertain. | An affected association stays open. | The conflicting evidence, the conclusion at risk, and who will review it. |
+
+*Note.* Original exercise. The K03 and K05 rows refer to the fictional investigation. The remaining rows are separate hypothetical changes.
+:::
+
+## Act
+
+Published accounts describe how recording inputs, software versions, and analytical decisions can help another analyst reproduce a result ([Libuit et al., 2023](references.qmd#bib-libuit-2023); [Wratten et al., 2021](references.qmd#bib-wratten-2021)). The reporting record proposed here also documents which links were accepted and how observations were selected ([Afolayan et al., 2021](references.qmd#bib-afolayan-2021); [Gilbert et al., 2018](references.qmd#bib-gilbert-2018)). For each reporting stage, it reconciles counts of people, specimens, isolates, and observations. For each unresolved exception, it identifies the conclusion at risk and the person responsible for follow-up.
+
+A revision may affect only part of a report. For example, an unconfirmed link between an isolate and a particular stay limits a claim about exposure on that ward. The laboratory observation can still be reported within its established scope. Separating the two decisions tells the recipient which part of the account may change when the missing information arrives.
+
+A new report date is routine. A result reassigned to a different isolate deserves an explanation. If an earlier report informed a decision, the reviewer needs to know which recipients used it, whether the interpretation changed, and which version supersedes it. A corrected file alone cannot tell the recipient whether an earlier decision needs another look.
+
+Public health programs have described training staff to work with data from different sources and interpret results ([Afolayan et al., 2021](references.qmd#bib-afolayan-2021); [Libuit et al., 2023](references.qmd#bib-libuit-2023)). The case offers a handover exercise. Can a colleague explain why K03 first appeared in the comparison, why P01 appears twice in the isolate history, and which questions remained open at the time of release?

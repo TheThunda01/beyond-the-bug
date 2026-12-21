@@ -1,0 +1,11 @@
+# 10. Conclusion {#ch-conclusion}
+
+Both summaries retain six records and three laboratory links, yet two records change. A surveillance report should identify the unit it counts, the rule it uses to select observations, and the evidence that each retained result belongs to the displayed record.
+
+A reviewer should be able to trace a displayed result through Data-flo and the workbook to its specimen, then follow an omitted observation forward to the decision that kept it out of view. That second step requires a record of the selection itself.
+
+## Ethics and data availability
+
+The three exercises use invented records, dates, identifiers, and counts. The guide presents a proposed review process and draws on published research. It contains no institutional findings or patient records. Its examples cannot establish the accuracy, safety, or effectiveness of any operational system.
+
+The [three public input tables](https://github.com/TheThunda01/beyond-the-bug/tree/main/books/ape/data) and [verification instructions](https://github.com/TheThunda01/beyond-the-bug#build-the-books) accompany this edition.

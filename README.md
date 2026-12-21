@@ -1,10 +1,30 @@
 # Beyond the Bug
 
-Brandon Huynh · Two chapters on reading antimicrobial resistance surveillance
+Brandon Huynh · Antimicrobial resistance surveillance
 
-[Read the book](https://thethunda01.github.io/beyond-the-bug/) · [Compare reporting groups](https://thethunda01.github.io/beyond-the-bug/chapters/comparison.html#reporting-panel) · [Methods and literature](studies/reporting-panel)
+[Open the library](https://thethunda01.github.io/beyond-the-bug/) · [Try the interactive studies](https://thethunda01.github.io/beyond-the-bug/#studies) · [Build the books](#build-the-books)
 
-## Can the direction change?
+## Applied Practice Experience
+
+### A Reproducible Framework for Antimicrobial Resistance Data Integration and Genomic Visualization
+
+Two summaries each keep six records and three laboratory links. Which observations changed? Work through three synthetic examples of record selection, linkage, and overlapping results. The proposed checks can be done on paper. The examples cannot establish how a deployed system performs.
+
+[Read the APE](https://thethunda01.github.io/beyond-the-bug/ape/) · [PDF](https://thethunda01.github.io/beyond-the-bug/ape/beyond-the-bug-ape.pdf) · [EPUB](https://thethunda01.github.io/beyond-the-bug/ape/beyond-the-bug-ape.epub) · [Chapters and references](books/ape) · [Synthetic data](books/ape/data)
+
+## Integrative Learning Experience
+
+### Genomic Epidemiology for Antimicrobial Resistance: Evidence, Workflows, and Public Health Practice
+
+A fictional hospital reviews seven isolates from five people and a device. The ten sections follow a team from interpreting a laboratory finding to deciding whether to investigate a shared exposure. Compare the stays and the collection dates with the distance matrix. The evidence leaves the source and direction of transmission open.
+
+[Read the ILE](https://thethunda01.github.io/beyond-the-bug/ile/) · [PDF](https://thethunda01.github.io/beyond-the-bug/ile/beyond-the-bug-ile.pdf) · [EPUB](https://thethunda01.github.io/beyond-the-bug/ile/beyond-the-bug-ile.epub) · [Chapters and references](books/ile) · [Teaching data and published estimates](books/ile/data)
+
+## Interactive studies
+
+These two chapters use public WHO data. The [methods and literature](studies/reporting-panel) explain the reporting groups, indicators, and limitations.
+
+### Can the direction change?
 
 From 2016 to 2024, the mean reported percentage of methicillin-resistant *Staphylococcus aureus* (MRSA) in bloodstream infections rose by 15.177 percentage points across all available reporters. Among the same 18 reporters at both endpoints, it fell by 0.469 points. Requiring both indicators in both years changes the MRSA result again.
 
@@ -12,7 +32,7 @@ From 2016 to 2024, the mean reported percentage of methicillin-resistant *Staphy
 
 [Chapter 2](chapters/comparison.md) compares the means for two WHO indicators across all 36 pairs of years from 2016 through 2024. Each reporting country or territory has equal weight. The comparisons cannot establish a global patient-level trend. [Check the calculations](data/reporter-comparison.csv) · [WHO sources and contributors](studies/reporting-panel/contributors.md)
 
-## Who contributed to the count?
+### Who contributed to the count?
 
 [Read the first chapter](https://thethunda01.github.io/beyond-the-bug/chapters/reporting.html) · [Open the GitHub reading copy](chapters/reporting.md)
 
@@ -24,11 +44,23 @@ The [World Health Organization (WHO)](https://www.who.int/news/item/13-10-2025-w
 
 ![Countries reporting to WHO GLASS. Horizontal bars show 25 in 2016 and 104 in 2023.](figures/glass-participation.svg)
 
-[Two observations in CSV format](data/glass-participation.csv) · [Source and attribution](data/README.md) · [Figure script](scripts/participation_figure.py) · [Build the book](#build-the-book)
+[Two observations in CSV format](data/glass-participation.csv) · [Source and attribution](data/README.md) · [Figure script](scripts/participation_figure.py) · [Build the books](#build-the-books)
 
-## Build the book
+## Build the books
 
-Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). From the repository root, run `quarto render`. Quarto redraws the participation figure and runs the offline study checks before rendering. It packages the comparison data alongside the book. Open `_book/index.html` or run `quarto preview` to read the built edition locally.
+Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). The workflow uses Quarto 1.9.37, including its bundled Typst compiler. No additional Python packages are required. From the repository root run `quarto render`. It builds the companion chapters and then the two [standalone books](books). Each has its own contents, search, references, PDF, and EPUB.
+
+Open `_book/index.html` to start reading. To use search locally, serve the output with `python3 -m http.server --bind 127.0.0.1 --directory _book` and open the local library at `http://127.0.0.1:8000/`. The individual projects can also be built by running `quarto render` inside `books/ape` or `books/ile`. The link to the library requires the full site.
+
+### Check the books
+
+```sh
+python3 -m unittest discover -s tests
+python3 scripts/book_figures.py --check
+python3 scripts/check_editions.py
+```
+
+The [example checks](tests/test_books.py) recalculate the counts, overlaps, and denominators. The [figure script](scripts/book_figures.py) reads the public tables. Run it without `--check` to redraw the six figures. The final command requires a rendered site. It checks links, citations, tables, figure descriptions, and the presence of both PDF and EPUB files. The render includes these checks. For ebook conformance, validate each EPUB separately with [EPUBCheck](https://www.w3.org/publishing/epubcheck/).
 
 Both the [overlap exercise](scripts/overlap.js) and [year comparison](scripts/panel.js) run locally in the browser. The chapters include worked examples and downloads for readers without JavaScript.
 
@@ -44,4 +76,4 @@ The first two commands work offline. The third recalculates chapter 2 using the 
 
 Regenerate the two charts with `python3 scripts/participation_figure.py` and `python3 scripts/panel_figure.py`.
 
-The [render workflow](.github/workflows/render-book.yml) checks the chart and the downloadable files. It creates a build artifact. Publication is a separate step. After reviewing the rendered pages, publish from an up-to-date checkout of `main` with [`quarto publish gh-pages`](https://quarto.org/docs/publishing/github-pages.html). GitHub Pages serves the rendered files from `gh-pages`.
+The [render workflow](.github/workflows/render-book.yml) checks the studies and the assembled site. It creates a build artifact. Publication is a separate step. After reviewing the rendered pages, publish from an up-to-date checkout of `main` with [`quarto publish gh-pages`](https://quarto.org/docs/publishing/github-pages.html). GitHub Pages serves the rendered files from `gh-pages`.

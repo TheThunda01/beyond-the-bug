@@ -1,0 +1,8 @@
+body { line-height: 1.5; }
+h1, h2 { line-height: 1.2; page-break-after: avoid; }
+img, svg { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+th, td { padding: .3em; text-align: left; vertical-align: top; border-bottom: 1px solid #aaa; }
+.book-entry, a { overflow-wrap: anywhere; word-break: break-word; }
+.book-entry { margin-bottom: 1em; }
+.book-exhibit { margin-block: 1.4em; }

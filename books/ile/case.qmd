@@ -1,0 +1,35 @@
+# Seven isolates and a question about exposure {#ch-case}
+
+At a fictional hospital, the infection prevention team reviews seven isolates. Two came from the same person. One came from a piece of equipment. The same resistance finding appears in two species. The team has to decide whether the pattern warrants investigating a shared exposure. What evidence would be enough to open that investigation, and what more would it take to identify the source?
+
+The answer changes as the team learns what each record represents. A laboratory can establish that an organism carries a particular resistance determinant. A genomic comparison can place that organism close to others in the collection. A history of hospital stays can reveal an opportunity for contact. Each finding bears on the question. None supplies the missing history of exposure on its own.
+
+[Table 1](#table-sources) gives the seven records available at the outset. Days are relative to the start of the exercise. The hospital, people, specimens, locations, and comparisons are fictional. No part of this case describes a specific public health investigation.
+
+::: {#table-sources .book-exhibit}
+**Table 1. Seven isolates in the fictional hospital investigation**
+
+| Isolate | Source and purpose | Day | Location | Recorded finding |
+| ------------ | -------------------- | --------- | ------------------ | ----------------------------------------- |
+| K01 | P01, clinical | 2 | Unit A | *K. pneumoniae* with NDM-5 detected. |
+| K02 | P02, screening | 8 | Unit A | *K. pneumoniae* with NDM-5 detected. |
+| K03 | P03, clinical | 11 | Unit B | *K. pneumoniae* with NDM-5. The initial analysis requires a repeat. |
+| K04 | P04, screening | 9 | Unit A | *K. pneumoniae* with KPC-2 detected. |
+| E01 | P05, clinical | 13 | Unit C | *E. coli* with NDM-5 detected. |
+| ENV01 | Device D, environmental | 14 | Shared equipment service | *K. pneumoniae* with NDM-5 detected. |
+| K05 | P01, repeat specimen | 16 | Unit B | *K. pneumoniae*. No mechanism is specified for this observation. |
+
+*Note.* Original teaching case. *K. pneumoniae* denotes *Klebsiella pneumoniae* and *E. coli* denotes *Escherichia coli*. NDM denotes New Delhi metallo-β-lactamase and KPC denotes *Klebsiella pneumoniae* carbapenemase ([Centers for Disease Control and Prevention, 2026](references.qmd#bib-cdc-2026)). The fictional reports specify NDM-5 and KPC-2.
+:::
+
+## How the case is used
+
+This Integrative Learning Experience draws on the author’s December 2025 handbook ([Huynh, 2025](references.qmd#bib-huynh-2025)). Its three parts trace the interpretation of bacterial antimicrobial resistance (AMR) from the laboratory finding to the public health decision. The focus is on carbapenem resistance and carbapenemase production in healthcare settings. Examples from other sectors show where the same reasoning applies and where the sampling populations differ.
+
+Each section follows Teach → Do → Act. The first step explains the concept needed to interpret a finding. The second puts it to work in the case or a separate exercise. The third identifies a decision and the uncertainty that should accompany it. Readers can test their own conclusions by returning to [Table 1](#table-sources) before considering the next piece of evidence.
+
+## Evidence and scope
+
+This educational narrative synthesis draws on a targeted review of primary studies, methodological research, and authoritative guidance. The December 2026 revision draws on evidence published both before and after the original submission. The review did not use an exhaustive search or a formal assessment of risk of bias. Published studies retain their own populations and endpoints. They provide examples of reasoning and practice, while the constructed case supplies no estimates of test performance, incidence, or program effectiveness.
+
+The intended readers include laboratory staff, epidemiologists, infection prevention teams, and students who need to discuss the same finding across disciplines. The examples explain how to interpret reports. Clinical decisions, laboratory standards, and required notifications remain subject to the applicable guidance and local responsibilities ([Centers for Disease Control and Prevention, 2025](references.qmd#bib-cdc-2025); [European Committee on Antimicrobial Susceptibility Testing, n.d.](references.qmd#bib-eucast-nd)).

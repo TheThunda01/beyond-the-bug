@@ -1,0 +1,35 @@
+# 1. What a resistance finding tells the team {#ch-resistance}
+
+## Teach
+
+Two reports from Unit A list the same organism and the same resistance mechanism. One began with a clinical specimen and the other with a screening specimen. A surveillance team can count both detections. How many infections occurred? The laboratory entries alone leave that question open.
+
+An antimicrobial susceptibility test measures how an organism responds to a drug under defined conditions. The minimum inhibitory concentration (MIC) is the lowest tested concentration that prevents visible growth under the specified test conditions ([Kowalska-Krochmal & Dudek-Wicher, 2021](references.qmd#bib-kowalskakrochmaldudekwicher-2021)). A result reported with a less-than-or-equal sign places an upper bound on that measurement. Removing the sign creates a degree of precision the laboratory never reported. The interpretation also depends on the standard in use. Under the European Committee on Antimicrobial Susceptibility Testing definitions, both S and I indicate susceptibility. The I category specifies increased exposure. Pooling the newer I category with R can therefore inflate the reported frequency of resistance ([European Committee on Antimicrobial Susceptibility Testing, n.d.](references.qmd#bib-eucast-nd)).
+
+Growth and survival describe different features of the organism. Resistance allows growth at concentrations that inhibit a susceptible comparator. With tolerance, the population dies more slowly during antibiotic exposure. With persistence, a subpopulation survives longer without a corresponding increase in the MIC. A susceptibility category alone cannot distinguish those survival patterns or explain why an infection persists in a patient ([Balaban et al., 2019](references.qmd#bib-balaban-2019)). Conditions within a biofilm can further complicate interpretation ([Belay et al., 2024](references.qmd#bib-belay-2024)).
+
+A bacterium may carry changes that alter a drug target, limit drug entry, increase drug removal, or inactivate the drug. Genetic changes can arise within a lineage or arrive through the exchange of genetic material. Consequently, a resistance determinant and the bacterial lineage carrying it may have different histories. That possibility matters when an investigation extends across several species ([Belay et al., 2024](references.qmd#bib-belay-2024); [Raabe et al., 2024](references.qmd#bib-raabe-2024)).
+
+## Do
+
+In [Table 1](case.qmd#table-sources), K01 and K02 are both *Klebsiella pneumoniae* with NDM-5 detected. The laboratory description gives the team a reason to consider them together. Neither entry supplies a complete susceptibility profile. K02 came from screening, which can identify carriage in a person without symptoms. K01 came from a clinical specimen, but that designation describes why the specimen was collected. A diagnosis still requires clinical evidence ([Centers for Disease Control and Prevention, 2025](references.qmd#bib-cdc-2025); [Lane et al., 2021](references.qmd#bib-lane-2021); [Snitkin et al., 2012](references.qmd#bib-snitkin-2012)).
+
+Three labels help distinguish the findings in this exercise. A carbapenem-resistant organism (CRO) meets a specified resistance criterion. A carbapenemase-producing organism (CPO) has evidence of a particular mechanism. Carbapenemase-producing Enterobacterales (CPE) further specifies the organism group ([Centers for Disease Control and Prevention, 2023](references.qmd#bib-cdc-2023)). Several mechanisms can contribute to resistance ([Belay et al., 2024](references.qmd#bib-belay-2024)). A molecular finding alone cannot establish susceptibility to every drug ([Feldgarden et al., 2021](references.qmd#bib-feldgarden-2021); [Sherry et al., 2023](references.qmd#bib-sherry-2023)).
+
+At the population level, a change in the question can change a mortality estimate by millions. For 2021, a global analysis estimated 1.14 million deaths attributable to bacterial antimicrobial resistance (95% uncertainty interval, 1.00–1.28 million). The comparison asked how mortality would differ if susceptible infections replaced resistant infections. Comparing resistant infections with a scenario in which those infections were absent gave the broader estimate of 4.71 million associated deaths (4.23–5.19 million). These estimates answer overlapping questions about the same burden and cannot be added ([GBD 2021 Antimicrobial Resistance Collaborators, 2024](references.qmd#bib-gbd2021antimicrobialresistancecollaborators-2024)).
+
+As [Figure 1](#diagram-mortality) shows, the same study projected 1.91 million attributable deaths in 2050 (95% uncertainty interval, 1.56–2.26 million) under its reference scenario. The 2021 estimates describe past mortality using incomplete observations. The 2050 projection depends on assumptions about the future. All three values are modeled ([GBD 2021 Antimicrobial Resistance Collaborators, 2024](references.qmd#bib-gbd2021antimicrobialresistancecollaborators-2024)).
+
+::: {#diagram-mortality .book-exhibit}
+**Figure 1. Global deaths associated with and attributable to bacterial resistance**
+
+![](figures/mortality.svg){fig-alt="In millions, 2021 attributable deaths were estimated at 1.14 and associated deaths at 4.71. The 2050 attributable forecast was 1.91. The text gives all three intervals." width=100%}
+
+*Note.* Points and whiskers show estimates and 95% uncertainty intervals (UI). The open point marks the reference scenario for 2050. The two 2021 estimates use different comparisons for the same resistant infections. Adding them would double count deaths. Chart based on published global estimates ([GBD 2021 Antimicrobial Resistance Collaborators, 2024](references.qmd#bib-gbd2021antimicrobialresistancecollaborators-2024)).
+:::
+
+An earlier analysis estimated 1.27 million deaths attributable to bacterial resistance in 2019 (95% uncertainty interval, 0.911–1.71 million) ([Antimicrobial Resistance Collaborators, 2022](references.qmd#bib-antimicrobialresistancecollaborators-2022)). The later study updated the evidence and the statistical models ([GBD 2021 Antimicrobial Resistance Collaborators, 2024](references.qmd#bib-gbd2021antimicrobialresistancecollaborators-2024)). A direct subtraction would mix changes in the estimated burden with changes in the analysis. To assess the trend, a reader can compare years within the same published series.
+
+## Act
+
+For Unit A, the first report can identify two people with the listed NDM-5 finding and describe how each came to attention. If the question concerns infections, the team needs the clinical assessments. If it concerns a rise in detections, the team also needs to know whom the hospital screened and whether screening changed. In Victoria, Australia, expanded screening for CPE accompanied increased detection without a statistically significant increase in active clinical infection. Several interventions changed together, so the study cannot isolate the effect of screening alone ([Lane et al., 2021](references.qmd#bib-lane-2021)).

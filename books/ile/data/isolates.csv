@@ -1,0 +1,8 @@
+isolate_id,source_id,source_type,collection_purpose,collection_day,location,organism,finding,synthetic
+K01,P01,human,clinical,2,Unit A,Klebsiella pneumoniae,NDM-5 detected,True
+K02,P02,human,screening,8,Unit A,Klebsiella pneumoniae,NDM-5 detected,True
+K03,P03,human,clinical,11,Unit B,Klebsiella pneumoniae,NDM-5 detected,True
+K04,P04,human,screening,9,Unit A,Klebsiella pneumoniae,KPC-2 detected,True
+E01,P05,human,clinical,13,Unit C,Escherichia coli,NDM-5 detected,True
+ENV01,Device D,environment,environmental,14,Shared equipment service,Klebsiella pneumoniae,NDM-5 detected,True
+K05,P01,human,repeat specimen,16,Unit B,Klebsiella pneumoniae,Mechanism unspecified,True

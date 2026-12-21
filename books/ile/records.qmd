@@ -1,0 +1,27 @@
+# 6. What counts as a record? {#ch-records}
+
+## Teach
+
+How many people appear in a file with seven isolates? The answer depends on what the file preserves. A laboratory may receive specimens from the same person on several dates. A specimen can yield more than one isolate, and a single isolate may have results for several targets. A count of rows acquires meaning only when the report identifies what one row represents ([Hertz & McNeill, 2024](references.qmd#bib-hertzmcneill-2024); [Wickham, 2014](references.qmd#bib-wickham-2014)).
+
+In the teaching model, a specimen record identifies its source, the purpose of collection, and the collection event. An isolate record identifies the specimen from which it came. A test observation carries the target, method, result, units where applicable, and status. A separate analysis record allows a reviewer to distinguish a repeat attempt from a second isolate. A history of stays preserves each location and its time interval. Even a small workbook can maintain those distinctions across well-defined tables ([Broman & Woo, 2018](references.qmd#bib-bromanwoo-2018); [Hertz & McNeill, 2024](references.qmd#bib-hertzmcneill-2024); [Wickham, 2014](references.qmd#bib-wickham-2014)).
+
+A location history can be especially revealing. P01 was in Unit B when the later specimen was collected. If the person record retains only the most recent location, an apparent stay in Unit B can extend backward to a specimen obtained in Unit A. The history of stays is what allows the reader to recover the earlier encounter.
+
+The relationships depend on identifiers. Two facilities may issue the same accession number for different specimens. Within one facility, the suffixes in LAB-0127-A and LAB-0127-B may distinguish two isolates. The issuing system and the complete original value belong together. A crosswalk records how a source identifier corresponds to a project identifier, who reviewed the match, and whether any ambiguity remains ([Gilbert et al., 2018](references.qmd#bib-gilbert-2018); [Harron et al., 2017](references.qmd#bib-harron-2017)).
+
+## Do
+
+The fictional inventory contains six human isolates from five people. P01 accounts for two of them, K01 and K05. ENV01 brings the isolate count to seven without adding a sixth person. The seven isolates generated eight analysis attempts. The first attempt for K03 failed the comparison criteria, and the repeat was accepted. That repeat changes the number of attempts while leaving the counts of isolates and people unchanged. A person-level summary might select only the earliest observation for P01. An investigation of repeated detections needs both observations and the dates that separate them.
+
+A separate exercise shows how easily a link can change the evidence. One person has two isolates, each with two test observations. A match on isolate identifier preserves four observations. A match on person identifier alone pairs each isolate with all four observations. Of the eight resulting pairs, four assign a result to the wrong isolate. Counting distinct isolates still returns two. The total looks right even though the laboratory histories are wrong.
+
+A similar error can arise when a reviewer tries to fill a blank. A pending result, an unperformed test, and a result the laboratory could not interpret all leave the target status unresolved for different reasons. In a separate hypothetical group of six isolates with four interpretable results, the detection proportion among those assessed has a denominator of four. Reporting four of six as the proportion assessed answers a separate question about coverage.
+
+## Act
+
+A reviewer can organize the assessment around conformance, completeness, and plausibility ([Kahn et al., 2016](references.qmd#bib-kahn-2016)). In the example, an isolate identifier can satisfy a format requirement. All four observation identifiers can be present, even in the file with eight pairings. Only a check against the source relationships reveals whether each observation belongs to the named isolate. A template can flag an unexpected value, but an apparently valid value may still describe the wrong event ([Gill et al., 2023](references.qmd#bib-gill-2023); [Kahn et al., 2016](references.qmd#bib-kahn-2016)).
+
+The same review applies to dates and measurements. An entry of 04/05/2026 needs a known date convention. A month without a day cannot establish an exact overlap between stays. A measurement reported as greater than 8 mg/L retains its qualifier because the exact value remains unknown ([Kowalska-Krochmal & Dudek-Wicher, 2021](references.qmd#bib-kowalskakrochmaldudekwicher-2021)). When the source issues an amendment, both versions and the reason for selecting the current one matter to anyone reconstructing an earlier decision ([Broman & Woo, 2018](references.qmd#bib-bromanwoo-2018); [Hertz & McNeill, 2024](references.qmd#bib-hertzmcneill-2024)).
+
+An overall match percentage can obscure a facility whose records rarely link. Reviewing unmatched records alongside samples of accepted matches helps detect both missed and false links. Where permissions and numbers allow, the team can compare results across contributing facilities and report whose experience is least visible in the combined data ([Gilbert et al., 2018](references.qmd#bib-gilbert-2018); [Harron et al., 2017](references.qmd#bib-harron-2017)).

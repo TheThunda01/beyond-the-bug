@@ -1,0 +1,13 @@
+# Conclusion {#ch-conclusion}
+
+The seven isolates justify a focused investigation of shared exposures across Units A and B. Two findings support that decision. After the repeat analysis of K03, the matrix places K01, K02, and K03 close together. The recorded stays provide plausible opportunities for contact. The team has enough evidence to examine those encounters even though it cannot say who acquired the organism first.
+
+Three observations keep the investigation open. K04 shares a ward with other detections yet weakens a single-lineage explanation. E01 shares a resistance finding across a species boundary and raises a separate question about the history of that determinant. ENV01 agrees with K02 in the comparison, but its collection on day 14 leaves the earlier history of Device D unknown. A device-use record would change the assessment in a way that another view of the same tree could not.
+
+The next report should tell the reader what the team learned from that review, which explanation became less likely, and what evidence would warrant a different response. The measure of a useful genomic finding is how precisely it changes the question a public health team can answer.
+
+## Ethics and data availability
+
+All hospital case records, relative dates, pairwise differences, and separate counting exercises are fictional. This handbook draws on the author’s educational work and published sources. It presents no newly analyzed patient-level data, institutional investigation, or evaluation of a deployed service.
+
+The [teaching data](https://github.com/TheThunda01/beyond-the-bug/tree/main/books/ile/data) include the isolate inventory, stays, analysis history, matrix and separate network example. The mortality chart uses published estimates. The [calculation checks](https://github.com/TheThunda01/beyond-the-bug/blob/main/tests/test_books.py) distinguish these values from the fictional counts.

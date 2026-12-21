@@ -1,0 +1,19 @@
+# 2. Scope and methods {#ch-methods}
+
+## Design and scope
+
+This public edition uses synthetic records throughout. A targeted review of published research and technical documentation informed the design. It covers data organization, linkage, surveillance, implementation, and communication. The selection of sources follows those questions and does not constitute a systematic review.
+
+The first exercise compares two deterministic rules on a fixed manifest. The second uses known ownership of each laboratory observation to assess the pairs produced by two joins. The third compares detection among interpretable results with assessment coverage. In each exercise the input, expected relationship, and calculation are available for inspection.
+
+## Defining the population
+
+A surveillance definition can distinguish a clinical specimen from a screening specimen and specify when observations count together. The U.S. definition for carbapenemase-producing organisms illustrates the role of the organism, mechanism, and purpose of collection ([Centers for Disease Control and Prevention, 2023](references.qmd#bib-cdc-2023)). The grouping rules in this guide are invented for teaching. A real report needs its program’s current definition.
+
+The manifest uses letters for people, relative month numbers, and days within each month. A person-month is one distinct combination of person and month. Each investigation has its own record identifier. The link flag records whether a counterpart is present in the example. It says nothing about the laboratory finding or the correctness of the link.
+
+## What counts as evidence
+
+Three questions from the data quality literature guided the assessment ([Kahn et al., 2016](references.qmd#bib-kahn-2016)). Do fields and relationships conform to their definitions? Are expected observations present? Are the values plausible in context? The proposed evaluation adds a fourth question drawn from research on linkage ([Harron et al., 2017](references.qmd#bib-harron-2017)). Where independent evidence exists, do the recorded relationships agree with it? A workbook can meet the first three conditions and still associate a result with the wrong person.
+
+The calculations can be reproduced from the [example files](https://github.com/TheThunda01/beyond-the-bug/tree/main/books/ape/data) without a spreadsheet application or an account. The [figure code](https://github.com/TheThunda01/beyond-the-bug/blob/main/scripts/book_figures.py) reads the inputs, and separate [checks](https://github.com/TheThunda01/beyond-the-bug/blob/main/tests/test_books.py) compare the results with hand-worked expectations. These checks do not run Excel, Data-flo, or Microreact.
