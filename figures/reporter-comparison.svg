@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 524" role="img" aria-labelledby="title desc">
+<title id="title">Change in mean reported resistance, 2016 to 2024</title>
+<desc id="desc">Under four reporting rules, signed bars show percentage point changes. The MRSA mean increases across all reporters and decreases among the same reporters at both endpoints.</desc>
+<rect width="820" height="524" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="26" y="36" fill="#16333e" font-size="26" font-weight="700" text-anchor="start">Reported resistance in bloodstream infections</text>
+<text x="26" y="65" fill="#16333e" font-size="18" font-weight="400" text-anchor="start">Change in the mean country or territory percentage, 2016 to 2024</text>
+<rect x="26" y="87" width="25" height="13" fill="#115f5f" rx="1.5"/>
+<text x="60" y="99" fill="#115f5f" font-size="16" font-weight="700" text-anchor="start">MRSA</text>
+<rect x="152" y="87" width="25" height="13" fill="#a74520" rx="1.5"/>
+<text x="186" y="99" fill="#a74520" font-size="16" font-weight="700" text-anchor="start">Resistant E. coli</text>
+<text x="790" y="99" fill="#445e65" font-size="16" font-weight="400" text-anchor="end">Percentage points</text>
+<path d="M260,143V458" stroke="#d9e4e3" stroke-width="1.25"/>
+<text x="260" y="132" fill="#445e65" font-size="15" font-weight="400" text-anchor="middle">−2</text>
+<path d="M310,143V458" stroke="#61757a" stroke-width="1.25"/>
+<text x="310" y="132" fill="#445e65" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<path d="M410,143V458" stroke="#d9e4e3" stroke-width="1.25"/>
+<text x="410" y="132" fill="#445e65" font-size="15" font-weight="400" text-anchor="middle">+4</text>
+<path d="M510,143V458" stroke="#d9e4e3" stroke-width="1.25"/>
+<text x="510" y="132" fill="#445e65" font-size="15" font-weight="400" text-anchor="middle">+8</text>
+<path d="M610,143V458" stroke="#d9e4e3" stroke-width="1.25"/>
+<text x="610" y="132" fill="#445e65" font-size="15" font-weight="400" text-anchor="middle">+12</text>
+<path d="M710,143V458" stroke="#d9e4e3" stroke-width="1.25"/>
+<text x="710" y="132" fill="#445e65" font-size="15" font-weight="400" text-anchor="middle">+16</text>
+<text x="26" y="178" fill="#16333e" font-size="19" font-weight="700" text-anchor="start">All available</text>
+<text x="26" y="199" fill="#445e65" font-size="15" font-weight="400" text-anchor="start">Separate sets each year</text>
+<rect x="310.000" y="160" width="379.414" height="16" rx="1.5" fill="#115f5f"/>
+<text x="790" y="174" fill="#115f5f" font-size="18" font-weight="700" text-anchor="end">+15.177</text>
+<rect x="310.000" y="186" width="383.719" height="16" rx="1.5" fill="#a74520"/>
+<text x="790" y="200" fill="#a74520" font-size="18" font-weight="700" text-anchor="end">+15.349</text>
+<path d="M26,220H792" stroke="#e7eeed"/>
+<text x="26" y="257" fill="#16333e" font-size="19" font-weight="700" text-anchor="start">Same reporters</text>
+<text x="26" y="278" fill="#445e65" font-size="15" font-weight="400" text-anchor="start">Both endpoint years</text>
+<rect x="298.278" y="239" width="11.722" height="16" rx="1.5" fill="#115f5f"/>
+<text x="790" y="253" fill="#115f5f" font-size="18" font-weight="700" text-anchor="end">−0.469</text>
+<rect x="310.000" y="265" width="54.764" height="16" rx="1.5" fill="#a74520"/>
+<text x="790" y="279" fill="#a74520" font-size="18" font-weight="700" text-anchor="end">+2.191</text>
+<path d="M26,299H792" stroke="#e7eeed"/>
+<text x="26" y="336" fill="#16333e" font-size="19" font-weight="700" text-anchor="start">Both indicators</text>
+<text x="26" y="357" fill="#445e65" font-size="15" font-weight="400" text-anchor="start">Both endpoint years</text>
+<rect x="310.000" y="318" width="6.703" height="16" rx="1.5" fill="#115f5f"/>
+<text x="790" y="332" fill="#115f5f" font-size="18" font-weight="700" text-anchor="end">+0.268</text>
+<rect x="310.000" y="344" width="25.797" height="16" rx="1.5" fill="#a74520"/>
+<text x="790" y="358" fill="#a74520" font-size="18" font-weight="700" text-anchor="end">+1.032</text>
+<path d="M26,378H792" stroke="#e7eeed"/>
+<text x="26" y="415" fill="#16333e" font-size="19" font-weight="700" text-anchor="start">Every year</text>
+<text x="26" y="436" fill="#445e65" font-size="15" font-weight="400" text-anchor="start">One indicator, nine years</text>
+<rect x="262.600" y="397" width="47.400" height="16" rx="1.5" fill="#115f5f"/>
+<text x="790" y="411" fill="#115f5f" font-size="18" font-weight="700" text-anchor="end">−1.896</text>
+<rect x="310.000" y="423" width="30.250" height="16" rx="1.5" fill="#a74520"/>
+<text x="790" y="437" fill="#a74520" font-size="18" font-weight="700" text-anchor="end">+1.210</text>
+<path d="M26,467H792" stroke="#b3c9c8"/>
+<text x="26" y="490" fill="#445e65" font-size="15" font-weight="400" text-anchor="start">Each reporter has equal weight. The underlying percentages are specific to each organism.</text>
+<text x="26" y="511" fill="#445e65" font-size="15" font-weight="400" text-anchor="start">Source · WHO Global Health Observatory, SDG 3.d.2, accessed 21 December 2026.</text>
+</g>
+</svg>

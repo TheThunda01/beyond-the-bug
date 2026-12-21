@@ -122,6 +122,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Who contributed to the count?</span></span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapters/comparison.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Can the direction change?</span></span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -132,10 +138,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#about-this-book" id="toc-about-this-book" class="nav-link active" data-scroll-target="#about-this-book">About this book</a>
-  <ul class="collapse">
-  <li><a href="#what-you-can-check" id="toc-what-you-can-check" class="nav-link" data-scroll-target="#what-you-can-check">What you can check</a></li>
-  </ul></li>
+  <li><a href="#about-this-book" id="toc-about-this-book" class="nav-link active" data-scroll-target="#about-this-book">About this book</a></li>
+  <li><a href="#who-contributed-to-the-count" id="toc-who-contributed-to-the-count" class="nav-link" data-scroll-target="#who-contributed-to-the-count">1. Who contributed to the count?</a></li>
+  <li><a href="#can-the-direction-change" id="toc-can-the-direction-change" class="nav-link" data-scroll-target="#can-the-direction-change">2. Can the direction change?</a></li>
+  <li><a href="#check-the-calculations" id="toc-check-the-calculations" class="nav-link" data-scroll-target="#check-the-calculations">Check the calculations</a></li>
   </ul>
 </nav>
     </div>
@@ -162,22 +168,25 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="about-this-book" class="level1 unnumbered">
-<h1 class="unnumbered">About this book</h1>
-<p>A surveillance count depends on who contributed data. In this preview of <em>Beyond the Bug</em>, Brandon Huynh examines that question through the World Health Organization’s reporting on antimicrobial resistance.</p>
-<p><a href="./chapters/reporting.html" class="chapter-link">Read chapter 1 · Who contributed to the count?</a></p>
-<section id="what-you-can-check" class="level2">
-<h2 class="anchored" data-anchor-id="what-you-can-check">What you can check</h2>
-<ul>
-<li><strong>Read the chart.</strong> Compare the number of countries reporting in 2016 and 2023.</li>
-<li><strong>Check the arithmetic.</strong> Use the <a href="data/glass-participation.csv">two published observations</a> to calculate the change.</li>
-<li><strong>Compare possible groups.</strong> <a href="./chapters/reporting.html#reporting-overlap">Try the overlap exercise</a> to see why a net increase of 79 does not tell us how many countries reported for the first time.</li>
-<li><strong>Trace the source.</strong> Compare the counts with <a href="https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide">WHO’s October 2025 release</a> and identify the information needed to interpret a resistance trend.</li>
-</ul>
-<p>This edition contains one chapter. The <a href="https://github.com/TheThunda01/beyond-the-bug">source repository</a> includes the figure script and the data attribution.</p>
-
-
+<section id="about-this-book" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="about-this-book">About this book</h2>
+<p>When more countries contribute data, an average can change even if the mean among those present in both years moves in the opposite direction. In <em>Beyond the Bug</em>, Brandon Huynh examines how to read antimicrobial resistance surveillance through two worked examples.</p>
 </section>
+<section id="who-contributed-to-the-count" class="level2">
+<h2 class="anchored" data-anchor-id="who-contributed-to-the-count">1. Who contributed to the count?</h2>
+<p><a href="https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide">WHO counted 25 reporting countries in 2016 and 104 in 2023</a>. Try the <a href="./chapters/reporting.html#reporting-overlap">overlap exercise</a> to see why a net increase of 79 cannot tell us how many countries reported for the first time.</p>
+<p><a href="./chapters/reporting.html" class="chapter-link">Read chapter 1</a></p>
+</section>
+<section id="can-the-direction-change" class="level2">
+<h2 class="anchored" data-anchor-id="can-the-direction-change">2. Can the direction change?</h2>
+<p><a href="./chapters/comparison.html#reporting-panel">Compare two bloodstream infection indicators</a> over nine years. Changing the group of reporters reverses the direction of the mean change for some pairs of years. Look up a comparison, then see what happens when you omit each reporter in turn.</p>
+<p><a href="./chapters/comparison.html" class="chapter-link">Read chapter 2</a></p>
+</section>
+<section id="check-the-calculations" class="level2">
+<h2 class="anchored" data-anchor-id="check-the-calculations">Check the calculations</h2>
+<p>The <a href="https://github.com/TheThunda01/beyond-the-bug">source repository</a> includes the <a href="data/glass-participation.csv">two participation counts</a>, <a href="data/reporter-comparison.csv">72 indicator comparisons</a>, study methods and <a href="https://github.com/TheThunda01/beyond-the-bug/blob/main/studies/reporting-panel/contributors.md">acknowledgements</a>.</p>
+
+
 </section>
 
 </main> <!-- /main -->

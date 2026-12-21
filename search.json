@@ -4,17 +4,37 @@
     "href": "index.html",
     "title": "Beyond the Bug",
     "section": "",
-    "text": "About this book\nA surveillance count depends on who contributed data. In this preview of Beyond the Bug, Brandon Huynh examines that question through the World Health Organization’s reporting on antimicrobial resistance.\nRead chapter 1 · Who contributed to the count?",
+    "text": "About this book\nWhen more countries contribute data, an average can change even if the mean among those present in both years moves in the opposite direction. In Beyond the Bug, Brandon Huynh examines how to read antimicrobial resistance surveillance through two worked examples.",
     "crumbs": [
       "About this book"
     ]
   },
   {
-    "objectID": "index.html#what-you-can-check",
-    "href": "index.html#what-you-can-check",
+    "objectID": "index.html#who-contributed-to-the-count",
+    "href": "index.html#who-contributed-to-the-count",
     "title": "Beyond the Bug",
-    "section": "What you can check",
-    "text": "What you can check\n\nRead the chart. Compare the number of countries reporting in 2016 and 2023.\nCheck the arithmetic. Use the two published observations to calculate the change.\nCompare possible groups. Try the overlap exercise to see why a net increase of 79 does not tell us how many countries reported for the first time.\nTrace the source. Compare the counts with WHO’s October 2025 release and identify the information needed to interpret a resistance trend.\n\nThis edition contains one chapter. The source repository includes the figure script and the data attribution.",
+    "section": "1. Who contributed to the count?",
+    "text": "1. Who contributed to the count?\nWHO counted 25 reporting countries in 2016 and 104 in 2023. Try the overlap exercise to see why a net increase of 79 cannot tell us how many countries reported for the first time.\nRead chapter 1",
+    "crumbs": [
+      "About this book"
+    ]
+  },
+  {
+    "objectID": "index.html#can-the-direction-change",
+    "href": "index.html#can-the-direction-change",
+    "title": "Beyond the Bug",
+    "section": "2. Can the direction change?",
+    "text": "2. Can the direction change?\nCompare two bloodstream infection indicators over nine years. Changing the group of reporters reverses the direction of the mean change for some pairs of years. Look up a comparison, then see what happens when you omit each reporter in turn.\nRead chapter 2",
+    "crumbs": [
+      "About this book"
+    ]
+  },
+  {
+    "objectID": "index.html#check-the-calculations",
+    "href": "index.html#check-the-calculations",
+    "title": "Beyond the Bug",
+    "section": "Check the calculations",
+    "text": "Check the calculations\nThe source repository includes the two participation counts, 72 indicator comparisons, study methods and acknowledgements.",
     "crumbs": [
       "About this book"
     ]
@@ -64,9 +84,69 @@
     "href": "chapters/reporting.html#check-the-source",
     "title": "1  Who contributed to the count?",
     "section": "1.4 Check the source",
-    "text": "1.4 Check the source\n\nFind the paragraph about country participation in the WHO release.\nCompare each year and country count with the two-row CSV.\nConsult WHO’s Global antibiotic resistance surveillance report 2025 for the scope of the surveillance data. Keep the reporting period separate from the publication year.\n\nHow the chart was made · View the figure script",
+    "text": "1.4 Check the source\n\nFind the paragraph about country participation in the WHO release.\nCompare each year and country count with the two-row CSV.\nConsult WHO’s Global antibiotic resistance surveillance report 2025 for the scope of the surveillance data. Keep the reporting period separate from the publication year.\n\nHow the chart was made · View the figure script\nContinue to chapter 2 · Can the direction change?",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Who contributed to the count?</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/comparison.html",
+    "href": "chapters/comparison.html",
+    "title": "2  Can the direction change?",
+    "section": "",
+    "text": "2.1 What is being averaged?\nThe mean reported percentage of methicillin-resistant Staphylococcus aureus (MRSA) rose from 24.37% in 2016 to 39.55% in 2024. Compare only the 18 countries and territories with a value in both years and it fell from 25.73% to 25.26%.\nHow can both statements be true? The first comparison gives equal weight to 19 reporters in 2016 and 96 in 2024. The second gives equal weight to the same 18 each time. The two calculations answer different questions.\nA reporter here is a country or territory with a value for the selected indicator and year in the WHO Global Health Observatory. Chapter 1 counts participation in GLASS more broadly. A country can contribute to surveillance without having a value for this particular measure.\nThe UN metadata for indicator 3.d.2 define two percentages for bloodstream infections. Each uses a different group of patients as its denominator.\nEach country or territory contributes one percentage. A reporter with fewer tested patients has the same weight as one with more. These means cannot tell us the share of all patients worldwide with resistant infections.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Can the direction change?</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/comparison.html#what-is-being-averaged",
+    "href": "chapters/comparison.html#what-is-being-averaged",
+    "title": "2  Can the direction change?",
+    "section": "",
+    "text": "MRSA. Among patients whose blood samples grew S. aureus, what percentage had methicillin-resistant S. aureus?\nResistant E. coli. Among patients whose blood samples grew Escherichia coli, what percentage had E. coli resistant to third-generation cephalosporins?",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Can the direction change?</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/comparison.html#compare-two-years",
+    "href": "chapters/comparison.html#compare-two-years",
+    "title": "2  Can the direction change?",
+    "section": "2.2 Compare two years",
+    "text": "2.2 Compare two years\nChoose an indicator and a pair of years. Each cell compares the direction of change using all available reporters and then the same reporters at both endpoints. Select a cell for the counts and estimates.\n\n\nThe worked example and downloadable CSV below are available without JavaScript.\n\n\n\n\nDownload all 72 comparisons (CSV) · Methods and literature search · Data contributors",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Can the direction change?</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/comparison.html#four-ways-to-choose-reporters",
+    "href": "chapters/comparison.html#four-ways-to-choose-reporters",
+    "title": "2  Can the direction change?",
+    "section": "2.3 Four ways to choose reporters",
+    "text": "2.3 Four ways to choose reporters\n\n\nAll available. Use every value for the selected indicator in each year. This describes what was available at each endpoint.\nSame reporters. Keep countries and territories with that indicator in both years. For 2016 and 2024, each indicator has 18 such reporters. Their membership differs.\nBoth indicators. Require both measures in both years. The 16 reporters that meet this rule show small increases in both means, 0.268 points for MRSA and 1.032 for resistant E. coli.\nEvery year. Keep only reporters with the selected indicator in all nine years, even for a shorter comparison. This leaves 15 for MRSA and 13 for resistant E. coli. Their 2016–2024 mean changes were −1.896 and +1.210 points, respectively.\n\nAll changes use the original numeric values before rounding. A rise from 20% to 25% would be five percentage points.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Can the direction change?</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/comparison.html#how-much-does-one-reporter-matter",
+    "href": "chapters/comparison.html#how-much-does-one-reporter-matter",
+    "title": "2  Can the direction change?",
+    "section": "2.4 How much does one reporter matter?",
+    "text": "2.4 How much does one reporter matter?\nStart with the 18 MRSA reporters observed at both endpoints in 2016 and 2024. Omit one, recalculate the mean change among the remaining 17 and repeat until every reporter has been omitted once. The changes range from −4.786 to +2.682 points. Four of the 18 calculations show an increase. For resistant E. coli, all 18 calculations show an increase, ranging from +1.385 to +3.061 points. These ranges measure sensitivity to membership.\nChanging the statistic also changes the question. Among the 18 MRSA reporters, subtracting the 2016 median from the 2024 median gives +2.48 points. Calculating each reporter’s change first and then taking the median gives −0.88 points. The reporters at the middle of the distribution can differ between years.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Can the direction change?</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/comparison.html#what-can-we-conclude",
+    "href": "chapters/comparison.html#what-can-we-conclude",
+    "title": "2  Can the direction change?",
+    "section": "2.5 What can we conclude?",
+    "text": "2.5 What can we conclude?\nIn 7 of 36 MRSA comparisons and 13 of 36 resistant E. coli comparisons, the mean rose across all reporters and fell in the matched group. The pairs share years and reporters. Counting them describes this extract and cannot establish how often this would happen elsewhere.\nMatching countries leaves open changes in the laboratories, tested patients, diagnostic access and sampling practices within each country. An assessment of GLASS in the Eastern Mediterranean Region explains why representativeness requires separate evidence. Before interpreting a trend, ask which reporters, sites and patients contributed in each year.\nThe calculations use WHO’s two indicator series, accessed 21 December 2026. The study record documents the analysis, exclusions, source fingerprints and limitations. The results describe the reporting groups selected here. No WHO endorsement is implied.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Can the direction change?</span>"
     ]
   }
 ]
