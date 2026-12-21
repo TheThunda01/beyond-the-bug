@@ -34,7 +34,9 @@ main.content table { font-variant-numeric: tabular-nums; }
 main.content table thead { color: var(--reading-ink); background-color: #edf5f3; }
 main.content li { margin-bottom: .5rem; }
 #TOC .header-section-number, #TOC a, .sidebar-item-text .chapter-number,
-.main-container .header-section-number, nav.page-navigation .chapter-number { color: #3a565e; }
+main.content .header-section-number { color: #3a565e; }
+/* The generated page link uses the chapter title as its accessible name. */
+nav.page-navigation .pagination-link .chapter-number { display: none; }
 #TOC a.active { color: #075c5c; font-weight: 650; }
 a:focus-visible { outline: 3px solid #0c5f74; outline-offset: 4px; }
 @media (max-width: 540px) {
@@ -42,4 +44,54 @@ a:focus-visible { outline: 3px solid #0c5f74; outline-offset: 4px; }
   main.content table { width: 100%; table-layout: fixed; font-size: .9rem; }
   main.content table th, main.content table td { padding: .55rem .3rem; overflow-wrap: anywhere; }
   main.content table :is(th, td):nth-child(2) { width: 29%; }
+}
+
+nav .breadcrumb-item > a { display: inline-block; min-height: 26px; line-height: 1.5; }
+/* Keep endpoints visible when a reader follows the in-chapter link. */
+.range-limits { display: flex; justify-content: space-between; font-size: .9rem; font-weight: 600; }
+#reporting-overlap { scroll-margin-block-start: 5rem; }
+.overlap {
+  color: var(--reading-ink);
+  border-block: 2px solid var(--reading-teal);
+  padding: clamp(.85rem, 4vw, 1.5rem);
+  margin-block: 1.5rem;
+  background: #f2f8f6;
+  font-size: 1rem;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+.overlap .scenario {
+  font-size: .78rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--reading-teal);
+  font-weight: 700;
+  margin-bottom: .25rem;
+}
+.scenario-heading, .scenario-breakdown { display: flex; align-items: center; gap: 1.25rem; }
+.scenario-heading { justify-content: space-between; font-size: 1.12rem; font-weight: 650; }
+#both-count { font: bold 2.3rem/1.2 Georgia, serif; color: var(--reading-teal); }
+#both-years { display: block; width: 100%; height: 2rem; accent-color: var(--reading-teal); cursor: pointer; }
+#both-years:focus-visible { outline: 3px solid #0c5f74; outline-offset: 3px; }
+#range-help { margin: .5rem 0 1.3rem; font-size: .9rem; color: #3a565e; }
+.country-grid {
+  flex: 0 1 13rem;
+  display: grid;
+  grid-template-columns: repeat(11, minmax(0, 1fr));
+  gap: .22rem;
+}
+.country-grid span, .overlap li span { display: block; aspect-ratio: 1; border-radius: 2px; }
+.overlap ul { list-style: none; padding: 0; margin: 0; flex: 1 0 14rem; font-size: .93rem; }
+.overlap ul li { display: flex; align-items: center; gap: .6rem; margin: 0; padding-block: .52rem; }
+.overlap li span { width: .85rem; flex-shrink: 0; }
+.overlap li strong { margin-left: auto; font-size: 1.1rem; }
+.group-0 { background: #115f5f; }
+.group-1 { background: #b45122; }
+.group-2 { background: #436495; }
+.group-3 { background: white; border: 1px solid #54646d; }
+.overlap .scenario-result { border-top: 1px solid #afc8c1; padding-top: 1rem; margin: 1rem 0 0; }
+@media (max-width: 610px) {
+  .scenario-breakdown { flex-direction: column; gap: .6rem; }
+  .country-grid { width: min(100%, 13rem); flex: none; }
+  .overlap ul { width: 100%; flex: none; }
 }

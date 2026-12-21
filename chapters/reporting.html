@@ -133,8 +133,9 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#read-the-change" id="toc-read-the-change" class="nav-link active" data-scroll-target="#read-the-change"><span class="header-section-number">1.1</span> Read the change</a></li>
-  <li><a href="#before-comparing-resistance" id="toc-before-comparing-resistance" class="nav-link" data-scroll-target="#before-comparing-resistance"><span class="header-section-number">1.2</span> Before comparing resistance</a></li>
-  <li><a href="#check-the-source" id="toc-check-the-source" class="nav-link" data-scroll-target="#check-the-source"><span class="header-section-number">1.3</span> Check the source</a></li>
+  <li><a href="#who-reported-in-both-years" id="toc-who-reported-in-both-years" class="nav-link" data-scroll-target="#who-reported-in-both-years"><span class="header-section-number">1.2</span> Who reported in both years?</a></li>
+  <li><a href="#before-comparing-resistance" id="toc-before-comparing-resistance" class="nav-link" data-scroll-target="#before-comparing-resistance"><span class="header-section-number">1.3</span> Before comparing resistance</a></li>
+  <li><a href="#check-the-source" id="toc-check-the-source" class="nav-link" data-scroll-target="#check-the-source"><span class="header-section-number">1.4</span> Check the source</a></li>
   </ul>
 </nav>
     </div>
@@ -191,19 +192,30 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>The increase of 79 is a <strong>net change</strong>. To count countries that began reporting between those years, we would need the membership lists. Some countries in the first list could be absent from the second. The two totals also leave the intervening years open.</p>
+<p>The increase of 79 is a <strong>net change</strong>. Some countries in the 2016 count could be absent from the 2023 count. A country that appears in 2023 could have started reporting years earlier.</p>
 </section>
-<section id="before-comparing-resistance" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="before-comparing-resistance"><span class="header-section-number">1.2</span> Before comparing resistance</h2>
+<section id="who-reported-in-both-years" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="who-reported-in-both-years"><span class="header-section-number">1.2</span> Who reported in both years?</h2>
+<p>WHO’s <a href="https://www.who.int/publications/i/item/9789240116337">2025 report overview</a> gives another count. It describes <strong>110 countries</strong> that reported during 2016–2023. This period total covers eight years. Adding the annual totals would count repeat contributors more than once.</p>
+<p>For this exercise, assume both annual counts use the same definition of a reporting country as the period total. Of those 110 countries, 104 reported in 2023. That leaves six outside the 2023 group. At most six of the 25 countries from 2016 could be among them. Under this assumption, <strong>19 to 25 countries</strong> could have reported in both years.</p>
+<div id="reporting-overlap" data-earlier="25" data-later="104" data-period="110">
+
+</div>
+<script src="../scripts/overlap.js" defer=""></script>
+<p>Suppose 22 countries reported in both years. Three would appear in 2016 alone and 82 in 2023 alone when comparing the two endpoints. The other three would have reported only during 2017–2022. The net change would still be 82 − 3 = 79.</p>
+<p>These are possible group sizes. To identify the countries in each group, we would need matching country lists. To check for continuous reporting or a first submission, we would also need each country’s reporting history.</p>
+</section>
+<section id="before-comparing-resistance" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="before-comparing-resistance"><span class="header-section-number">1.3</span> Before comparing resistance</h2>
 <p>In the same release, <a href="https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide">WHO reported that 48% of countries supplied no GLASS data in 2023</a>. That percentage is a separate observation from WHO. The two counts in the chart do not supply its denominator.</p>
-<p>A resistance proportion needs different information. For a given infection and antibiotic, check which specimens and reporting sites contributed results, how resistance was defined and how many results were tested. A change in who contributed can change the pooled proportion. The participation chart alone cannot tell us whether resistance increased or decreased.</p>
+<p>A resistance proportion needs different information. WHO’s <a href="https://www.who.int/publications/i/item/B09585">surveillance report summary</a> describes the infections and combinations of pathogens and antibiotics it examined. For a given infection and antibiotic, check which specimens and reporting sites contributed results, how resistance was defined and how many results were tested. A change in who contributed can change the pooled proportion. The participation chart alone cannot tell us whether resistance increased or decreased.</p>
 </section>
-<section id="check-the-source" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="check-the-source"><span class="header-section-number">1.3</span> Check the source</h2>
+<section id="check-the-source" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="check-the-source"><span class="header-section-number">1.4</span> Check the source</h2>
 <ol type="1">
 <li>Find the paragraph about country participation in the <a href="https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide">WHO release</a>.</li>
 <li>Compare each year and country count with the <a href="../data/glass-participation.csv">two-row CSV</a>.</li>
-<li>Consult WHO’s <a href="https://www.who.int/publications/b/81385">Global antibiotic resistance surveillance report 2025</a> for the scope of the surveillance data. Keep the reporting period separate from the publication year.</li>
+<li>Consult WHO’s <a href="https://www.who.int/publications/i/item/9789240116337">Global antibiotic resistance surveillance report 2025</a> for the scope of the surveillance data. Keep the reporting period separate from the publication year.</li>
 </ol>
 <p><a href="https://github.com/TheThunda01/beyond-the-bug/blob/main/data/README.md">How the chart was made</a> · <a href="https://github.com/TheThunda01/beyond-the-bug/blob/main/scripts/participation_figure.py">View the figure script</a></p>
 
