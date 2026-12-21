@@ -1,0 +1,44 @@
+# 5. From source files to a reviewed export {#ch-export}
+
+## What the workbook must preserve
+
+An Excel workbook with Power Query can flag a change in an incoming extract. A useful record of a refresh includes the source, extraction period, expected fields, file version, and known exclusions. A familiar filename cannot establish any of those properties. If an expected laboratory extract is empty, a zero on the resulting chart would obscure the distinction between a quiet period and a missing report.
+
+Identifiers should retain their text representation from the moment of import. Dates need their source convention and precision. A month without a day cannot be placed on the first of the month without creating an artificial event. Simple spreadsheet conventions and explicit data types reduce avoidable ambiguity ([Broman & Woo, 2018](references.qmd#bib-bromanwoo-2018); [Microsoft, 2026c](references.qmd#bib-microsoft-2026c)). Templates can also reveal unexpected categories, although a value can conform to a template and still be wrong for a particular specimen ([Gill et al., 2023](references.qmd#bib-gill-2023)).
+
+The proposed review of a merged table uses the number of matches before expansion to flag missing, unexpected, or ambiguous relationships ([Microsoft, 2026a](references.qmd#bib-microsoft-2026a)). This check complements a comparison of source and output records. It allows a reviewer to ask why one investigation acquired several results before a wider table hides those separate observations.
+
+## What a laboratory result can support
+
+A value reported as >8 mg/L places a measurement above a boundary ([Kowalska-Krochmal & Dudek-Wicher, 2021](references.qmd#bib-kowalskakrochmaldudekwicher-2021)). Substituting 8 changes the observation. The proposed record carries the source text, qualifier, units, method, target, and reporting status alongside any numeric field. A laboratory’s interpretation retains its applicable standard and version. An integration rule cannot supply a clinical judgment that the laboratory did not report.
+
+[Table 3](#table-status) distinguishes a test outcome from the reason a result is absent. The distinction matters whenever a proportion uses the number of interpretable results as its denominator. In a study of *Salmonella* isolates, agreement between predicted and observed susceptibility varied by drug ([Sherry et al., 2023](references.qmd#bib-sherry-2023)). That study evaluated a specific laboratory application.
+
+::: {#table-status .book-exhibit}
+**Table 3. How report status changes a denominator**
+
+| Status | What the evidence supports | Treatment in a final summary |
+| --------------------------- | ---------------------------------- | --------------------------------------- |
+| Detected | A positive finding for the stated target | Count once for the eligible unit and target under review. |
+| Not detected | An interpretable negative for the assessed target | Include in that target’s denominator. Do not extend the result to other targets. |
+| Not performed or pending | Testing did not occur or the result is still open | Show each state separately outside a final tested denominator. |
+| Indeterminate or failed | The observation cannot answer the question | Keep the reason visible. A failed observation supplies no negative evidence. |
+| Missing from extract | Testing status is unknown from this source | Review coverage and linkage before assigning a status. |
+| Amended or superseded | The reporting history changed | Use the authorized current result and retain its relationship to earlier versions. |
+
+*Note.* Proposed reporting vocabulary. The laboratory remains the authority on how its source terms map to these states.
+:::
+
+## Repeated events and analytical selection
+
+A repeated copy of one event, a corrected report, and a second specimen collected in the same month require different treatment. The first can be consolidated with its provenance intact. The second preserves a history. The third remains a distinct event even if a particular summary selects only the first eligible specimen.
+
+A selection rule should specify the population, purpose, priority, and treatment of ties. Power Query’s documentation cautions that removing duplicates does not generally guarantee which record survives ([Microsoft, 2026b](references.qmd#bib-microsoft-2026b)). More fundamentally, a row with a geographic coordinate may be convenient for mapping while another row better represents the observation under review. A preference for map completeness cannot decide that scientific question. For each group, the proposed review records the eligible investigations, the intended choice, the saved choice, and the reason for any difference. Where the specified criteria leave an exact tie, the reviewer needs an explicit rule for resolving it.
+
+## What travels through Data-flo
+
+Once a view has a defined unit, the exported file needs an independent check. A reviewer can compare field names, key values, row counts, and missing values after reading the file back. This catches changes in quoting, encoding, line breaks, or interpretation of text that may be invisible in the workbook. Any copy prepared for spreadsheet viewing needs to preserve the authoritative data separately from changes made for safe display ([OWASP Foundation, n.d.-a](references.qmd#bib-owaspfoundation-nda)).
+
+In this design, Data-flo receives the reviewed material for further transformation and preparation of the Microreact project. The public documentation describes a file or URL input for project export and a separate CSV export function ([Centre for Genomic Pathogen Surveillance, n.d.-c](references.qmd#bib-cgps-ndc); [Centre for Genomic Pathogen Surveillance, n.d.-d](references.qmd#bib-cgps-ndd)). These descriptions clarify the handoff. The local team would still need to establish which versions are installed and whether the received file means the same thing as the approved table.
+
+Before sending a file, check which project will receive it, whether the action will create or update a project, and who can retrieve the result. If the destination or the audience is uncertain, hold that transfer for review. A successful transfer alone establishes neither.

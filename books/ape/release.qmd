@@ -1,0 +1,36 @@
+# 7. Deciding who can receive a release {#ch-release}
+
+## Access to the underlying records
+
+A dashboard user may see only a handful of fields and still have access to the entire underlying file. Microreact’s documentation explains that anyone who can open a project can also access the data it uses ([Centre for Genomic Pathogen Surveillance, n.d.-a](references.qmd#bib-cgps-nda)). Each deployment needs its own review. The person responsible for a release must consider what an intended recipient can obtain through downloads, linked files, tooltips, saved copies, and any associated services.
+
+For a public demonstration, construct new records with a known answer. Combinations of dates, small geographic areas, care histories, and rare findings can reveal identities even after direct identifiers have been replaced ([Lulamba et al., 2025](references.qmd#bib-lulamba-2025)). Federal guidance describes two methods for meeting the HIPAA Privacy Rule’s de-identification standard, Expert Determination and Safe Harbor. Institutional reviewers must determine the authority and safeguards appropriate to the proposed use ([U.S. Department of Health and Human Services, Office for Civil Rights, n.d.](references.qmd#bib-hhs-nd)).
+
+Data stewardship extends beyond individual privacy. A useful data description can remain discoverable while access to the records requires authorization ([Wilkinson et al., 2016](references.qmd#bib-wilkinson-2016)). Agreements about secondary use, attribution, and the roles of contributing partners still govern how findings travel ([Griffiths et al., 2024](references.qmd#bib-griffiths-2024)). Where Tribal data or interests are involved, the CARE Principles foreground collective benefit, authority to control, responsibility, and ethics ([Carroll et al., 2020](references.qmd#bib-carroll-2020)). Including those considerations in a design does not establish that consultation occurred.
+
+## Who decides when a finding is ready?
+
+[Table 4](#table-access) separates a decision about the validity of a record from a decision about who may see it. An institution would need to identify the responsible reviewers and their alternates.
+
+::: {#table-access .book-exhibit}
+**Table 4. Proposed decisions and responsibilities before release**
+
+| Reviewer | Evidence needed for a decision | When to pause or escalate |
+| ---------------------- | -------------------------------------- | ---------------------------------------- |
+| Data steward | Source coverage, counts, mappings, and explanations for exclusions | A result cannot be linked to its source with confidence. |
+| Laboratory reviewer | Test scope, current report, and amendment history | Two reports conflict or the meaning of a result is unclear. |
+| Genomic analyst | Accepted comparison, membership, labels, and scale | An apparent relationship falls outside the analysis. |
+| Workflow owner | Reconciled file, destination, intended project, and recoverable version | A refresh changes an unexplained count or targets an uncertain project. |
+| Governance and IT staff | Audience, permitted use, access, and dependent services | A recipient could obtain more information than authorized. |
+| Public health lead | Interpretation, urgency, and intended action | A required notification must proceed while a display is on hold. |
+
+*Note.* These are proposed functions. One person may fill several functions under a locally approved arrangement.
+:::
+
+## Correction and recovery
+
+The release record should identify the data version, comparison, definitions, intended recipients, and approvals. A change to a source record may need a new release even if the number of rows is unchanged. A reviewer needs to know which result changed, what interpretation changed with it, and whether anyone acted on the earlier version.
+
+The workflow owner would retain the prior approved version under local retention rules and record how to withdraw a misleading view. Credentials belong in approved institutional controls, outside shared workbooks, figures, and review materials ([OWASP Foundation, n.d.-b](references.qmd#bib-owaspfoundation-ndb)). If an access problem occurs, the response requires a named owner who can restrict access, communicate with recipients, and document recovery. None of these arrangements can be assumed from the appearance of a project page.
+
+A hold on a visualization has a narrow purpose. An uncertain mapping might prevent a claim about a ward exposure from appearing in the next display. It should not delay a required notification about the underlying laboratory finding through established channels.

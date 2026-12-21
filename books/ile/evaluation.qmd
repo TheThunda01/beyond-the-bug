@@ -1,0 +1,44 @@
+# 10. Evaluating a program across institutions and sectors {#ch-evaluation}
+
+## Teach
+
+A program’s first test is whether its findings reach someone who can use them while a decision remains open. A retrospective account may explain a cluster in detail yet arrive too late to affect the response. Conversely, an early report may change a decision even when the route of transmission remains uncertain ([Blane et al., 2024](references.qmd#bib-blane-2024); [Torres et al., 2025](references.qmd#bib-torres-2025)).
+
+A Washington State pilot combined genomic and epidemiological information across six outbreaks involving three species. The additional evidence helped refine hypotheses about links, but the team shared the genomic analysis about a month after carbapenemase detection. In Victoria, the median interval from isolate referral to combined genomic and epidemiological assessment was 11 days, with an interquartile range of 9–14 days ([Lane et al., 2021](references.qmd#bib-lane-2021); [Torres et al., 2025](references.qmd#bib-torres-2025)). The studies started and stopped their clocks at different events. Ranking the programs by those numbers would obscure which delays each team actually measured.
+
+A program can examine the intervals from collection to receipt, receipt to analysis, analysis to review, and review to action. It can also ask whether teams found the report useful, adopted it, followed the intended process, and could sustain the work. Implementation research distinguishes these outcomes from clinical benefit ([Proctor et al., 2011](references.qmd#bib-proctor-2011)). Reporting the training, staffing, and communication changes separately from the surveillance intervention helps explain what it took to put the intervention into practice ([Pinnock et al., 2017](references.qmd#bib-pinnock-2017)).
+
+## Do
+
+Consider what an evaluation of the fictional case could measure. A record of the meeting might establish whether the team requested the shared equipment history and when it reviewed the response. A later assessment might show whether that information changed the working explanation. Even a complete account of those decisions could not reveal how many infections would otherwise have occurred.
+
+At UPMC Presbyterian Hospital, investigators sequenced 4,723 healthcare-associated isolates ([Sundermann et al., 2026](references.qmd#bib-sundermann-2026), table 1). They reported 3,921 unique patient isolates, of which 476 (12.1%) clustered into 172 outbreaks. Of those 476, 292 (61.3%) had an identified epidemiological link ([Sundermann et al., 2026](references.qmd#bib-sundermann-2026)). A model comparing the program with standard practice estimated 62 infections and 4.8 deaths averted over two years and net savings of \$695,706 ([Sundermann et al., 2026](references.qmd#bib-sundermann-2026)). The fractional death estimate is an expectation under that comparison. Those model estimates cannot establish an observed reduction in the hospital’s infection rate.
+
+[Table 4](#table-impact) separates the measures that a program can observe directly from those that depend on a comparison with an alternative course of events.
+
+::: {#table-impact .book-exhibit}
+**Table 4. How to read evidence of program impact**
+
+| Evidence | Example from the literature | Question it can answer |
+| ----------------------- | ----------------------------------------- | ------------------------------------ |
+| Ascertainment | Increased screening and recognition of carriers in Victoria ([Lane et al., 2021](references.qmd#bib-lane-2021)). | Did the program detect more people carrying the organism? |
+| Communication | Time from carbapenemase detection to shared interpretation in Washington ([Torres et al., 2025](references.qmd#bib-torres-2025)). | When could the recipients use the information? |
+| Practice | Additional or reduced infection prevention activity at Cambridge ([Blane et al., 2024](references.qmd#bib-blane-2024)). | What decision changed after review? |
+| Estimated health effect | Infections avoided under a modeled comparison in a hospital surveillance program ([Sundermann et al., 2026](references.qmd#bib-sundermann-2026)). | How much benefit is estimated under the assumptions of that analysis? |
+
+*Note.* Author’s synthesis. The examples come from different studies with distinct eligibility rules, endpoints, and settings.
+:::
+
+One Health surveillance connects evidence from people, animals, and the environment. Human clinical specimens, animal samples, food, and environmental samples represent different populations and sampling decisions ([Djordjevic et al., 2024](references.qmd#bib-djordjevic-2024); [Muloi et al., 2023](references.qmd#bib-muloi-2023)). An Australian study compared 5,471 *Escherichia coli* genomes from six source groups collected from 1986 through 2022. The broader comparison revealed relationships across sources that narrower outbreak criteria could miss ([Watt et al., 2025](references.qmd#bib-watt-2025)). Those findings can guide joint inquiry while leaving the direction and timing of any transmission uncertain.
+
+In 2016, the first reported identification of *mcr-1* in an isolate from a U.S. patient prompted a public health investigation in Pennsylvania ([Kline et al., 2016](references.qmd#bib-kline-2016); [McGann et al., 2016](references.qmd#bib-mcgann-2016)). The investigation found no detections among the 105 people screened ([Kline et al., 2016](references.qmd#bib-kline-2016)). That denominator excludes contacts who did not participate. The report establishes when investigators recognized the finding in the index patient. It cannot date the first arrival of the gene in the country.
+
+In China, investigators compared carriage of *mcr-1*-positive *E. coli* before and after the withdrawal of colistin as an animal growth promoter. They studied healthy people attending routine examinations at the same 24 hospitals in two periods. The authors reported carriage in 644 of 4,498 samples in 2016 (14.3%) and 357 of 5,657 in 2019 (6.3%). Their study diagram lists 5,199 samples for 2016. The detailed results give 4,498, the denominator that yields 14.3% ([Wang et al., 2020](references.qmd#bib-wang-2020), Figures 1 and 5A). The reason for the discrepancy is unclear. The authors assessed clinical infections separately. The comparison cannot isolate the effect of the policy from other changes over the same period.
+
+## Act
+
+Before expanding a program, participating teams can agree on the population, the intended decision, the time available, and the evidence that would justify expansion. A pilot can compare reports with authorized source review, record disagreements, and examine whether recipients understood and acted on the findings. The evaluation should document changes in the setting and in how the program operates ([Pinnock et al., 2017](references.qmd#bib-pinnock-2017)). A judgment about health effects also requires a credible comparison and attention to shifts in screening, referrals, case mix, and concurrent interventions ([Blane et al., 2024](references.qmd#bib-blane-2024); [Lane et al., 2021](references.qmd#bib-lane-2021); [Sundermann et al., 2026](references.qmd#bib-sundermann-2026)).
+
+The distribution of benefit matters. A small facility may contribute records yet receive results too late to use. Comparing participation, missing information, linkage errors, and turnaround across facilities can reveal gaps hidden by a program average ([Gilbert et al., 2018](references.qmd#bib-gilbert-2018); [Harron et al., 2017](references.qmd#bib-harron-2017)). Partners should help interpret findings, decide how information may be shared, and receive credit for their contributions. Making data findable and reusable does not settle those questions ([Griffiths et al., 2024](references.qmd#bib-griffiths-2024); [Wilkinson et al., 2016](references.qmd#bib-wilkinson-2016)). Where Indigenous data governance applies, the CARE Principles bring collective benefit, authority to control, responsibility, and ethics into the decision ([Carroll et al., 2020](references.qmd#bib-carroll-2020)).
+
+The final evaluation question for the fictional hospital is concrete. What did the team do differently because it could distinguish a plausible shared exposure from a coincidence of place? A documented answer would establish how the evidence informed practice. Claims about preventing infections would still depend on the quality of follow-up and the credibility of the comparison.

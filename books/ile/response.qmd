@@ -1,0 +1,37 @@
+# 9. Deciding what a surveillance signal warrants {#ch-response}
+
+## Teach
+
+A hospital reports five positive tests in one period and twelve in the next. In this separate teaching example, the hospital performed 100 tests in the first period and 400 in the second. The number of positive tests rose while positivity fell from 5% to 3%. Neither measure establishes whether the incidence of infection changed. That question requires an appropriate population at risk, a time period, and a way to distinguish repeat tests and screening detections from new infections.
+
+A team reviewing the change could first ask whether testing expanded to people without symptoms. Another explanation is that one facility submitted more repeat specimens. A count by person and a breakdown by collection purpose would help distinguish those explanations. The surveillance program in Victoria illustrates why screening activity belongs alongside detection counts ([Lane et al., 2021](references.qmd#bib-lane-2021)).
+
+Overlapping findings require a different calculation. In the separate six-isolate exercise in [Section 6](records.qmd#ch-records), four isolates have interpretable results for both KPC and NDM. Two have both targets, one has KPC alone, and one has NDM alone. One remaining isolate was untested and the other had a pending result. Each target appears in three of four interpretable isolates, or 75%. Adding the percentages counts the two dual detections twice. Separate bars with explicit denominators preserve the overlap. A pie chart would force each isolate into a single category.
+
+## Do
+
+The fictional care histories in [Figure 3](#diagram-timeline) explain why a collection date alone can miss an opportunity for exposure. Treat each stay as beginning at the first time shown and ending just before the second. P01 entered Unit A on day 0, transferred to Unit B on day 5, and left on day 18. P02 entered Unit A on day 4 and left on day 12. The first two specimens, K01 and K02, were collected on days 2 and 8. By the time P02’s specimen was collected, P01 had already moved. Their stays nevertheless overlapped in Unit A for one day, from the start of day 4 to the start of day 5.
+
+::: {#diagram-timeline .book-exhibit}
+**Figure 3. Care intervals and specimen collection days in the hospital case**
+
+![](figures/timeline.svg){fig-alt="P01 shared Unit A with P02 and Unit B with P03. The only device record is a sample on day 14. Each stay and collection day is described in the text." width=100%}
+
+*Note.* Original teaching case. Bars show time in Units A, B, and C. Dots mark specimen collections. P01 has two stays. Device D has a sampling date only. The record contains no equipment-use interval.
+:::
+
+P03 entered Unit B on day 8 and left on day 15. The accepted comparison of K03 with K01 and K02 makes the overlap with P01 in Unit B relevant to the investigation. K05, collected from P01 on day 16, documents another observation after P03’s recorded stay ended. The sequence of these collections cannot establish who acquired the organism first.
+
+The contrasting records narrow the question. P04 entered Unit A on day 7 and left on day 11, overlapping with P02 for four days. The comparison for K04 argues against treating all Unit A detections as one close clonal group. P05 entered Unit C on day 10 and left on day 17. E01 raises a separate question about a resistance element. ENV01, collected from Device D on day 14, has zero differences from K02 in the constructed comparison. The timing leaves open whether the device was contaminated before or after the patient detections.
+
+## Act
+
+The following assessment would give the review team a specific question to resolve.
+
+> “The accepted comparison and overlapping stays support a joint review of K01, K02, and K03 across Units A and B. The team cannot determine the direction of spread or assign the source to Device D. The infection-prevention lead will review care and equipment histories with the laboratory and epidemiology teams when the relevant records become available. E01 warrants separate assessment.”
+
+The team can investigate an unexpected rise in unmatched identifiers while the responsible staff continue any response already required by the laboratory finding and local policy ([Centers for Disease Control and Prevention, 2025](references.qmd#bib-cdc-2025)). A missing facility, a changed counting rule, or a newly applied filter may explain a shift in the display. These possibilities deserve review alongside the clinical and epidemiological evidence.
+
+A decision to narrow a review also needs a record of the evidence. In the Cambridge study discussed in [Section 5](exposure.qmd#ch-exposure), investigators documented both escalation and de-escalation ([Blane et al., 2024](references.qmd#bib-blane-2024)). In the fictional case, keeping K04 outside one proposed clonal group should be recorded as a judgment about that group alone.
+
+Follow-up should describe the period of observation, whom the team continued to assess, and whether testing or reporting changed. The screening experience in Victoria illustrates why ascertainment matters ([Lane et al., 2021](references.qmd#bib-lane-2021)). If a facility stops sending records, an apparent end to detections there leaves the team with a gap in follow-up.

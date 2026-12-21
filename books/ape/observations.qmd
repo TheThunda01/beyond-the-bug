@@ -1,0 +1,44 @@
+# 4. Preserving relationships between observations {#ch-observations}
+
+## One question, one counting unit
+
+The proposed design treats the manifest as a view assembled for a particular question. The underlying records retain their own identities. This approach follows the principle that different observational units often belong in different tables ([Hertz & McNeill, 2024](references.qmd#bib-hertzmcneill-2024); [Wickham, 2014](references.qmd#bib-wickham-2014)). [Table 2](#table-entities) shows how the same source history can support several legitimate counts.
+
+::: {#table-entities .book-exhibit}
+**Table 2. Records that must remain distinguishable**
+
+| Record | What one row describes | Why a separate identity matters |
+| ----------------------- | ----------------------------------- | ------------------------------------------ |
+| Person or source | A person or a defined nonhuman source | Several collection events may belong to one source. An environmental record needs no invented patient. |
+| Investigation | An event under a program definition | An investigation can involve more than one specimen. The association needs documentation. |
+| Specimen and isolate | A collection event and, separately, an organism recovered from that specimen | A repeat collection and a repeat observation on an existing isolate answer different questions. |
+| Laboratory observation | A result for a defined target, method, and report version | A correction can replace the current interpretation while the original remains traceable. |
+| Analysis membership | An isolate’s inclusion in a particular analysis or attempt | A repeat attempt increases the count of attempts without adding another isolate. |
+| Release | A reviewed version of a defined view | Two reports built from the same data can differ legitimately in their scope and audience. |
+
+*Note.* Proposed record types. A separate source identifier allows the design to represent a nonhuman source.
+:::
+
+Consider a laboratory report that later receives an amendment. A laboratory reviewer needs to see the original observation, the replacement, and the authority for the change. An epidemiologist may need only the current interpretation in a weekly summary. Retaining both versions supports both uses. A rule that simply keeps the last row cannot reliably distinguish an amendment from a delayed copy of an older file.
+
+## Identifiers and repeated fields
+
+An identifier is meaningful within the system that issued it. A leading zero can be part of the identifier. A suffix may distinguish related observations. The proposed crosswalk therefore retains the original value, issuing system, type of record, proposed local identity, evidence for the match, reviewer, decision date, and version. A plausible match remains pending when two source values collapse to the same local identifier. Increasing the number of matches by removing a suffix can reduce the accuracy of the result ([Gilbert et al., 2018](references.qmd#bib-gilbert-2018); [Harron et al., 2017](references.qmd#bib-harron-2017)).
+
+Suppose a source records three isolate identifiers and leaves the middle collection date empty. Removing the blank from the list of dates shifts the third date next to the second identifier. Both lists may look complete to someone reading the final cell. The relationship has already been lost.
+
+When the source definition confirms that field positions correspond, the proposal keeps the source row and position together, including the empty date. When that correspondence is unknown, the question goes back to the data steward. An attractive display string can always be generated later. It is a poor place to store the only surviving evidence of which values belong together.
+
+## A test that the row count alone cannot pass
+
+In a separate exercise, [Figure 2](#diagram-join) gives one person two isolates and assigns two observations to each. Matching on the person alone pairs each isolate with all four observations. Four of those eight pairings are false. An isolate-level match retains the four intended associations. The change in row count flags the problem. Checking which results belong to each isolate reveals the error ([Harron et al., 2017](references.qmd#bib-harron-2017)).
+
+::: {#diagram-join .book-exhibit}
+**Figure 2. Which observations belong to each isolate?**
+
+![](figures/join.svg){fig-alt="On isolate, A has observations A1 and A2 and B has B1 and B2. On person, each receives all four. Four assignments are false." width=100%}
+
+*Note.* Author’s synthetic example. Each mark represents a pairing in the result. The two panels use the same four observations. Only the matching rule changes.
+:::
+
+The example suggests a practical test for the workbook. Before expanding the results of a merge, a reviewer should know whether a result can legitimately have no counterpart, one counterpart, or several. After expansion, the reviewer can inspect both the number of distinct entities and the observations attached to a sample of them. Two incorrect assignments can offset one another and leave the total unchanged.

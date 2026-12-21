@@ -1,14 +1,54 @@
-## About this book {.unnumbered}
+## Books {.unnumbered #books}
 
-When more countries contribute data, an average can change even if the mean among those present in both years moves in the opposite direction. In *Beyond the Bug*, Brandon Huynh examines how to read antimicrobial resistance surveillance through two worked examples.
+[Brandon Huynh](https://github.com/TheThunda01) · December 2026 editions
 
-## 1. Who contributed to the count?
+::: {.volume-list}
+::: {.volume .applied}
+::: {.volume-art}
+<img src="ape/cover.png" alt="" width="153" height="198">
+:::
+::: {.volume-copy}
+[Applied Practice Experience · APE]{.series}
+
+### A Reproducible Framework for Antimicrobial Resistance Data Integration and Genomic Visualization
+
+Two reports each show six records and three laboratory links. Did they keep the same records? Follow three synthetic examples through selection, linkage, and display.
+
+::: {.formats}
+[Read the APE](ape/index.html){.chapter-link} [PDF](ape/beyond-the-bug-ape.pdf){aria-label="APE as PDF"} [EPUB](ape/beyond-the-bug-ape.epub){aria-label="APE as EPUB"}
+:::
+:::
+:::
+
+::: {.volume .integrative}
+::: {.volume-art}
+<img src="ile/cover.png" alt="" width="153" height="198">
+:::
+::: {.volume-copy}
+[Integrative Learning Experience · ILE]{.series}
+
+### Genomic Epidemiology for Antimicrobial Resistance: Evidence, Workflows, and Public Health Practice
+
+Seven isolates raise a question about a shared exposure. Weigh the evidence from a fictional hospital and decide what to investigate next.
+
+::: {.formats}
+[Read the ILE](ile/index.html){.chapter-link} [PDF](ile/beyond-the-bug-ile.pdf){aria-label="ILE as PDF"} [EPUB](ile/beyond-the-bug-ile.epub){aria-label="ILE as EPUB"}
+:::
+:::
+:::
+:::
+
+## Interactive studies {#studies}
+
+The two companion chapters use public data from the World Health Organization (WHO). Both include a worked example and a downloadable dataset.
+
+### 1. Who contributed to the count?
 
 [WHO counted 25 reporting countries in 2016 and 104 in 2023](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide). Try the [overlap exercise](chapters/reporting.md#reporting-overlap) to see why a net increase of 79 cannot tell us how many countries reported for the first time.
 
 [Read chapter 1](chapters/reporting.md){.chapter-link}
 
-## 2. Can the direction change?
+### 2. Can the direction change?
 
 [Compare two bloodstream infection indicators](chapters/comparison.md#reporting-panel) over nine years. Changing the group of reporters reverses the direction of the mean change for some pairs of years. Look up a comparison, then see what happens when you omit each reporter in turn.
 

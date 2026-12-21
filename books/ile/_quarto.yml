@@ -1,0 +1,81 @@
+project:
+  type: book
+  pre-render:
+    - python3 ../../scripts/edition_styles.py
+  post-render:
+    - python3 ../../scripts/reader.py
+
+book:
+  title: "Beyond the Bug"
+  subtitle: "Genomic Epidemiology for Antimicrobial Resistance: Evidence, Workflows, and Public Health Practice"
+  author: "Brandon Huynh"
+  date: "2026-12-21"
+  date-format: "YYYY-MM-DD"
+  description: "Follow seven fictional isolates from a laboratory report to a public health decision. A handbook by Brandon Huynh."
+  output-file: "beyond-the-bug-ile"
+  site-url: "https://thethunda01.github.io/beyond-the-bug/ile/"
+  downloads: [epub]
+  search: true
+  page-navigation: true
+  sidebar:
+    title: "ILE · Genomic epidemiology"
+    collapse-level: 2
+    tools:
+      - icon: collection
+        text: "All books and studies"
+        href: "../index.html"
+      - icon: file-earmark-pdf
+        text: "Read the PDF"
+        href: "beyond-the-bug-ile.pdf"
+  chapters:
+    - index.qmd
+    - case.qmd
+    - resistance.qmd
+    - comparison.qmd
+    - relationships.qmd
+    - distance.qmd
+    - exposure.qmd
+    - records.qmd
+    - reporting.qmd
+    - display.qmd
+    - response.qmd
+    - evaluation.qmd
+    - conclusion.qmd
+    - references.qmd
+
+volume-label: "Integrative Learning Experience"
+lang: en
+number-sections: false
+link-citations: true
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    css: reader.css
+    toc-title: "On this page"
+    anchor-sections: true
+    lightbox: true
+    code-copy: false
+  epub:
+    date-format: "YYYY-MM-DD"
+    identifier: "https://thethunda01.github.io/beyond-the-bug/ile/"
+    toc: true
+    toc-depth: 1
+    css: epub.css
+    epub-title-page: true
+    epub-cover-image: cover.png
+    epub-metadata: catalog.xml
+  typst:
+    toc: true
+    toc-depth: 1
+    mainfont: "Libertinus Serif"
+    fontsize: 11.5pt
+    papersize: us-letter
+    margin:
+      left: 0.9in
+      right: 0.9in
+      top: 0.82in
+      bottom: 0.8in
+    template: ../layout.typ

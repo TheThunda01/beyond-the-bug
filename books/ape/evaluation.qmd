@@ -1,0 +1,43 @@
+# 8. How to evaluate the workflow {#ch-evaluation}
+
+## Start with what can be checked
+
+The three exercises provide known answers. Two valid selections have identical counts and different memberships. Four correct pairings become eight apparent pairings under the person-only join. Two overlapping targets each appear in three of four eligible isolates. A check of the total alone is insufficient in every exercise.
+
+A reviewer can first sort the manifest in reverse order and repeat the selections. Explicit tie rules should give the same identifiers. Next, replace the isolate key with the person key and check the ownership of every result. Finally, restrict the target summary to records with no interpretable result. An undefined percentage must remain distinguishable from a measured zero.
+
+## Review a sample against an independent source
+
+A validation sample would need routine records alongside harder cases, including multiple isolates per investigation, amendments, partial dates, and links crossing laboratories. An authorized reviewer could compare proposed links to the records that establish which specimen and result belong together. A second reviewer could assess disputed links without treating a prior export as the answer key. If the evidence remains equivocal, the report should preserve that category and show how much it affects the estimate.
+
+Sampling only accepted matches would miss a central failure mode. The team also needs to examine unlinked records for counterparts that should have been found. If difficult cases are deliberately oversampled, results for that subset should be reported separately or weighted to reflect the population of interest. Otherwise the apparent error rate will depend as much on the sample design as on the system being assessed ([Gilbert et al., 2018](references.qmd#bib-gilbert-2018); [Harron et al., 2017](references.qmd#bib-harron-2017)).
+
+## Define each measure before setting a target
+
+[Table 5](#table-measures) distinguishes how much information arrives, how reliably it links, and what happens after a reviewer receives it. The proposed measures need a time window and a defined population. Their purpose is to locate where an error or delay arises so the person responsible can address it.
+
+::: {#table-measures .book-exhibit}
+**Table 5. Candidate measures for a local evaluation**
+
+| Measure | Proposed calculation | Interpretive limit |
+| ------------------------ | --------------------------------------- | ------------------------------------- |
+| Source receipt | Required extracts received divided by required extracts expected | Receipt alone does not establish complete contents. |
+| Linkage yield | Eligible entities that matched divided by entities expected to have a counterpart | A match can still be wrong. |
+| Linkage precision | Confirmed correct links divided by proposed links reviewed against a reference | Describe the sample and report unresolved decisions separately. |
+| Misses among unlinked records | Reviewed unlinked records with a confirmed counterpart divided by eligible unlinked records reviewed | This conditional fraction is different from sensitivity across all true links. |
+| Interpretation delay | Elapsed time from a named event to reviewed interpretation, reported as a distribution | Include coverage and reasons for missing timestamps. |
+| Correction frequency | Reviewed releases needing any correction divided by releases reviewed | Separate source amendments from integration errors. |
+| Decision use | Evaluated signals with a recorded decision divided by all signals evaluated | A recorded decision may be to take no further action. |
+
+*Note.* These are proposed definitions, informed by linkage and implementation research ([Gilbert et al., 2018](references.qmd#bib-gilbert-2018); [Harron et al., 2017](references.qmd#bib-harron-2017); [Proctor et al., 2011](references.qmd#bib-proctor-2011)). A zero denominator leaves a proportion undefined.
+:::
+
+The program could add a practical usability assessment. A reviewer might ask staff to identify the eligible group behind a percentage, find the reason for an omission, and describe what would change their interpretation. A fast report that consistently leads readers to count rows as people would fail that assessment. User feedback can then be compared with observed performance on those tasks.
+
+## What other programs have measured
+
+A Washington State pilot paired a summary with an epidemiologist’s interpretation and an interactive Microreact display. Its authors describe the delay between detection and sharing a genomic analysis ([Torres et al., 2025](references.qmd#bib-torres-2025)). A shorter refresh time in Excel would address only part of that interval. Separate the time spent awaiting a result, resolving its identity, interpreting it, and communicating it to someone who can act.
+
+In Cambridge, a review of methicillin-resistant *Staphylococcus aureus* prompted additional infection prevention activity in some situations and reduced activity in others ([Blane et al., 2024](references.qmd#bib-blane-2024)). Counting only escalations would overlook one use of the evidence.
+
+A hospital surveillance study reported observed clusters and then modeled infections and deaths averted under a comparison with standard practice ([Sundermann et al., 2026](references.qmd#bib-sundermann-2026)). Those modeled outcomes depend on assumptions about what would have happened without the program. Counts of decisions, estimates of benefit, and results from fictional records serve separate purposes.

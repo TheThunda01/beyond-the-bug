@@ -1,0 +1,27 @@
+# 8. Reading and sharing a Microreact display {#ch-display}
+
+## Teach
+
+A tree, a map, and a timeline can show different aspects of the same isolate. Their proximity on the screen can also suggest a relationship that the underlying records do not support. Microreact brings these views together for exploration ([Argimón et al., 2016](references.qmd#bib-argimon-2016); [Centre for Genomic Pathogen Surveillance, n.d.-c](references.qmd#bib-cgps-ndc)). The original Nextstrain article illustrated a similar combination of views using Zika virus data ([Hadfield et al., 2018](references.qmd#bib-hadfield-2018)). The person interpreting the display still needs to know what a tip represents, which event supplied a date, and why a particular location appears on the map.
+
+A useful display begins with its audience. An authorized investigation team may need a history of stays to assess an overlap. A partner laboratory may need a coded isolate identifier and a result history. Students can examine the same interpretive problem using fictional records. Each audience has a different reason to see the information, and those reasons determine which details belong in the product ([Garfinkel et al., 2023](references.qmd#bib-garfinkel-2023); [Griffiths et al., 2024](references.qmd#bib-griffiths-2024); [Lulamba et al., 2025](references.qmd#bib-lulamba-2025)).
+
+The scientific and privacy questions often coincide. A point at the center of an administrative area may protect some geographic detail while creating the impression that several people visited one place. A facility address may identify where a specimen was collected even when acquisition occurred elsewhere. Explicit labels and a less precise display can improve interpretation as well as limit disclosure ([Garfinkel et al., 2023](references.qmd#bib-garfinkel-2023); [Griffiths et al., 2024](references.qmd#bib-griffiths-2024)).
+
+## Do
+
+The fictional comparison includes K01, K02, K03, K04, and ENV01. A reader looking for K05 and E01 needs two explanations. K05 was omitted to keep the illustration compact. E01 belongs to a different species. An artificial branch connecting E01 to the other isolates would imply an evolutionary comparison that the exercise never made. The question about a shared resistance element can remain visible in a separate discussion ([Jamal et al., 2021](references.qmd#bib-jamal-2021); [Raabe et al., 2024](references.qmd#bib-raabe-2024)).
+
+A reviewer can compare the five labels against the inventory in both directions. Each displayed label should describe the intended isolate, and each omission needs an explanation. A background reference in a different study might have a legitimate place on a tree while contributing nothing to the number of local patients. A legend that distinguishes reference material, human isolates, and environmental samples prevents the reader from counting ENV01 as another patient.
+
+Selecting Unit A exposes a subtler problem. If the filter means “specimen collected in Unit A,” K01 appears and K05 drops out. If it means “all specimens from people who spent time in Unit A,” both observations from P01 qualify. A change in the label can therefore change the question without any change to the underlying records. A reviewer should be able to predict the result from the wording alone.
+
+## Act
+
+Reviewers need to examine what recipients can see and obtain, including combinations of filters, notes, linked records, and downloads. A hidden field may remain in the underlying file. An unusual combination of dates, locations, and findings may identify someone even after names have been replaced by codes. The release decision should address the complete information available to that audience and the access arrangements actually in place ([Centre for Genomic Pathogen Surveillance, n.d.-b](references.qmd#bib-cgps-ndb); [Garfinkel et al., 2023](references.qmd#bib-garfinkel-2023); [Lulamba et al., 2025](references.qmd#bib-lulamba-2025)).
+
+In the United States, where the HIPAA Privacy Rule applies, federal guidance describes Expert Determination and Safe Harbor as methods for meeting its de-identification standard ([U.S. Department of Health and Human Services, Office for Civil Rights, n.d.](references.qmd#bib-hhs-nd)). Removing names alone establishes neither. The appropriate institutional reviewers must assess the intended use, applicable obligations, and residual risk. A general teaching example cannot certify a particular release.
+
+A privacy review should consider both the risk of identifying someone and the information lost when a display is restricted ([Garfinkel et al., 2023](references.qmd#bib-garfinkel-2023); [Lulamba et al., 2025](references.qmd#bib-lulamba-2025)). In the proposed review, a colleague selects a small subgroup and compares the display with the approved source. Does the filter hide important background comparisons? Does it reveal a distinctive combination of characteristics? Either finding warrants reconsidering what to share.
+
+A saved view should identify the data version, active selections, date and geography definitions, and whether each denominator changes when a filter is applied. Text labels can convey distinctions that color alone might hide. Recording the authorized audience, reviewer, and route for corrections also gives a recipient a way to check whether an image circulated after a meeting still reflects the accepted interpretation ([Garfinkel et al., 2023](references.qmd#bib-garfinkel-2023); [Griffiths et al., 2024](references.qmd#bib-griffiths-2024)).

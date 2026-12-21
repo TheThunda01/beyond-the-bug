@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 411" width="580" height="411" role="img" aria-labelledby="title desc">
+<title id="title">Care intervals and specimen times</title>
+<desc id="desc">P01 moved from A to B on day 5. Device D has only a sample on day 14 and no recorded use interval.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, DejaVu Sans, Libertinus Serif, sans-serif" fill="#142f3c">
+<text x="8" y="21" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">Source / unit</text>
+<text x="352" y="21" font-size="16" fill="#142f3c" font-weight="700" text-anchor="middle">Day of the fictional investigation</text>
+<text x="163" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">0</text>
+<line x1="163" y1="62" x2="163" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="207" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">2</text>
+<line x1="207" y1="62" x2="207" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="251" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">4</text>
+<line x1="251" y1="62" x2="251" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="295" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">6</text>
+<line x1="295" y1="62" x2="295" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="339" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">8</text>
+<line x1="339" y1="62" x2="339" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="383" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">10</text>
+<line x1="383" y1="62" x2="383" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="427" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">12</text>
+<line x1="427" y1="62" x2="427" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="471" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">14</text>
+<line x1="471" y1="62" x2="471" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="515" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">16</text>
+<line x1="515" y1="62" x2="515" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="559" y="52" font-size="15" fill="#385562" font-weight="400" text-anchor="middle">18</text>
+<line x1="559" y1="62" x2="559" y2="356" stroke="#bdced1" stroke-width="1"/>
+<text x="8" y="87" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">P01 / Unit A</text>
+<line x1="163" y1="81" x2="273" y2="81" stroke="#006864" stroke-width="5"/>
+<line x1="163" y1="73" x2="163" y2="89" stroke="#006864" stroke-width="2"/>
+<line x1="273" y1="73" x2="273" y2="89" stroke="#006864" stroke-width="2"/>
+<circle cx="207" cy="81" r="8" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="207" cy="81" r="6" fill="#953b20" stroke="#953b20" stroke-width="2"/>
+<text x="223" y="71" font-size="15" fill="#142f3c" font-weight="700" text-anchor="start">K01</text>
+<text x="8" y="130" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">P01 / Unit B</text>
+<line x1="273" y1="124" x2="559" y2="124" stroke="#006864" stroke-width="5"/>
+<line x1="273" y1="116" x2="273" y2="132" stroke="#006864" stroke-width="2"/>
+<line x1="559" y1="116" x2="559" y2="132" stroke="#006864" stroke-width="2"/>
+<circle cx="515" cy="124" r="8" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="515" cy="124" r="6" fill="#953b20" stroke="#953b20" stroke-width="2"/>
+<text x="499" y="114" font-size="15" fill="#142f3c" font-weight="700" text-anchor="end">K05</text>
+<text x="8" y="173" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">P02 / Unit A</text>
+<line x1="251" y1="167" x2="427" y2="167" stroke="#006864" stroke-width="5"/>
+<line x1="251" y1="159" x2="251" y2="175" stroke="#006864" stroke-width="2"/>
+<line x1="427" y1="159" x2="427" y2="175" stroke="#006864" stroke-width="2"/>
+<circle cx="339" cy="167" r="8" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="339" cy="167" r="6" fill="#953b20" stroke="#953b20" stroke-width="2"/>
+<text x="355" y="157" font-size="15" fill="#142f3c" font-weight="700" text-anchor="start">K02</text>
+<text x="8" y="216" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">P03 / Unit B</text>
+<line x1="339" y1="210" x2="493" y2="210" stroke="#006864" stroke-width="5"/>
+<line x1="339" y1="202" x2="339" y2="218" stroke="#006864" stroke-width="2"/>
+<line x1="493" y1="202" x2="493" y2="218" stroke="#006864" stroke-width="2"/>
+<circle cx="405" cy="210" r="8" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="405" cy="210" r="6" fill="#953b20" stroke="#953b20" stroke-width="2"/>
+<text x="421" y="200" font-size="15" fill="#142f3c" font-weight="700" text-anchor="start">K03</text>
+<text x="8" y="259" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">P04 / Unit A</text>
+<line x1="317" y1="253" x2="405" y2="253" stroke="#006864" stroke-width="5"/>
+<line x1="317" y1="245" x2="317" y2="261" stroke="#006864" stroke-width="2"/>
+<line x1="405" y1="245" x2="405" y2="261" stroke="#006864" stroke-width="2"/>
+<circle cx="361" cy="253" r="8" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="361" cy="253" r="6" fill="#953b20" stroke="#953b20" stroke-width="2"/>
+<text x="377" y="243" font-size="15" fill="#142f3c" font-weight="700" text-anchor="start">K04</text>
+<text x="8" y="302" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">P05 / Unit C</text>
+<line x1="383" y1="296" x2="537" y2="296" stroke="#006864" stroke-width="5"/>
+<line x1="383" y1="288" x2="383" y2="304" stroke="#006864" stroke-width="2"/>
+<line x1="537" y1="288" x2="537" y2="304" stroke="#006864" stroke-width="2"/>
+<circle cx="449" cy="296" r="8" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="449" cy="296" r="6" fill="#953b20" stroke="#953b20" stroke-width="2"/>
+<text x="465" y="286" font-size="15" fill="#142f3c" font-weight="700" text-anchor="start">E01</text>
+<text x="8" y="345" font-size="16" fill="#142f3c" font-weight="700" text-anchor="start">Device D</text>
+<circle cx="471" cy="339" r="8" fill="#fff" stroke="#fff" stroke-width="2"/>
+<circle cx="471" cy="339" r="6" fill="#953b20" stroke="#953b20" stroke-width="2"/>
+<text x="487" y="329" font-size="15" fill="#142f3c" font-weight="700" text-anchor="start">ENV01</text>
+<line x1="9" y1="388" x2="41" y2="388" stroke="#006864" stroke-width="5"/>
+<text x="55" y="394" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Recorded stay</text>
+<circle cx="278" cy="388" r="6" fill="#953b20" stroke="#953b20" stroke-width="2"/>
+<text x="295" y="394" font-size="16" fill="#142f3c" font-weight="400" text-anchor="start">Specimen collection</text>
+</g>
+</svg>

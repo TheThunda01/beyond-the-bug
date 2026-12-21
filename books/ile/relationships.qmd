@@ -1,0 +1,39 @@
+# 3. Reading a tree, a matrix, and a network {#ch-relationships}
+
+## Teach
+
+On a screen, two labels can sit side by side because someone rotated a branch. Their position on the page tells little about their ancestry. A phylogenetic tree represents inferred evolutionary relationships among the sequences included in an analysis. Start with the labels at the tips and the records to which they refer ([Argimón et al., 2016](references.qmd#bib-argimon-2016)). Several tips can represent isolates from a single person ([Snitkin et al., 2012](references.qmd#bib-snitkin-2012)).
+
+The branching pattern, or topology, identifies which tips share an immediate ancestral node. In a rooted tree, a clade includes an ancestor and all its descendants. Rotating branches at a node preserves these relationships. An internal node represents an inferred ancestor, and identifying a particular patient with that node would require evidence outside the tree. The earliest specimen may come from someone sampled long after acquisition ([Snitkin et al., 2012](references.qmd#bib-snitkin-2012)).
+
+The scale tells the reader what can be measured. If only the branching order is meaningful, the length of a line on the page says little about the difference between two isolates. When lengths represent evolutionary change, their estimates depend on the model ([Minh et al., 2020](references.qmd#bib-minh-2020); [Price et al., 2010](references.qmd#bib-price-2010)). A path length in substitutions per site and a count of observed differences have different units. Neither tells the team when two people met.
+
+A conventional bootstrap value describes how often a grouping recurs in trees inferred from resampled data ([Felsenstein, 1985](references.qmd#bib-felsenstein-1985)). Other measures of branch support have different interpretations ([Minh et al., 2020](references.qmd#bib-minh-2020)). Even strong support for a grouping leaves open the order of events among the people represented ([Snitkin et al., 2012](references.qmd#bib-snitkin-2012)).
+
+## Do
+
+[Table 2](#table-matrix) shows the fictional comparison of five *K. pneumoniae* isolates. In the constructed matrix, pairwise distances among K01, K02, K03, and ENV01 range from zero to two differences. The corresponding distances from K04 to those four range from 24 to 26. These values were created for teaching. They carry no validated outbreak threshold.
+
+::: {#table-matrix .book-exhibit}
+**Table 2. Pairwise differences among five selected isolates**
+
+| Isolate | K01 | K02 | K03 | K04 | ENV01 |
+| -------------------- | --------------- | --------------- | --------------- | --------------- | -------------------- |
+| K01 | 0 | 1 | 2 | 24 | 1 |
+| K02 | 1 | 0 | 1 | 25 | 0 |
+| K03 | 2 | 1 | 0 | 26 | 1 |
+| K04 | 24 | 25 | 26 | 0 | 25 |
+| ENV01 | 1 | 0 | 1 | 25 | 0 |
+
+*Note.* Author’s synthetic matrix. Each off-diagonal cell gives one pairwise difference count. The comparison includes K03 after an accepted repeat. The diagonal compares each isolate with itself. E01 and K05 are absent for the separate reasons explained below.
+:::
+
+The most striking entry is the zero between K02 and ENV01. The two records agree on everything represented in this comparison. They still describe different sources and different times. K02 came from P02 on day 8. ENV01 came from Device D on day 14. The six days between collections tell the team when the samples were obtained. They leave open when either source first carried the organism.
+
+Two omissions from the matrix have different explanations. E01 is *Escherichia coli* and falls outside the species comparison. K05 belongs to the same species as the five displayed isolates and was omitted solely to keep the example compact. No distance for K05 can be inferred from the fact that P01 also contributed K01.
+
+## Act
+
+Before interpreting a line between two labels, the team needs to know what produced it. A minimum spanning tree joins all members without cycles and minimizes total edge weight. If every pair of three members has the same weight, any two of the three edges give an equally short tree. A median-joining network can display alternative evolutionary paths, so a loop may have several explanations ([Bandelt et al., 1999](references.qmd#bib-bandelt-1999)). In the mathematical example in [Section 4](distance.qmd#ch-distance), a line simply marks a pair that meets a distance rule. In a contact network, a line might mark an opportunity for exposure.
+
+A report accompanying the display should identify the units, filters, comparison group, and meaning of any lines or colors. If the team colors each tip by the unit where a specimen was collected, P01 appears in Unit A for K01 and Unit B for K05. Only the care history explains why both labels are accurate. A single color assigned to the person would hide the movement that matters to the investigation.

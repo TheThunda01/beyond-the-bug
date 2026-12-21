@@ -1,0 +1,41 @@
+# 6. What a visualization can show {#ch-visualization}
+
+## The limits of a shared tree
+
+Suppose a designer attaches two independently estimated trees to a new root so both will fit in one panel. The layout now connects the groups. No analysis has estimated the relationship represented by that new branch. A reader measuring a path across the two trees would be interpreting a design choice as evidence.
+
+The proposed alternative gives each comparison its own view, legend, and statement of scope. A shared index can help users move between views. Within each, the reviewer needs to know which organisms and records were eligible, what a tip represents, which analytical version was accepted, and what the branch lengths mean. A reference included for context must be recognizable as such and excluded from local surveillance counts. A failed analysis remains in the inventory with its status visible. Absence from the tree leaves relatedness unresolved.
+
+A comparison may raise several different epidemiological questions. A small distance can justify reviewing shared exposures under stated assumptions. In a model of outbreaks from a single food or environmental source, expected distances varied with outbreak duration and mutation rate. The model excluded person-to-person transmission ([Duval et al., 2023](references.qmd#bib-duval-2023)). Applying it to infer who infected whom in a hospital would exceed its scope. A shared gene across species raises a different question again. In a published investigation involving 19 isolates from 15 patients across seven species, investigators considered both bacterial and plasmid relationships alongside epidemiological evidence ([Raabe et al., 2024](references.qmd#bib-raabe-2024)). A matching gene name in two rows would supply only part of that evidence.
+
+## Connecting a label to a record
+
+The proposed review starts with the original labels of the accepted analysis. Every displayed tip should resolve to the intended analytical record. In the other direction, every eligible record absent from the view needs an explanation. Background references, unresolved identifiers, failed analyses, and deliberately omitted observations require distinct explanations. If two source labels become identical after a change in formatting, their identity remains unresolved until a reviewer can distinguish them.
+
+This distinction protects the interpretation of a linked display. Selecting a tip in Microreact can bring its associated time, place, and other information into view ([Argimón et al., 2016](references.qmd#bib-argimon-2016)). A false match can therefore create agreement across several panels at once. Seeing a consistent date, map point, and organism after a selection offers little reassurance if all three came from the same incorrectly linked row.
+
+## Dates, maps, and filters
+
+A collection date marks a sampling event. A notification date marks when information reached a recipient. A switch between them can alter the apparent pace of an investigation. A timeline should identify the event it uses and account for records that lack a usable date. If only the month is known, the display needs to reflect that uncertainty.
+
+Likewise, assigning a point from a ZIP lookup does not establish a residence, facility visit, or place of acquisition. The Census Bureau describes ZIP Code Tabulation Areas as generalized geographic representations. Some represent ZIP codes used only for post office boxes, and some valid ZIP codes have no corresponding area ([U.S. Census Bureau, 2023](references.qmd#bib-uscensusbureau-2023)). If a lookup fails, check the code, reference file, and geographic vintage before assigning a cause.
+
+Each panel should identify its unit, eligible records, filters, and definitions of time and place. A custom chart should respond predictably to changes in eligibility ([Centre for Genomic Pathogen Surveillance, n.d.-b](references.qmd#bib-cgps-ndb); [Vega-Lite, n.d.](references.qmd#bib-vegalite-nd)). An empty group needs a different label from a group with no detections.
+
+## A denominator that survives filtering
+
+[Figure 3](#diagram-targets) illustrates the issue with six invented isolates, independent of the example in [Figure 2](observations.qmd#diagram-join). Four have interpretable results for both targets. Two have both targets detected, one has KPC alone, and one has NDM alone. Of the two others, one was untested and the other has a pending result.
+
+::: {#diagram-targets .book-exhibit}
+**Figure 3. Two overlapping findings in a six-isolate example**
+
+![](figures/targets.svg){fig-alt="Isolates 1 and 2 have both targets. Isolate 3 has KPC only and 4 has NDM only. Isolate 5 was untested. Isolate 6 is pending." width=100%}
+
+*Note.* Original synthetic illustration. KPC denotes *Klebsiella pneumoniae* carbapenemase and NDM denotes New Delhi metallo-β-lactamase ([Centers for Disease Control and Prevention, 2026](references.qmd#bib-cdc-2026)). The same two isolates contribute to both detection counts. The untested and pending records remain visible outside the denominator.
+:::
+
+Each target appears in three of the four interpretable isolates, or 75%. The percentages add to 150% because the categories overlap. Dividing by six would answer a different question about documented findings among all records. When targets have different testing coverage, the calculation requires a separate eligible denominator for each. An author can make this distinction visible by printing the fraction beside the percentage.
+
+Filter the example to isolates 3 and 4. Each target now appears in one of the two interpretable isolates. If the view contains only isolates 5 and 6, neither target has an eligible result. Display “No interpretable results” for that view. Reporting 0% would imply that a test answered the question.
+
+A reader should also be able to recover the result without relying on color or hovering over a mark. A short text explanation and a table of values support that reading. Keyboard access, contrast, and the behavior of interactive controls still require evaluation in the environment in which people use the display ([World Wide Web Consortium, 2024](references.qmd#bib-worldwidewebconsortium-2024)).

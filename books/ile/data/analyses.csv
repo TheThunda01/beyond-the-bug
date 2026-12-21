@@ -1,0 +1,9 @@
+readset_id,analysis_id,isolate_id,status,synthetic
+READ01,AN01,K01,accepted,True
+READ02,AN02,K02,accepted,True
+READ03,AN03,K03,failed_for_comparison,True
+READ04,AN04,K03,accepted,True
+READ05,AN05,K04,accepted,True
+READ06,AN06,E01,accepted,True
+READ07,AN07,ENV01,accepted,True
+READ08,AN08,K05,accepted,True

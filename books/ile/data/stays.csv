@@ -1,0 +1,7 @@
+source_id,location,start_day,end_day,synthetic
+P01,Unit A,0,5,True
+P01,Unit B,5,18,True
+P02,Unit A,4,12,True
+P03,Unit B,8,15,True
+P04,Unit A,7,11,True
+P05,Unit C,10,17,True

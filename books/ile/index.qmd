@@ -1,0 +1,53 @@
+# About the handbook {.unnumbered}
+
+::: {.content-visible when-format="html" unless-format="epub"}
+::: {.edition-links}
+[All books](../index.html) [PDF](beyond-the-bug-ile.pdf){download="beyond-the-bug-ile.pdf"} [EPUB](beyond-the-bug-ile.epub){download="beyond-the-bug-ile.epub"}
+:::
+:::
+
+**Integrative Learning Experience (ILE)**\
+Original capstone, December 2025. Revised public edition, December 2026.
+
+## Abstract
+
+Seven isolates from five people and one environmental source prompt a fictional hospital team to consider a shared exposure. This educational narrative synthesis uses that case to examine how antimicrobial resistance findings become evidence for a public health decision. Ten sections connect laboratory interpretation and genomic relatedness with record linkage, visualization, governance, and evaluation. A targeted review of published investigations, methodological research, and public guidance informs the discussion. In the constructed comparison, two isolates with no measured differences came from a person and a device sampled six days apart. Their agreement warrants inquiry, but the history of device use remains unknown. A different isolate from the same ward challenges a single-lineage explanation. Following these observations through the data system shows how an omitted repeat, an incorrect link, or a change in the denominator can alter the account of an event. Published studies illustrate the difference between a documented decision and an estimated health benefit. The case supports reviewing overlapping stays and equipment histories while leaving the source and direction of transmission open.
+
+*Keywords:* antimicrobial resistance, genomic epidemiology, surveillance, One Health
+
+## Reading the case
+
+Start with the [seven records](case.qmd#table-sources). Before you read each decision, try to name the observation that would change it. Return to the [distance matrix](relationships.qmd#table-matrix) and the [timeline](response.qmd#diagram-timeline) as the investigation unfolds.
+
+Part I examines the laboratory evidence in Sections 1–5. Part II follows the records into a display in Sections 6–8. Part III considers decisions and program evaluation in Sections 9–10.
+
+::: {.content-visible when-format="html" unless-format="epub"}
+### Opening case
+
+[Seven isolates and a question about exposure](case.qmd#ch-case)
+
+### Part I · Interpreting the laboratory evidence
+
+[1. What a resistance finding tells the team](resistance.qmd#ch-resistance)\
+[2. Which results can support a comparison?](comparison.qmd#ch-comparison)\
+[3. Reading a tree, a matrix, and a network](relationships.qmd#ch-relationships)\
+[4. How close is closely related?](distance.qmd#ch-distance)\
+[5. When does the evidence justify a shared-exposure investigation?](exposure.qmd#ch-exposure)
+
+### Part II · Connecting records to displays
+
+[6. What counts as a record?](records.qmd#ch-records)\
+[7. Reproducing a report with Data-flo](reporting.qmd#ch-reporting)\
+[8. Reading and sharing a Microreact display](display.qmd#ch-display)
+
+### Part III · From surveillance to a public health decision
+
+[9. Deciding what a surveillance signal warrants](response.qmd#ch-response)\
+[10. Evaluating a program across institutions and sectors](evaluation.qmd#ch-evaluation)
+
+### Closing assessment
+
+[Conclusion](conclusion.qmd#ch-conclusion)
+
+[References](references.qmd#ch-references)
+:::

@@ -1,0 +1,21 @@
+# 1. Which records reached the export? {#ch-question}
+
+An analyst has two versions of a monthly report. The number of people agrees. The number of months agrees. Even the number of records with a laboratory link agrees. A colleague opens a record and finds a different investigation. Which version answers the question the team meant to ask?
+
+The answer depends on the event that defines the report. A team studying when specimens were collected might want the first collection of the month. Someone measuring when information first became available might want the first report. The two dates can occur in a different order. Keeping only one record for both purposes would erase that distinction.
+
+The choice matters in antimicrobial resistance (AMR) surveillance. A single investigation can include several specimens. A single isolate can generate several laboratory observations. An investigation team may need all of them to interpret a finding even when a chart calls for just one observation per person. Metadata preparation and linkage determine which of those relationships a team can recover later ([Afolayan et al., 2021](references.qmd#bib-afolayan-2021); [Harron et al., 2017](references.qmd#bib-harron-2017)).
+
+## A record and a view
+
+In this Applied Practice Experience, a manifest lists the eligible investigations. An export is a view of that list prepared for a specified purpose. A display may restrict the export again. A person can appear once in a monthly chart, twice in the manifest, and several times in a table of observations. Calling every row a case would conceal the difference.
+
+The practical test runs in both directions. Start with a point on a chart and find the observation behind it. Then start with an observation that has no point and explain where it left the display. The second task is impossible if selection overwrites the only copy of the data.
+
+## Three questions to carry through the guide
+
+1. Which date and tie rule determine the representative record in a group?
+2. Which key attaches each result to the right isolate?
+3. Which isolates belong in the denominator for each target?
+
+Each question has a separate invented dataset. Letters and numbers used in one example have no relationship to those in another.

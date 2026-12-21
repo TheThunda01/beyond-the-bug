@@ -1,0 +1,42 @@
+# 3. Reconstructing an export {#ch-selection}
+
+[Table 1](#table-groups) gives eight fictional investigations for four people. Count each investigation once in the manifest. For the summary, keep one representative for each person and month. Both operations are useful. They count different things.
+
+::: {#table-groups .book-exhibit}
+**Table 1. Eight investigations before selection**
+
+| Record | Person | Month | Collection day | Report day | Lab link |
+| -------------- | ------------- | -------------- | ---------------------- | ------------------- | ------------------ |
+| R01 | A | 1 | 4 | 10 | Yes |
+| R02 | A | 1 | 8 | 9 | No |
+| R03 | A | 2 | 2 | 6 | No |
+| R04 | B | 1 | 12 | 13 | Yes |
+| R05 | B | 2 | 6 | 8 | No |
+| R06 | B | 2 | 6 | 7 | Yes |
+| R07 | C | 1 | 23 | 26 | Yes |
+| R08 | D | 1 | 9 | 10 | No |
+
+*Note.* Days are positions within the indicated month. Both dates fall in the same month in these examples. A link means that a counterpart exists in the exercise.
+:::
+
+## Apply two rules
+
+Under the collection rule, choose the earliest collection day in each person-month. Under the reporting rule, choose the earliest report day. If two eligible rows tie on the chosen day, take the smaller record identifier in alphabetical order. This final step makes the exercise repeatable. It gives the identifier no clinical meaning.
+
+For A in month 1, R01 was collected first and R02 was reported first. For B in month 2, R05 and R06 share a collection day, so the tie rule selects R05. The reporting rule selects R06. Each of the other four groups has one candidate.
+
+::: {#diagram-selection .book-exhibit}
+**Figure 1. Which record represents each person-month?**
+
+![](figures/selection.svg){fig-alt="For A in month 1, the choices are R01 and R02. For B in month 2, they are R05 and R06. The other four groups agree." width=100%}
+
+*Note.* The slash separates person from month. The short horizontal lines mark the two groups whose selected identifiers differ.
+:::
+
+The collection rule keeps R01, R03, R04, R05, R07, and R08. The reporting rule keeps R02, R03, R04, R06, R07, and R08. [Figure 1](#diagram-selection) shows the two sets side by side. A rule can select a representative without establishing that any two records describe the same event.
+
+## Which fraction answers the question?
+
+Four of eight investigations have a laboratory link (50%). The linked investigations belong to A, B, and C, so three of four people have at least one link (75%). Both six-row summaries contain three linked investigations (50%). A loses a link in month 1 when the rule changes, and B gains one in month 2. The two changes cancel in the total.
+
+A reviewer looking only at percentages would miss both substitutions. Reporting by person, investigation, and selected record clarifies the different denominators. Checking the identities within each group reveals which substitutions produced the result.

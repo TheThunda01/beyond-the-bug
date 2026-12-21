@@ -1,0 +1,9 @@
+record,person,month,collected_day,reported_day,lab_link
+R01,A,1,4,10,yes
+R02,A,1,8,9,no
+R03,A,2,2,6,no
+R04,B,1,12,13,yes
+R05,B,2,6,8,no
+R06,B,2,6,7,yes
+R07,C,1,23,26,yes
+R08,D,1,9,10,no

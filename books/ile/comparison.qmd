@@ -1,0 +1,27 @@
+# 2. Which results can support a comparison? {#ch-comparison}
+
+## Teach
+
+K03 presents a problem as soon as the team asks whether the Unit A findings extend to Unit B. The specimen exists, the organism has been identified, and the resistance finding is on record. The first sequencing attempt cannot support the proposed comparison. Which parts of the report should change?
+
+The answer depends on where uncertainty entered the record. First, the population that reaches a genomic analysis has already passed through several stages of selection. Who received testing? Which specimens yielded isolates? Which isolates entered surveillance? For how many was there an interpretable result? These denominators answer different questions. Even a program with successful analyses for nearly every submission can miss people who were never tested ([Lane et al., 2021](references.qmd#bib-lane-2021); [Torres et al., 2025](references.qmd#bib-torres-2025); [World Health Organization, 2022](references.qmd#bib-worldhealthorganization-2022)).
+
+Second, each result belongs to a particular physical source. A person may contribute several specimens. A specimen may yield more than one isolate, and a laboratory may report several analyses for the same isolate. A sequence linked to the wrong specimen can look entirely convincing in a quality summary. Evidence that the identifiers agree across records is as important as evidence about the sequence itself ([Afolayan et al., 2021](references.qmd#bib-afolayan-2021); [Harron et al., 2017](references.qmd#bib-harron-2017)).
+
+Whole-genome sequencing (WGS) produces observations of DNA sequence called reads. A reported genome may omit variation present in the original specimen ([Snitkin et al., 2012](references.qmd#bib-snitkin-2012)). Repeated regions can be difficult to resolve from short reads alone ([Wick et al., 2017](references.qmd#bib-wick-2017)). Agreement between methods also depends on what is compared. In a Dutch surveillance study, short- and long-read data agreed less closely for *Pseudomonas aeruginosa* than for several other organisms when the investigators compared allele profiles. A separate comparison of individual nucleotide differences showed closer agreement for that species ([Landman et al., 2024](references.qmd#bib-landman-2024)).
+
+## Do
+
+Consider what a quality summary could establish about K03. A base quality score describes confidence in an individual sequence call ([Illumina, 2011](references.qmd#bib-illumina-2011)). It cannot show whether all regions relevant to a comparison were represented. The N50 describes assembly continuity. At least half of the assembled length lies in segments that are at least that long. An incorrect join can raise N50 even as it makes the assembly less accurate ([Wick et al., 2017](references.qmd#bib-wick-2017)). A favorable summary value by itself cannot resolve the uncertainty about K03.
+
+These distinctions matter when a report uses the word “negative.” A laboratory may have adequate evidence for one finding and insufficient information about another. In a genomic assessment, a sequence missing from the reported assembly may account for an apparent non-detection ([Feldgarden et al., 2021](references.qmd#bib-feldgarden-2021)). The contents of a reference database can also change between versions ([Feldgarden et al., 2022](references.qmd#bib-feldgarden-2022)). A report should identify the scope of the assessment and the version used. A negative finding within that scope cannot establish susceptibility to every drug ([Sherry et al., 2023](references.qmd#bib-sherry-2023)).
+
+The fictional record describes two different kinds of repetition. K03 has an initial attempt and a repeat. The accepted repeat allows one isolate to enter the comparison. K05, by contrast, comes from a later specimen collected from P01, who also contributed K01. The later specimen adds an isolate while the number of people stays the same. Removing either repeat merely because a familiar identifier appears twice would discard part of the history.
+
+## Act
+
+The initial report should describe K03 as unassessable for genomic relatedness on the first attempt. The amended report should identify the accepted repeat and retain the earlier decision. A reader can then see why the assessment changed and which observations remained valid throughout. Published evaluations have documented disagreements between genomic predictions and laboratory observations ([Sherry et al., 2023](references.qmd#bib-sherry-2023)). The proposed record preserves both findings and the outcome of the review ([Afolayan et al., 2021](references.qmd#bib-afolayan-2021); [Kahn et al., 2016](references.qmd#bib-kahn-2016)).
+
+Selection also shapes the interpretation of the findings that survive review. Had the team confined its attention to K01 and K02, the record would contain two similar detections on one unit. It would have no evidence from K03 about another unit and no comparison with K04, the other screening isolate from Unit A. Both omissions would make the initial explanation look simpler than it is.
+
+A hospital study in Sydney illustrates why these distinctions affect even a basic description of a collection. Of 141 CPE isolates, 136 came from 123 patients and five from environmental samples. The 136 patient isolates included 44 clinical and 92 screening isolates. Reporting 141 affected patients would confuse all three units of observation ([Lee et al., 2024](references.qmd#bib-lee-2024)).
