@@ -42,3 +42,5 @@ A resistance proportion needs different information. WHO’s [surveillance repor
 3. Consult WHO’s [Global antibiotic resistance surveillance report 2025](https://www.who.int/publications/i/item/9789240116337) for the scope of the surveillance data. Keep the reporting period separate from the publication year.
 
 [How the chart was made](https://github.com/TheThunda01/beyond-the-bug/blob/main/data/README.md) · [View the figure script](https://github.com/TheThunda01/beyond-the-bug/blob/main/scripts/participation_figure.py)
+
+[Continue to chapter 2 · Can the direction change?](comparison.md)
