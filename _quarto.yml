@@ -2,7 +2,14 @@ project:
   type: book
   resources:
     - scripts/overlap.js
-  pre-render: python3 scripts/participation_figure.py
+    - scripts/panel-data.js
+    - scripts/panel.js
+    - data/reporter-comparison.csv
+    - figures/reporter-comparison.svg
+  pre-render:
+    - python3 scripts/participation_figure.py
+    - python3 -m unittest discover -s tests
+    - python3 scripts/reporting_panel.py --site
 
 book:
   title: "Beyond the Bug"
@@ -10,6 +17,7 @@ book:
   chapters:
     - index.qmd
     - chapters/reporting.md
+    - chapters/comparison.md
 
 format:
   html:

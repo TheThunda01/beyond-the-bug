@@ -1,14 +1,19 @@
-# About this book {.unnumbered}
+## About this book {.unnumbered}
 
-A surveillance count depends on who contributed data. In this preview of *Beyond the Bug*, Brandon Huynh examines that question through the World Health Organization’s reporting on antimicrobial resistance.
+When more countries contribute data, an average can change even if the mean among those present in both years moves in the opposite direction. In *Beyond the Bug*, Brandon Huynh examines how to read antimicrobial resistance surveillance through two worked examples.
 
-[Read chapter 1 · Who contributed to the count?](chapters/reporting.md){.chapter-link}
+## 1. Who contributed to the count?
 
-## What you can check
+[WHO counted 25 reporting countries in 2016 and 104 in 2023](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide). Try the [overlap exercise](chapters/reporting.md#reporting-overlap) to see why a net increase of 79 cannot tell us how many countries reported for the first time.
 
-- **Read the chart.** Compare the number of countries reporting in 2016 and 2023.
-- **Check the arithmetic.** Use the [two published observations](data/glass-participation.csv) to calculate the change.
-- **Compare possible groups.** [Try the overlap exercise](chapters/reporting.md#reporting-overlap) to see why a net increase of 79 does not tell us how many countries reported for the first time.
-- **Trace the source.** Compare the counts with [WHO’s October 2025 release](https://www.who.int/news/item/13-10-2025-who-warns-of-widespread-resistance-to-common-antibiotics-worldwide) and identify the information needed to interpret a resistance trend.
+[Read chapter 1](chapters/reporting.md){.chapter-link}
 
-This edition contains one chapter. The [source repository](https://github.com/TheThunda01/beyond-the-bug) includes the figure script and the data attribution.
+## 2. Can the direction change?
+
+[Compare two bloodstream infection indicators](chapters/comparison.md#reporting-panel) over nine years. Changing the group of reporters reverses the direction of the mean change for some pairs of years. Look up a comparison, then see what happens when you omit each reporter in turn.
+
+[Read chapter 2](chapters/comparison.md){.chapter-link}
+
+## Check the calculations
+
+The [source repository](https://github.com/TheThunda01/beyond-the-bug) includes the [two participation counts](data/glass-participation.csv), [72 indicator comparisons](data/reporter-comparison.csv), study methods and [acknowledgements](https://github.com/TheThunda01/beyond-the-bug/blob/main/studies/reporting-panel/contributors.md).

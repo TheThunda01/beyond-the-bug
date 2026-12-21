@@ -1,0 +1,24 @@
+{
+  "accessed": "2026-12-21",
+  "exports": {
+    "MRSA": {
+      "url": "https://ghoapi.azureedge.net/api/AMR_INFECT_MRSA",
+      "response_sha256": "f4d008505f2a3f5108424e6a29ae81bb450fd0ae50c832403f97e93611e5b354",
+      "values_sha256": "24b1eeaf98ef29ae5e96d671030d9adebc6fbc9f580fe7b35b894170c2a05ab0",
+      "rows": 614,
+      "reporters": 107
+    },
+    "ECOLI": {
+      "url": "https://ghoapi.azureedge.net/api/AMR_INFECT_ECOLI",
+      "response_sha256": "f0bdec821342ac53893fd64f08d8acbbf859d9479d00bd0635f00d7d992aa9eb",
+      "values_sha256": "bf86328e3713dc0b0684a18e1e9e4e140f3a3800c6551af9fba9c73efe77fc4d",
+      "rows": 617,
+      "reporters": 105
+    },
+    "gapi": {
+      "url": "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues",
+      "response_sha256": "4e4d44b5f86eaaf3d244b2c0338c78fee3c932437c43575f56a20f54ac13b072"
+    }
+  },
+  "results_sha256": "f9b989efa5d4e78d315582fe3fec06c19f2584d206a328648c03f406dbbf382d"
+}

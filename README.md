@@ -1,6 +1,18 @@
 # Beyond the Bug
 
-Book preview · Chapter 1
+Brandon Huynh · Two chapters on reading antimicrobial resistance surveillance
+
+[Read the book](https://thethunda01.github.io/beyond-the-bug/) · [Compare reporting groups](https://thethunda01.github.io/beyond-the-bug/chapters/comparison.html#reporting-panel) · [Methods and literature](studies/reporting-panel)
+
+## Can the direction change?
+
+From 2016 to 2024, the mean reported percentage of methicillin-resistant *Staphylococcus aureus* (MRSA) in bloodstream infections rose by 15.177 percentage points across all available reporters. Among the same 18 reporters at both endpoints, it fell by 0.469 points. Requiring both indicators in both years changes the MRSA result again.
+
+![Four reporting rules and their effects on changes in the mean reported MRSA and resistant E. coli percentages, 2016 to 2024.](figures/reporter-comparison.svg)
+
+[Chapter 2](chapters/comparison.md) compares the means for two WHO indicators across all 36 pairs of years from 2016 through 2024. Each reporting country or territory has equal weight. The comparisons cannot establish a global patient-level trend. [Check the calculations](data/reporter-comparison.csv) · [WHO sources and contributors](studies/reporting-panel/contributors.md)
+
+## Who contributed to the count?
 
 [Read the first chapter](https://thethunda01.github.io/beyond-the-bug/chapters/reporting.html) · [Open the GitHub reading copy](chapters/reporting.md)
 
@@ -16,10 +28,20 @@ The [World Health Organization (WHO)](https://www.who.int/news/item/13-10-2025-w
 
 ## Build the book
 
-Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). From the repository root, run `quarto render`. Quarto redraws the figure from the CSV before rendering. Open `_book/index.html` or run `quarto preview` to read the built edition locally.
+Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). From the repository root, run `quarto render`. Quarto redraws the participation figure and runs the offline study checks before rendering. It packages the comparison data alongside the book. Open `_book/index.html` or run `quarto preview` to read the built edition locally.
 
-The [overlap exercise](scripts/overlap.js) runs locally in the browser. The chapter includes a worked example for readers without JavaScript.
+Both the [overlap exercise](scripts/overlap.js) and [year comparison](scripts/panel.js) run locally in the browser. The chapters include worked examples and downloads for readers without JavaScript.
 
-To redraw just the figure, run `python3 scripts/participation_figure.py`.
+### Check the studies
+
+```sh
+python3 -m unittest discover -s tests
+python3 scripts/reporting_panel.py
+python3 scripts/reporting_panel.py --download
+```
+
+The first two commands work offline. The third recalculates chapter 2 using the two WHO series, checks the country and territory names against the [acknowledgements](studies/reporting-panel/contributors.md) and verifies that all 72 rows reproduce the [saved comparison](data/reporter-comparison.csv). An updated source can change the results. See the [reproduction notes](studies/reporting-panel#reproduce-the-study) for the distinction between a new response and a change in the observations.
+
+Regenerate the two charts with `python3 scripts/participation_figure.py` and `python3 scripts/panel_figure.py`.
 
 The [render workflow](.github/workflows/render-book.yml) checks the chart and the downloadable files. It creates a build artifact. Publication is a separate step. After reviewing the rendered pages, publish from an up-to-date checkout of `main` with [`quarto publish gh-pages`](https://quarto.org/docs/publishing/github-pages.html). GitHub Pages serves the rendered files from `gh-pages`.
