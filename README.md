@@ -1,8 +1,8 @@
 # Beyond the Bug
 
-Brandon Huynh · Antimicrobial resistance surveillance
+Research and writing by [Brandon J. Huynh, MPH](https://github.com/TheThunda01). The two *Beyond the Bug* books use synthetic exercises and a fictional hospital investigation to teach antimicrobial resistance surveillance.
 
-[Open the library](https://thethunda01.github.io/beyond-the-bug/) · [Try the interactive studies](https://thethunda01.github.io/beyond-the-bug/#studies) · [Build the books](#build-the-books)
+[Research website](https://thethunda01.github.io/beyond-the-bug/) · [Books](https://thethunda01.github.io/beyond-the-bug/#books) · [Interactive studies](https://thethunda01.github.io/beyond-the-bug/#studies) · [Selected research](https://thethunda01.github.io/beyond-the-bug/#research) · [Writing](https://thethunda01.github.io/beyond-the-bug/#writing)
 
 <p align="center">
   <a href="https://thethunda01.github.io/beyond-the-bug/ape/"><img src="books/ape/cover.jpg" width="36%" alt="Read Beyond the Bug — Applied Practice Experience (APE) on data integration"></a>&nbsp;&nbsp;&nbsp;&nbsp;
@@ -51,11 +51,25 @@ The [World Health Organization (WHO)](https://www.who.int/news/item/13-10-2025-w
 
 [Two observations in CSV format](data/glass-participation.csv) · [Source and attribution](data/README.md) · [Figure script](scripts/participation_figure.py) · [Build the books](#build-the-books)
 
+## Research and writing
+
+Each project on the [homepage](index.qmd) links to a study or calculation. Use these sources to check the findings.
+
+| Project | What to compare |
+| --- | --- |
+| [Colombia Dengue Atlas](https://thethunda01.github.io/colombia-dengue-atlas/weeks.html) | Annual totals and weeks 1–52 for dengue in Putumayo in 2020 and 2021. [Week totals](https://github.com/TheThunda01/colombia-dengue-atlas/blob/main/site/data/week-pairs.tsv) |
+| [Surveillance data quality](https://github.com/TheThunda01/surveillance-data-quality) | Positive tests divided by all reported tests for human metapneumovirus across 41 weeks and the first 38. [Counts and calculation](https://github.com/TheThunda01/surveillance-data-quality/blob/main/docs/denominator-visualization.md#check-the-hmpv-calculation) |
+| [Molecular solubility](https://github.com/TheThunda01/molecular-solubility-benchmark/tree/main/studies/scaffold-exchange) | Mean absolute error on the same test structures with and without related structures in training. [Results by scaffold](https://github.com/TheThunda01/molecular-solubility-benchmark/blob/main/studies/scaffold-exchange/by-scaffold.csv) |
+| [GFP active learning](https://thethunda01.github.io/gfp-active-learning/) | Prediction error for the combined rule and diversity alone at 384 labels in each archived run. [Run comparisons](https://github.com/TheThunda01/gfp-active-learning/blob/main/experiments/shortlist_review/results/seed_comparison.csv) |
+| [Pasilla expression QC](https://github.com/TheThunda01/pasilla-expression-qc) | Archive and package totals after matching the seven libraries by gene expression. [Sample matches and read counts](https://github.com/TheThunda01/pasilla-expression-qc/blob/main/docs/sample-reconciliation.md) |
+
+The [author page at *Public Health Post*](https://publichealthpost.org/authors/brandon-huynh/) gives my background. [Writing](https://thethunda01.github.io/beyond-the-bug/#writing) links to the original articles. The [project guide](https://github.com/TheThunda01/TheThunda01/blob/main/PROJECT_GUIDE.md) covers the full portfolio.
+
 ## Build the books
 
-Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). The workflow uses Quarto 1.9.37, including its bundled Typst compiler. No additional Python packages are required. From the repository root run `quarto render`. It builds the companion chapters and then the two [standalone books](books). Each book has its own contents, references, PDF, and EPUB. Library search spans both books and the studies.
+Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). The workflow uses Quarto 1.9.37, including its bundled Typst compiler. No additional Python packages are required. From the repository root run `quarto render`. It builds the companion chapters and then the two [standalone books](books). Each book has its own contents, references, PDF, and EPUB. Site search includes both books, the interactive studies, the five featured projects and the essay titles.
 
-Open `_book/index.html` to start reading. Select **Search** or press `Ctrl+K` (on a Mac, `⌘K`) to find a topic, figure or author. The index loads on demand and works from a local copy. Use **Contents** on narrow screens to switch chapters. A source in either bibliography links back to every passage citing it.
+Open `_book/index.html` to visit the homepage. Select **Search** or press `Ctrl+K` (on a Mac, `⌘K`) to find a topic, figure or author. The index loads on demand and works from a local copy. On narrow screens, **Menu** opens the site sections. The contents menu switches chapters within a book. A source in either bibliography links back to every passage citing it.
 
 To build just one volume, run `quarto render` inside `books/ape` or `books/ile`. This also builds a local search index limited to that volume. Its library links open the published site.
 
@@ -63,7 +77,7 @@ To build just one volume, run `quarto render` inside `books/ape` or `books/ile`.
 
 Both covers use the [same Typst template](books/layout.typ) as the PDFs. The JPEG displayed here is also the cover inside the corresponding EPUB. After changing a subtitle, cover layout or illustration, run `python3 ../../scripts/edition_styles.py --refresh-cover` from each affected volume directory with [ImageMagick](https://imagemagick.org/) installed. Commit the updated `cover.jpg` alongside its sources. The render checks that the JPEG matches the current cover inputs.
 
-The website serves [Source Serif 4](https://github.com/adobe-fonts/source-serif) locally. The [font license](web/fonts/OFL.txt) accompanies the roman and italic files.
+The homepage uses my [public GitHub portrait](https://github.com/TheThunda01) and a decorative illustration of the foothills. The website serves [Source Serif 4](https://github.com/adobe-fonts/source-serif) locally. The [font license](web/fonts/OFL.txt) accompanies the roman and italic files.
 
 ### Check the books
 

@@ -18,7 +18,7 @@ project:
 book:
   title: "Beyond the Bug"
   subtitle: "Reading antimicrobial resistance surveillance"
-  description: "Two books by Brandon Huynh on interpreting antimicrobial resistance data, with worked examples, teaching datasets and interactive studies."
+  description: "Research and writing by Brandon J. Huynh, MPH, including two books and two interactive studies on antimicrobial resistance surveillance."
   chapters:
     - index.qmd
     - chapters/reporting.md

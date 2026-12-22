@@ -8,8 +8,8 @@ from pathlib import Path
 import re
 import shutil
 
-from navigation import (PROFILE, PUBLIC, ROOT, TITLES, catalog, chapter_menu, dialogs,
-                        formats, icon, masthead, mobile, pagination, section_menu, top_link)
+from navigation import (PUBLIC, ROOT, TITLES, catalog, chapter_menu, dialogs,
+                        footer, formats, icon, masthead, mobile, pagination, section_menu)
 
 TABLE = re.compile(
     r'(<div id="(table-[\w-]+)" class="book-exhibit">\s*)'
@@ -128,24 +128,35 @@ def search_pages(section, entries, pages, prefix):
 
 def document(path, title, layout, section, home, assets, standalone):
     landing = not section
-    extra = "" if landing else f'<link rel="stylesheet" href="{assets}reader.css">'
+    style = "home" if landing else "reader"
+    extra = f'<link rel="stylesheet" href="{assets}{style}.css">'
     if section == "chapters":
         extra += f'\n  <link rel="stylesheet" href="{assets}studies.css">'
     desc = {
-        "": "Two books on antimicrobial resistance surveillance by Brandon Huynh, with two interactive studies.",
+        "": ("Brandon J. Huynh, MPH, public health researcher and molecular laboratory scientist. "
+             "Explore infectious disease research, essays and both Beyond the Bug books on antimicrobial resistance."),
         "ape": "Three synthetic examples of selecting, linking and displaying antimicrobial resistance observations.",
         "ile": "Follow seven fictional isolates from a laboratory report to a public health decision.",
         "chapters": "Explore reporting coverage and the interpretation of antimicrobial resistance indicators with public WHO data.",
     }[section]
-    picture = (f'\n  <meta property="og:image" content="{PUBLIC}{section}/cover.jpg">'
-               if section in ("ape", "ile") else "")
+    image = "web/brandon-huynh.jpg" if landing else f"{section}/cover.jpg"
+    picture = ""
+    if section != "chapters":
+        alt = "Brandon J. Huynh, MPH" if landing else "Beyond the Bug · " + section.upper()
+        picture = (f'\n  <meta property="og:image" content="{PUBLIC}{image}">'
+                   f'\n  <meta property="og:image:alt" content="{alt}">')
+    if landing:
+        extra += f'\n  <link rel="canonical" href="{PUBLIC}">'
+        extra += '\n  <meta property="og:type" content="profile">'
+        extra += f'\n  <meta property="og:url" content="{PUBLIC}">'
+    author = "Brandon J. Huynh, MPH" if landing else "Brandon Huynh"
     html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)}</title>
-  <meta name="author" content="Brandon Huynh">
+  <meta name="author" content="{author}">
   <meta name="description" content="{escape(desc)}">
   <meta property="og:title" content="{escape(title)}">
   <meta property="og:description" content="{escape(desc)}">{picture}
@@ -156,11 +167,9 @@ def document(path, title, layout, section, home, assets, standalone):
   <script src="{assets}reader.js" defer></script>
 </head>
 <body id="top" class="{'reader ' + section if section else 'library'}" data-index="{assets}index.js">
-{masthead(home, landing)}
+{masthead(home, section)}
 {layout}
-<footer class="site-footer"><div class="bar">
-  <a href="{PROFILE}">Brandon Huynh</a>{top_link()}
-</div></footer>
+{footer(landing)}
 {dialogs(standalone)}
 </body>
 </html>
@@ -168,16 +177,45 @@ def document(path, title, layout, section, home, assets, standalone):
     path.write_text(html, encoding="utf-8")
 
 
-def library(site):
+def home_index(html):
+    """Build local search entries from the visible text and stable section anchors."""
+    def entry(label, title, anchor, text):
+        return [label, title, "", "index.html#" + anchor, text]
+
+    intro = re.search(r'<header class="intro".*?</header>', html, re.S)[0]
+    data = [entry("Profile", "Brandon J. Huynh, MPH", "about", plain(intro)),
+            entry("Books", "Beyond the Bug", "books",
+                  "Applied Practice Experience (APE) and Integrative Learning Experience (ILE). "
+                  "Antimicrobial resistance surveillance. PDF and EPUB editions."),
+            entry("Studies", "Interactive studies", "studies",
+                  "Who contributed to the count? Can the direction change?")]
+    for tag, body in re.findall(r"<article ([^>]*)>(.*?)</article>", html, re.S):
+        group = re.search(r'data-collection="([^"]+)"', tag)
+        if group is None:
+            continue  # The book reader already indexes both volumes.
+        anchor = re.search(r'id="([\w-]+)"', tag)[1]
+        heading = re.search(r"<h3\b[^>]*>(.*?)</h3>", body, re.S)
+        if not heading:
+            raise ValueError("Missing search heading for " + anchor)
+        title = plain(heading[1])
+        text = body[:heading.start()] + body[heading.end():]
+        if group[1] == "Writing":
+            text = "Public Health Post · " + text
+        data.append(entry(group[1], title, anchor, plain(text)))
+    return data
+
+
+def homepage(site):
     path = site / "index.html"
     main = content(path)
-    start = main.index('<section class="shelf"')
-    end = main.index("</section>", main.index('<section class="studies"')) + len("</section>")
-    shelf = main[start:end].replace(' class="anchored" data-anchor-id="library"', '')
-    for name in ("right", "external"):
-        shelf = shelf.replace("<!--" + name + "-->", icon(name))
-    layout = '<main id="quarto-document-content" tabindex="-1">' + shelf + '</main>'
-    document(path, "Beyond the Bug · Brandon Huynh", layout, "", "", "web/", False)
+    start = main.index("<!--home:start-->") + len("<!--home:start-->")
+    body = main[start:main.index("<!--home:end-->", start)].strip()
+    body = re.sub(r' class="anchored"(?: data-anchor-id="library")?', "", body)
+    for name in ("right", "external", "south"):
+        body = body.replace("<!--" + name + "-->", icon(name))
+    layout = '<main id="quarto-document-content" tabindex="-1">' + body + '</main>'
+    document(path, "Brandon J. Huynh, MPH · Research, writing and Beyond the Bug", layout, "", "", "web/", False)
+    return home_index(body)
 
 
 def title_page(meta, section, first):
@@ -251,7 +289,7 @@ def render_section(site, section, standalone=False):
     <main id="quarto-document-content" class="content" tabindex="-1">
       {html}
     </main>
-    {pagination(entries, key, home)}
+    {pagination(entries, key, home, section)}
   </div>
   <aside class="section-links" id="TOC" aria-label="Section navigation">{sections}</aside>
 </div>"""
@@ -261,13 +299,13 @@ def render_section(site, section, standalone=False):
 
 
 def assemble(site, standalone=None):
-    if not standalone:
-        library(site)
-    data = []
+    data = [] if standalone else homepage(site)
     for section in ([standalone] if standalone else TITLES):
         data.extend(render_section(site, section, bool(standalone)))
     web = site / "web"
-    shutil.copytree(ROOT / "web", web, dirs_exist_ok=True)
+    # Standalone readers do not need the homepage artwork or styles.
+    skip = shutil.ignore_patterns("foothills.webp", "brandon-huynh.jpg", "home.css") if standalone else None
+    shutil.copytree(ROOT / "web", web, dirs_exist_ok=True, ignore=skip)
     shutil.copyfile(ROOT / "books" / "reader.css", web / "reader.css")
     if not standalone:
         shutil.copyfile(ROOT / "styles.css", web / "studies.css")

@@ -41,6 +41,8 @@ PATHS = {
     "up": "M12 21V3m-7 7 7-7 7 7",
     "external": "M5 19 19 5M6 5h13v13",
     "search": "M16.3 16.3 22 22M18.5 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0",
+    "south": "M12 3v18m-7-7 7 7 7-7",
+    "menu": "M2 5h20M2 12h20M2 19h20",
     "down": "m5 9 7 7 7-7",
     "close": "M5 5l14 14M19 5 5 19",
     "zoom": "M16.3 16.3 22 22M18.5 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0M6.5 10.5h8M10.5 6.5v8",
@@ -57,33 +59,70 @@ def top_link():
     return f'<a class="top-link" href="#top">Back to top {icon("up")}</a>'
 
 
-def masthead(home, library):
-    books = "#books" if library else home + "index.html#books"
-    studies = "#studies" if library else home + "index.html#studies"
+def masthead(home, section):
+    library = not section
+    prefix = "" if library else home + "index.html"
+    current = {"ape": "Books", "ile": "Books", "chapters": "Studies"}.get(section)
+
+    def item(name):
+        active = ' aria-current="location"' if name == current else ""
+        return f'<a href="{prefix}#{name.lower()}"{active}>{name}</a>'
+
+    links = "".join(item(name) for name in ("Books", "Studies", "Research", "Writing"))
+    links += f'<a class="github" href="{PROFILE}">GitHub {icon("external")}</a>'
     return f"""<a href="#quarto-document-content" class="skip">Skip to content</a>
 <header class="masthead">
   <div class="bar">
     <a class="brand" href="{home}index.html">{icon("book")}Brandon Huynh</a>
     <nav aria-label="Main">
-      <a class="books-link" href="{books}">Books</a>
-      <a href="{studies}">Studies</a>
-      <a class="github" href="{PROFILE}">GitHub {icon("external")}</a>
+      <div class="site-links">{links}</div>
       <button type="button" class="search-trigger" hidden aria-haspopup="dialog" aria-controls="search-dialog"
         aria-label="Search" aria-keyshortcuts="Control+k Meta+k">{icon("search")}<span>Search</span></button>
+      <details class="site-menu">
+        <summary>Menu {icon("menu")}{icon("close")}</summary>
+        <div class="site-items">{links}</div>
+      </details>
     </nav>
   </div>
   {'' if library else '<div class="progress" aria-hidden="true"></div>'}
 </header>"""
 
 
+def footer(landing):
+    if not landing:
+        return f"""<footer class="site-footer"><div class="bar">
+  <a href="{PROFILE}">Brandon Huynh</a>{top_link()}
+</div></footer>"""
+    return f"""<footer class="contact" id="profile">
+  <div class="wrap">
+    <div class="credentials">
+      <p class="name">Brandon J. Huynh, MPH</p>
+      <div class="details">
+        <p>Albuquerque, New Mexico</p>
+        <p>MPH in epidemiology and biostatistics, Tufts University School of Medicine</p>
+      </div>
+      <nav aria-label="Profiles">
+        <a href="{PROFILE}">GitHub {icon("external")}</a>
+        <a href="https://orcid.org/0009-0005-5558-6621">ORCID {icon("external")}</a>
+        <a href="https://www.linkedin.com/in/brandon-huynh-mph-0326b7319/">LinkedIn {icon("external")}</a>
+      </nav>
+    </div>
+    <div class="bar">
+      <a href="#books">{icon("book")}Beyond the Bug</a>{top_link()}
+    </div>
+  </div>
+</footer>"""
+
+
 def dialogs(standalone):
-    scope = "Search this volume" if standalone else "Search books and studies"
+    scope = "Search this volume" if standalone else "Search this site"
+    hint = "Chapter, topic or author" if standalone else "Book, study, project or essay"
     return f"""<dialog id="search-dialog" aria-labelledby="search-title">
   <div class="dialog-header"><h2 id="search-title">{scope}</h2>
     <button type="button" class="dismiss" aria-label="Close search">{icon("close")}</button></div>
   <label class="search-field">{icon("search")}
     <input id="query" type="search" autocomplete="off" aria-label="{scope}"
-      placeholder="Search for a chapter, topic or author" maxlength="150" autofocus>
+      placeholder="{hint}" maxlength="150" autofocus>
   </label>
   <p role="status" id="search-status"></p>
   <ol id="results"></ol>
@@ -176,7 +215,7 @@ def mobile(section, chapters, sections, has_sections):
             + (drawer("On this page", sections) if has_sections else top_link()) + '</div>')
 
 
-def pagination(entries, current, home):
+def pagination(entries, current, home, section):
     keys = list(entries)
     index = keys.index(current)
 
@@ -184,7 +223,8 @@ def pagination(entries, current, home):
         i = index + offset
         prev = offset == -1
         if i not in range(len(keys)):
-            href, title = home + "index.html", "All books and studies"
+            anchor, title = ("studies", "Interactive studies") if section == "chapters" else ("books", "Both books")
+            href = home + "index.html#" + anchor
         else:
             href, title = keys[i] + ".html", entries[keys[i]]["title"]
         label = icon("left") + " Previous" if prev else "Next " + icon("right")

@@ -24,6 +24,7 @@ class Page(HTMLParser):
         self.ids = set()
         self.links = []
         self.article_links = []
+        self.collections = {}
         self.in_article = epub
         self.images = []
         self.current = []
@@ -50,6 +51,8 @@ class Page(HTMLParser):
             ident = d["id"]
             require(ident not in self.ids, "Duplicate identifier " + ident)
             self.ids.add(ident)
+            if d.get("data-collection"):
+                self.collections[ident] = d["data-collection"]
             if ident.startswith("cite-"):
                 self.citation_targets.add(ident)
             if ident.startswith("bib-"):
@@ -134,6 +137,12 @@ def check_epub(volume, expected, chapters, count):
 def check_reader(pages):
     """Check deep links built outside the manuscripts, including the local search index."""
     library = pages["index.html"]
+    require({"about", "books", "studies", "research", "writing", "profile"} <= library.ids,
+            "Missing homepage section")
+    require("web/brandon-huynh.jpg" in library.images and (SITE / "web/foothills.webp").is_file(),
+            "Missing portrait or landscape")
+    for group in ("Research", "Writing"):
+        require(group in library.collections.values(), "Missing " + group)
     for volume in ("ape", "ile"):
         opening = volume + "/index.html"
         require(volume + "/cover.jpg" in library.images, "Missing library cover " + volume)
@@ -152,12 +161,17 @@ def check_reader(pages):
                 f"Check citation return links in {volume}")
     for name, page in pages.items():
         require("search-dialog" in page.ids, f"Missing search in {name}")
+        prefix = "" if name == "index.html" else "../index.html"
+        for anchor in ("books", "studies", "research", "writing"):
+            require(prefix + "#" + anchor in page.links, f"Missing {anchor} link in {name}")
         if name == "index.html":
             continue
         require(set(page.current) == {Path(name).name}, f"Current chapter in {name}")
         require(set(page.neighbors) == {"prev", "next"}, f"Missing reading links in {name}")
         for direction, dest in page.neighbors.items():
-            if dest == "../index.html":
+            if dest.startswith("../index.html"):
+                expected = "studies" if name.startswith("chapters/") else "books"
+                require(dest == "../index.html#" + expected, f"Return link in {name}")
                 continue
             other = "next" if direction == "prev" else "prev"
             neighbor = pages[(Path(name).parent / dest).as_posix()]
@@ -166,15 +180,20 @@ def check_reader(pages):
     script = (SITE / "web" / "index.js").read_text(encoding="utf-8").strip()
     records = json.loads(script.removeprefix("window.bookIndex = ").removesuffix(";"))
     targets = set()
+    home = {"about": "Profile", "books": "Books", "studies": "Studies", **library.collections}
     for collection, title, heading, url, body in records:
-        require(collection in ("APE", "ILE", "Study") and title, f"Unlabelled search result {url}")
         address = urlsplit(url)
+        if address.path == "index.html":
+            require(collection == home.get(address.fragment) and title, f"Wrong section for {url}")
+        else:
+            require(collection in ("APE", "ILE", "Study") and title, f"Unlabelled search result {url}")
         require(address.path in pages and not address.scheme and not address.netloc, f"Bad search result {url}")
         if address.fragment:
             require(address.fragment in pages[address.path].ids, f"Bad search anchor {url}")
         require(url not in targets, "Duplicate search result " + url)
         targets.add(url)
     require((pages.keys() - {"index.html"}) <= targets, "Missing chapter in search")
+    require({"index.html#" + key for key in home} <= targets, "Missing homepage search result")
     print(f"{len(records)} search destinations checked.")
 
 
