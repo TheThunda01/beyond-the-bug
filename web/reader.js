@@ -3,7 +3,7 @@
   "use strict";
   const get = selector => document.querySelector(selector);
   const all = selector => [...document.querySelectorAll(selector)];
-  const drawers = all(".mobile-nav details");
+  const drawers = all(".mobile-nav details, .site-menu");
   function dismissMenus(except) {
     for (const el of drawers) if (el !== except) el.open = false;
   }
@@ -14,19 +14,46 @@
     dismissMenus(el);
     const current = el.querySelector("[aria-current]");
     const list = el.querySelector(".drawer");
-    if (current && current.offsetTop > list.clientHeight - 60) {
+    if (current && list && current.offsetTop > list.clientHeight - 60) {
       list.scrollTop = current.offsetTop - list.clientHeight / 2;
     }
   }));
   document.addEventListener("click", event => {
-    if (!event.target.closest(".mobile-nav") || event.target.closest("a")) dismissMenus();
+    if (!event.target.closest(".mobile-nav, .site-menu") || event.target.closest("a")) dismissMenus();
   });
   document.addEventListener("focusin", event => {
-    if (!event.target.closest(".mobile-nav")) dismissMenus();
+    if (!event.target.closest(".mobile-nav, .site-menu")) dismissMenus();
   });
   window.addEventListener("resize", () => {
     for (const el of drawers) if (!el.offsetWidth) el.open = false;
   });
+  // Track the visible homepage section in both versions of the main navigation.
+  const sections = all(".library main > section[id]");
+  if (sections.length) {
+    const links = all('.masthead a[href^="#"]');
+    let last, pending = false;
+    function updateSection() {
+      pending = false;
+      const top = get(".masthead").offsetHeight + 32;
+      const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      const active = atEnd ? sections[sections.length - 1] :
+        sections.filter(el => el.getBoundingClientRect().top <= top).pop();
+      if (active === last) return;
+      last = active;
+      for (const link of links) {
+        if (active && link.hash === "#" + active.id) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      }
+    }
+    function schedule() {
+      if (!pending) requestAnimationFrame(updateSection);
+      pending = true;
+    }
+    window.addEventListener("scroll", schedule, {passive: true});
+    window.addEventListener("resize", schedule);
+    window.addEventListener("load", schedule);
+    updateSection();
+  }
   const rail = get(".rail");
   if (rail) {
     const current = rail.querySelector('[aria-current="page"]');
@@ -89,9 +116,18 @@
     });
   }
 
+  // A keyboard shortcut can open a dialog after an anchor changes but before
+  // its queued hashchange event. Only close a dialog from the previous location.
+  let openedAt;
+  function showDialog(dialog) {
+    openedAt = location.href;
+    dialog.showModal();
+  }
   window.addEventListener("hashchange", () => {
     dismissMenus();
-    for (const dialog of all("dialog[open]")) dialog.close();
+    if (openedAt !== location.href) {
+      for (const dialog of all("dialog[open]")) dialog.close();
+    }
   });
   const zoom = get("#zoom-dialog");
   const viewer = get(".full-figure");
@@ -113,7 +149,7 @@
       const caption = link.closest(".book-exhibit")?.querySelector("strong");
       get("#zoom-title").textContent = caption?.textContent || "Study figure";
       magnify(false);
-      zoom.showModal();
+      showDialog(zoom);
     });
   }
 
@@ -131,8 +167,9 @@
     return {collection, name, address, body, label, section: normalize(heading), words: normalize(body)};
   }
   function rank(entry, words, query) {
-    // A match in the chapter title alone should not repeat for every subsection.
-    const inside = entry.address.includes("#");
+    // Only chapter subsections repeat a parent title. A project or essay has
+    // its own title even though its address is a fragment of the homepage.
+    const inside = ["APE", "ILE", "Study"].includes(entry.collection) && entry.address.includes("#");
     if (inside && !words.some(word => entry.section.includes(word) || entry.words.includes(word))) return -1;
     let score = inside ? 0 : 4;
     if (entry.section.includes(query)) score += 20;
@@ -178,7 +215,7 @@
     const query = normalize(input.value.trim());
     const terms = [...new Set(query.match(/[\p{L}\p{N}]+/gu) || [])];
     if (!terms.length) {
-      status.textContent = "Type a topic or author to find a passage.";
+      status.textContent = "Enter a title, name or topic.";
       return;
     }
     const matches = index.map(entry => ({entry, score: rank(entry, terms, query)}))
@@ -191,7 +228,7 @@
   }
   function openSearch() {
     dismissMenus();
-    search.showModal();
+    showDialog(search);
     input.focus();
     input.select();
     if (index) return showResults();

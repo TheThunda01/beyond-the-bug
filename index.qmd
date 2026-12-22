@@ -1,21 +1,36 @@
-# Books {.unnumbered .unlisted #library}
+# Brandon J. Huynh, MPH {.unnumbered .unlisted #library}
 
 ```{=html}
-<section class="shelf" id="books" aria-labelledby="collection">
-  <header id="title-block-header">
-    <h1 id="collection">Beyond <em>the</em> Bug</h1>
-    <p>Two books on antimicrobial resistance surveillance</p>
+<!--home:start-->
+<header class="intro" id="about">
+  <div class="wrap bio" id="library">
+    <h1><span>Brandon J.</span> Huynh <em>MPH</em></h1>
+    <p class="role">Public health researcher and molecular laboratory scientist</p>
+    <p class="interest">I study how missing records and measurement choices shape what we learn from infectious disease data.</p>
+    <div class="choices">
+      <a class="action" href="#research">Explore research <!--south--></a>
+      <a href="#books">Read the books <!--right--></a>
+    </div>
+    <img class="portrait" src="web/brandon-huynh.jpg" width="460" height="460"
+      fetchpriority="high" alt="Portrait of Brandon J. Huynh">
+  </div>
+</header>
+
+<section class="wrap shelf" id="books" aria-labelledby="collection">
+  <header class="row" id="title-block-header">
+    <h2 id="collection">Beyond <em>the</em> Bug</h2>
+    <a class="source" href="#studies">Interactive studies <!--south--></a>
   </header>
   <div class="pair">
     <article class="volume ape" id="a-reproducible-framework-for-antimicrobial-resistance-data-integration-and-genomic-visualization">
       <a class="binding" href="ape/index.html">
         <img src="ape/cover.jpg" width="952" height="1232" fetchpriority="high"
-          alt="Open the APE, Beyond the Bug — A Reproducible Framework for Antimicrobial Resistance Data Integration and Genomic Visualization">
+          alt="Open the APE, three synthetic exercises in Beyond the Bug — A Reproducible Framework for Antimicrobial Resistance Data Integration and Genomic Visualization">
       </a>
       <div class="description">
         <p class="label">Applied Practice Experience</p>
-        <h2>Data integration</h2>
-        <p class="question">How can two reports agree on the totals but keep different records?</p>
+        <h3>Data integration</h3>
+        <p class="question">How can two reports agree on totals but keep different records?</p>
         <a class="action" href="ape/index.html">Read the APE <!--right--></a>
         <div class="formats">
           <a href="ape/beyond-the-bug-ape.pdf" aria-label="APE as PDF">PDF</a>
@@ -30,8 +45,8 @@
       </a>
       <div class="description">
         <p class="label">Integrative Learning Experience</p>
-        <h2>Genomic epidemiology</h2>
-        <p class="question">What can seven isolates tell a hospital team about a shared exposure?</p>
+        <h3>Genomic epidemiology</h3>
+        <p class="question">What can seven isolates tell a fictional hospital team about a shared exposure?</p>
         <a class="action" href="ile/index.html">Read the ILE <!--right--></a>
         <div class="formats">
           <a href="ile/beyond-the-bug-ile.pdf" aria-label="ILE as PDF">PDF</a>
@@ -43,17 +58,73 @@
 </section>
 
 <section class="studies" id="studies" aria-labelledby="study-title">
-  <div class="study-list">
+  <div class="wrap">
     <div class="row">
       <h2 id="study-title">Interactive studies</h2>
-      <a id="check-the-calculations" href="https://github.com/TheThunda01/beyond-the-bug#interactive-studies">View source <!--external--></a>
+      <a class="source" id="check-the-calculations" href="https://github.com/TheThunda01/beyond-the-bug#interactive-studies">View source <!--external--></a>
     </div>
-    <a class="study-row" id="who-contributed-to-the-count" href="chapters/reporting.html">
-      <span>01</span> Who contributed to the count? <!--right-->
-    </a>
-    <a class="study-row" id="can-the-direction-change" href="chapters/comparison.html">
-      <span>02</span> Can the direction change? <!--right-->
-    </a>
+    <div class="columns">
+      <a class="study-row" id="who-contributed-to-the-count" href="chapters/reporting.html">
+        <span aria-hidden="true">01</span>
+        <strong>Who contributed to the count? <!--right--></strong>
+        <span>How many countries could have reported in both years?</span>
+      </a>
+      <a class="study-row" id="can-the-direction-change" href="chapters/comparison.html">
+        <span aria-hidden="true">02</span>
+        <strong>Can the direction change? <!--right--></strong>
+        <span>Compare resistance estimates for the same reporters.</span>
+      </a>
+    </div>
   </div>
 </section>
+
+<section class="wrap research" id="research" aria-labelledby="research-title">
+  <div class="row">
+    <h2 id="research-title">Selected research</h2>
+    <a class="source" href="https://github.com/TheThunda01/TheThunda01/blob/main/PROJECT_GUIDE.md">All 16 projects <!--external--></a>
+  </div>
+  <article class="project" id="colombia-dengue-atlas" data-collection="Research">
+    <h3><a href="https://github.com/TheThunda01/colombia-dengue-atlas">Colombia Dengue Atlas</a></h3>
+    <p>Putumayo recorded 21 fewer cases in 2021 than in 2020. Compare weeks 1–52 in both years and the count rose by seven.</p>
+    <a class="source" href="https://thethunda01.github.io/colombia-dengue-atlas/weeks.html">Compare weeks <!--external--></a>
+  </article>
+  <article class="project" id="surveillance-data-quality" data-collection="Research">
+    <h3><a href="https://github.com/TheThunda01/surveillance-data-quality">Surveillance data quality</a></h3>
+    <p>In a 2026 CDC snapshot, excluding the last three of 41 weeks raised the share of positive tests for human metapneumovirus from 3.078% to 3.265%.</p>
+    <a class="source" href="https://github.com/TheThunda01/surveillance-data-quality/blob/main/docs/denominator-visualization.md#check-the-hmpv-calculation">Check the counts <!--external--></a>
+  </article>
+  <article class="project" id="molecular-solubility-benchmark" data-collection="Research">
+    <h3><a href="https://github.com/TheThunda01/molecular-solubility-benchmark">Molecular solubility</a></h3>
+    <p>In a comparison of 604 test structures, the ridge model had lower mean absolute error for 51 of 71 chemical scaffolds when training included related compounds.</p>
+    <a class="source" href="https://github.com/TheThunda01/molecular-solubility-benchmark/tree/main/studies/scaffold-exchange">See the comparison <!--external--></a>
+  </article>
+  <article class="project" id="gfp-active-learning" data-collection="Research">
+    <h3><a href="https://github.com/TheThunda01/gfp-active-learning">GFP active learning</a></h3>
+    <p>At 384 labels, adding uncertainty to diversity lowered prediction error for distant green fluorescent protein variants in one of four archived runs.</p>
+    <a class="source" href="https://thethunda01.github.io/gfp-active-learning/#evaluation=distant_test&amp;sample=11">Compare runs <!--external--></a>
+  </article>
+  <article class="project" id="pasilla-expression-qc" data-collection="Research">
+    <h3><a href="https://github.com/TheThunda01/pasilla-expression-qc">Pasilla expression QC</a></h3>
+    <p>I matched seven RNA sequencing libraries to archive records. Across the four paired libraries, the archive lists 92,753 more read pairs than the Pasilla package.</p>
+    <a class="source" href="https://github.com/TheThunda01/pasilla-expression-qc/blob/main/docs/sample-reconciliation.md">Trace the samples <!--external--></a>
+  </article>
+</section>
+
+<section class="wrap writing" id="writing" aria-labelledby="writing-title">
+  <div class="row">
+    <h2 id="writing-title">Writing</h2>
+    <a class="source" href="https://publichealthpost.org/authors/brandon-huynh/">Public Health Post <!--external--></a>
+  </div>
+  <div class="columns">
+    <article id="least-glamorous-job" data-collection="Writing">
+      <time datetime="2026-10-16">October 16, 2026</time>
+      <h3><a href="https://publichealthpost.org/disease/ais-least-glamorous-job/">AI’s Least Glamorous Job <!--external--></a></h3>
+    </article>
+    <article id="naloxone-and-the-neighborhood" data-collection="Writing">
+      <time datetime="2026-04-27">April 27, 2026</time>
+      <h3><a href="https://publichealthpost.org/mental-behavioral-health/naloxone-needles-and-the-neighborhood/">Naloxone, Needles, and the Neighborhood: When Evidence Meets Values In the Opioid Crisis <!--external--></a></h3>
+    </article>
+  </div>
+</section>
+<!--home:end-->
 ```
