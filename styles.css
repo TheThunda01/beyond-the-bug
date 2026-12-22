@@ -1,55 +1,14 @@
-/* Shared styles for the book and its two interactive examples. */
-:root {
-  --reading-ink: #16333e;
-  --reading-teal: #115f5f;
-}
-main.content {
-  color: var(--reading-ink);
-  font-size: 1.07rem;
-  line-height: 1.7;
-  padding-bottom: 2.5rem;
-}
-main.content h1, main.content h2, .quarto-title .title {
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.13;
-  letter-spacing: -.025em;
-  text-wrap: balance;
-}
-.quarto-title .title { font-size: clamp(2.2rem, 5vw, 3.6rem); }
-main.content h2 { margin-top: 1.8rem; }
-main.content a { color: var(--reading-teal); text-underline-offset: .2em; }
-main.content a.chapter-link {
-  display: inline-block;
-  background: var(--reading-teal);
-  color: white;
-  line-height: 1.4;
-  border-radius: .3rem;
-  padding: .8rem 1rem;
-  text-decoration: none;
-  font-weight: 600;
-}
-main.content a.chapter-link:hover { text-decoration: underline; }
-main.content img { display: block; max-width: 100%; width: 100%; height: auto; margin: 1.2rem auto; }
-main.content table { font-variant-numeric: tabular-nums; }
-main.content table thead { color: var(--reading-ink); background-color: #edf5f3; }
-main.content li { margin-bottom: .5rem; }
-#TOC .header-section-number, #TOC a, .sidebar-item-text .chapter-number,
-main.content .header-section-number { color: #3a565e; }
-/* The generated page link uses the chapter title as its accessible name. */
-nav.page-navigation .pagination-link .chapter-number { display: none; }
-#TOC a.active { color: #075c5c; font-weight: 650; }
-a:focus-visible { outline: 3px solid #0c5f74; outline-offset: 4px; }
+/* Controls for the two companion studies. */
+.reader.chapters { --reading-ink: var(--ink); --reading-teal: var(--teal); }
+#reporting-panel, .overlap { font-family: var(--sans); }
+#reporting-panel p, .overlap p { margin-block: .5rem; }
+#reporting-panel summary { font-weight: 550; }
 @media (max-width: 540px) {
-  main.content { font-size: 1rem; line-height: 1.6; }
-  main.content table { width: 100%; table-layout: fixed; font-size: .9rem; }
-  main.content table th, main.content table td { padding: .55rem .3rem; overflow-wrap: anywhere; }
-  main.content table :is(th, td):nth-child(2) { width: 29%; }
+  .content table { table-layout: fixed; font-size: .94rem; }
+  .content table th, .content table td { padding: .55rem .3rem; overflow-wrap: anywhere; }
 }
-
-nav .breadcrumb-item > a { display: inline-block; min-height: 26px; line-height: 1.5; }
 /* Keep endpoints visible when a reader follows the in-chapter link. */
 .range-limits { display: flex; justify-content: space-between; font-size: .9rem; font-weight: 600; }
-#reporting-overlap { scroll-margin-block-start: 5rem; }
 .overlap {
   color: var(--reading-ink);
   border-block: 2px solid var(--reading-teal);
@@ -107,7 +66,6 @@ nav .breadcrumb-item > a { display: inline-block; min-height: 26px; line-height:
   font-size: 1rem;
   line-height: 1.46;
   font-variant-numeric: tabular-nums;
-  scroll-margin-top: 6rem;
 }
 .panel-controls, .panel-bottom, .panel-compass {
   display: flex;
@@ -137,7 +95,6 @@ nav .breadcrumb-item > a { display: inline-block; min-height: 26px; line-height:
 #panel-summary {
   margin-block: 1.2rem .65rem;
   font-size: 1.04rem;
-  scroll-margin-top: 7rem;
 }
 #reporting-panel table { width: 100%; table-layout: fixed; margin-block: 0 .65rem; }
 #reporting-panel caption {
@@ -257,70 +214,3 @@ nav .breadcrumb-item > a { display: inline-block; min-height: 26px; line-height:
 @media print {
   .panel-controls, #panel-grid, .panel-bottom, .panel-compass, .panel-help, #panel-choice { display: none; }
 }
-
-/* The two book covers share their typography with the downloadable editions. */
-#books > h2 { margin-bottom: .65rem; }
-#books > p { font-size: .97rem; margin-block: .35rem 1.2rem; color: #415b68; }
-.volume {
-  --volume-color: #006864;
-  display: grid;
-  grid-template-columns: minmax(110px, 23%) minmax(0, 1fr);
-  gap: clamp(1.35rem, 2.7vw, 2rem);
-  padding: 1.5rem .15rem;
-  align-items: center;
-  border-block-start: 2px solid var(--volume-color);
-}
-.volume.integrative { --volume-color: #923f22; }
-.volume-art p, .volume-copy p { margin: 0; }
-main.content .volume-art img {
-  width: 100%;
-  max-width: 180px;
-  height: auto;
-  margin: .4rem auto;
-  border: 1px solid #ccd8d9;
-  box-shadow: 1px 2px 0 #c4d0d2, 3px 5px 0 #f9f9f5, 5px 7px 0 #d6dfe0, 6px 15px 22px #17333e18;
-}
-.volume .series {
-  font-size: .83rem;
-  font-weight: 700;
-  color: var(--volume-color);
-  letter-spacing: .047em;
-}
-.volume-copy h3 {
-  font: 600 clamp(1.24rem, 2vw, 1.55rem)/1.21 Georgia, "Times New Roman", serif;
-  letter-spacing: -.015em;
-  margin: .24rem 0 .72rem;
-  text-wrap: balance;
-}
-.volume-copy p { font-size: 1rem; line-height: 1.56; }
-.volume .formats p { display: flex; flex-wrap: wrap; gap: .15rem .8rem; margin-top: 1rem; align-items: center; }
-.volume .formats a {
-  color: var(--volume-color);
-  font-size: .96rem;
-  padding: .66rem .3rem;
-  min-height: 44px;
-  font-weight: 650;
-}
-main.content .volume .formats .chapter-link {
-  color: white;
-  background: var(--volume-color);
-  padding: .7rem .95rem;
-}
-@media (max-width: 570px) {
-  .volume { display: block; padding-block: 1.25rem; }
-  .volume-art { display: none; }
-  .volume .series { font-size: .81rem; letter-spacing: .02em; }
-  .volume .formats p { column-gap: .52rem; }
-  .volume-copy h3 { margin-top: .5rem; font-size: 1.3rem; }
-}
-
-/* The title metadata also feeds search engines and ebook readers. */
-#title-block-header .description { display: none; }
-.sidebar .quarto-navigation-tool {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 32px;
-  min-height: 36px;
-}
-main.content .anchored { padding-inline-end: .85rem; }

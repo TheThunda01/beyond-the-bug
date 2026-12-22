@@ -14,19 +14,6 @@ book:
   description: "Follow seven fictional isolates from a laboratory report to a public health decision. A handbook by Brandon Huynh."
   output-file: "beyond-the-bug-ile"
   site-url: "https://thethunda01.github.io/beyond-the-bug/ile/"
-  downloads: [epub]
-  search: true
-  page-navigation: true
-  sidebar:
-    title: "ILE · Genomic epidemiology"
-    collapse-level: 2
-    tools:
-      - icon: collection
-        text: "All books and studies"
-        href: "../index.html"
-      - icon: file-earmark-pdf
-        text: "Read the PDF"
-        href: "beyond-the-bug-ile.pdf"
   chapters:
     - index.qmd
     - case.qmd
@@ -53,7 +40,6 @@ format:
     theme: cosmo
     toc: true
     toc-depth: 2
-    css: reader.css
     toc-title: "On this page"
     anchor-sections: true
     lightbox: true
@@ -65,7 +51,7 @@ format:
     toc-depth: 1
     css: epub.css
     epub-title-page: true
-    epub-cover-image: cover.png
+    epub-cover-image: cover.jpg
     epub-metadata: catalog.xml
   typst:
     toc: true

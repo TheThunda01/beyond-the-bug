@@ -1,11 +1,5 @@
 # About the handbook {.unnumbered}
 
-::: {.content-visible when-format="html" unless-format="epub"}
-::: {.edition-links}
-[All books](../index.html) [PDF](beyond-the-bug-ile.pdf){download="beyond-the-bug-ile.pdf"} [EPUB](beyond-the-bug-ile.epub){download="beyond-the-bug-ile.epub"}
-:::
-:::
-
 **Integrative Learning Experience (ILE)**\
 Original capstone, December 2025. Revised public edition, December 2026.
 
