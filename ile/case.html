@@ -9,6 +9,7 @@
   <meta property="og:title" content="Seven isolates and a question about exposure – Beyond the Bug · ILE">
   <meta property="og:description" content="Follow seven fictional isolates from a laboratory report to a public health decision.">
   <meta property="og:image" content="https://thethunda01.github.io/beyond-the-bug/ile/cover.jpg">
+  <meta property="og:image:alt" content="Beyond the Bug · ILE">
   <link rel="icon" href="../web/mark.svg" type="image/svg+xml">
   <link rel="preload" href="../web/fonts/roman.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../web/base.css">
@@ -21,11 +22,13 @@
   <div class="bar">
     <a class="brand" href="../index.html"><svg class="icon book" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4.5Q7 5 12 8.4Q17 5 22 4.5V18Q16.5 18 12 21Q7.5 18 2 18ZM12 8.4V21"/></svg>Brandon Huynh</a>
     <nav aria-label="Main">
-      <a class="books-link" href="../index.html#books">Books</a>
-      <a href="../index.html#studies">Studies</a>
-      <a class="github" href="https://github.com/TheThunda01">GitHub <svg class="icon external" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <div class="site-links"><a href="../index.html#books" aria-current="location">Books</a><a href="../index.html#studies">Studies</a><a href="../index.html#research">Research</a><a href="../index.html#writing">Writing</a><a class="github" href="https://github.com/TheThunda01">GitHub <svg class="icon external" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
       <button type="button" class="search-trigger" hidden aria-haspopup="dialog" aria-controls="search-dialog"
         aria-label="Search" aria-keyshortcuts="Control+k Meta+k"><svg class="icon search" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.3 16.3 22 22M18.5 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg><span>Search</span></button>
+      <details class="site-menu">
+        <summary>Menu <svg class="icon menu" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg><svg class="icon close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></summary>
+        <div class="site-items"><a href="../index.html#books" aria-current="location">Books</a><a href="../index.html#studies">Studies</a><a href="../index.html#research">Research</a><a href="../index.html#writing">Writing</a><a class="github" href="https://github.com/TheThunda01">GitHub <svg class="icon external" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      </details>
     </nav>
   </div>
   <div class="progress" aria-hidden="true"></div>
@@ -153,11 +156,11 @@
   <a href="https://github.com/TheThunda01">Brandon Huynh</a><a class="top-link" href="#top">Back to top <svg class="icon up" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
 </div></footer>
 <dialog id="search-dialog" aria-labelledby="search-title">
-  <div class="dialog-header"><h2 id="search-title">Search books and studies</h2>
+  <div class="dialog-header"><h2 id="search-title">Search this site</h2>
     <button type="button" class="dismiss" aria-label="Close search"><svg class="icon close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
   <label class="search-field"><svg class="icon search" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.3 16.3 22 22M18.5 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg>
-    <input id="query" type="search" autocomplete="off" aria-label="Search books and studies"
-      placeholder="Search for a chapter, topic or author" maxlength="150" autofocus>
+    <input id="query" type="search" autocomplete="off" aria-label="Search this site"
+      placeholder="Book, study, project or essay" maxlength="150" autofocus>
   </label>
   <p role="status" id="search-status"></p>
   <ol id="results"></ol>
