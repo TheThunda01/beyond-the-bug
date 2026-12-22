@@ -4,37 +4,7 @@
     "href": "index.html",
     "title": "Beyond the Bug",
     "section": "",
-    "text": "Books\nBrandon Huynh · December 2026 editions",
-    "crumbs": [
-      "Books"
-    ]
-  },
-  {
-    "objectID": "index.html#books",
-    "href": "index.html#books",
-    "title": "Beyond the Bug",
-    "section": "",
-    "text": "Applied Practice Experience · APE\n\nA Reproducible Framework for Antimicrobial Resistance Data Integration and Genomic Visualization\nTwo reports each show six records and three laboratory links. Did they keep the same records? Follow three synthetic examples through selection, linkage, and display.\n\nRead the APE PDF EPUB\n\n\n\n\n\n\n\n\n\nIntegrative Learning Experience · ILE\n\nGenomic Epidemiology for Antimicrobial Resistance: Evidence, Workflows, and Public Health Practice\nSeven isolates raise a question about a shared exposure. Weigh the evidence from a fictional hospital and decide what to investigate next.\n\nRead the ILE PDF EPUB",
-    "crumbs": [
-      "Books"
-    ]
-  },
-  {
-    "objectID": "index.html#studies",
-    "href": "index.html#studies",
-    "title": "Beyond the Bug",
-    "section": "Interactive studies",
-    "text": "Interactive studies\nThe two companion chapters use public data from the World Health Organization (WHO). Both include a worked example and a downloadable dataset.\n\n1. Who contributed to the count?\nWHO counted 25 reporting countries in 2016 and 104 in 2023. Try the overlap exercise to see why a net increase of 79 cannot tell us how many countries reported for the first time.\nRead chapter 1\n\n\n2. Can the direction change?\nCompare two bloodstream infection indicators over nine years. Changing the group of reporters reverses the direction of the mean change for some pairs of years. Look up a comparison, then see what happens when you omit each reporter in turn.\nRead chapter 2",
-    "crumbs": [
-      "Books"
-    ]
-  },
-  {
-    "objectID": "index.html#check-the-calculations",
-    "href": "index.html#check-the-calculations",
-    "title": "Beyond the Bug",
-    "section": "Check the calculations",
-    "text": "Check the calculations\nThe source repository includes the two participation counts, 72 indicator comparisons, study methods and acknowledgements.",
+    "text": "Books\n\n  \n    Beyond the Bug\n    Two books on antimicrobial resistance surveillance\n  \n  \n    \n      \n        \n      \n      \n        Applied Practice Experience\n        Data integration\n        How can two reports agree on the totals but keep different records?\n        Read the APE \n        \n          PDF\n          EPUB\n        \n      \n    \n    \n      \n        \n      \n      \n        Integrative Learning Experience\n        Genomic epidemiology\n        What can seven isolates tell a hospital team about a shared exposure?\n        Read the ILE \n        \n          PDF\n          EPUB\n        \n      \n    \n  \n\n\n\n  \n    \n      Interactive studies\n      View source \n    \n    \n      01 Who contributed to the count? \n    \n    \n      02 Can the direction change?",
     "crumbs": [
       "Books"
     ]

@@ -1,644 +1,115 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
-
-<meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-
-<meta name="description" content="An applied guide to selecting, linking and displaying antimicrobial resistance observations, with synthetic examples by Brandon Huynh.">
-
-<title>6. What a visualization can show – Beyond the Bug</title>
-<style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
-code{white-space: pre-wrap;}
-span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
-div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-ul.task-list{list-style: none;}
-ul.task-list li input[type="checkbox"] {
-  width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
-  vertical-align: middle;
-}
-</style>
-
-
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<link href="./release.html" rel="next">
-<link href="./export.html" rel="prev">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-367522ac618891c39d4b2ae87ea7600e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
-<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
-<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
-<script id="quarto-search-options" type="application/json">{
-  "location": "sidebar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "start",
-  "type": "textbox",
-  "limit": 50,
-  "keyboard-shortcut": [
-    "f",
-    "/",
-    "s"
-  ],
-  "show-item-context": false,
-  "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
-    "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
-  }
-}</script>
-
-
-<link rel="stylesheet" href="reader.css">
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>6. What a visualization can show – Beyond the Bug · APE</title>
+  <meta name="author" content="Brandon Huynh">
+  <meta name="description" content="Three synthetic examples of selecting, linking and displaying antimicrobial resistance observations.">
+  <meta property="og:title" content="6. What a visualization can show – Beyond the Bug · APE">
+  <meta property="og:description" content="Three synthetic examples of selecting, linking and displaying antimicrobial resistance observations.">
+  <meta property="og:image" content="https://thethunda01.github.io/beyond-the-bug/ape/cover.jpg">
+  <link rel="icon" href="../web/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../web/fonts/roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../web/base.css">
+  <link rel="stylesheet" href="../web/reader.css">
+  <script src="../web/reader.js" defer></script>
 </head>
-
-<body class="nav-sidebar floating quarto-light">
-
-<div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav" aria-label="Mobile navigation">
-    <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-        <i class="bi bi-layout-text-sidebar-reverse"></i>
-      </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./visualization.html"><span class="chapter-title">6. What a visualization can show</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
-        </a>
-      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
-        <i class="bi bi-search"></i>
-      </button>
-    </div>
-  </nav>
+<body id="top" class="reader ape" data-index="../web/index.js">
+<a href="#quarto-document-content" class="skip">Skip to content</a>
+<header class="masthead">
+  <div class="bar">
+    <a class="brand" href="../index.html"><svg class="icon book" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4.5Q7 5 12 8.4Q17 5 22 4.5V18Q16.5 18 12 21Q7.5 18 2 18ZM12 8.4V21"/></svg>Brandon Huynh</a>
+    <nav aria-label="Main">
+      <a class="books-link" href="../index.html#books">Books</a>
+      <a href="../index.html#studies">Studies</a>
+      <a class="github" href="https://github.com/TheThunda01">GitHub <svg class="icon external" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <button type="button" class="search-trigger" hidden aria-haspopup="dialog" aria-controls="search-dialog"
+        aria-label="Search" aria-keyshortcuts="Control+k Meta+k"><svg class="icon search" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.3 16.3 22 22M18.5 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg><span>Search</span></button>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
-<!-- sidebar -->
-  <nav id="quarto-sidebar" aria-label="Chapters" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header">
-    <div class="sidebar-title mb-0 py-0">
-      <a href="./">APE · Data integration</a> 
-        <div class="sidebar-tools-main tools-wide">
-    <a href="./../index.html" title="All books and studies" class="quarto-navigation-tool px-1" aria-label="All books and studies"><i class="bi bi-collection"></i></a>
-    <a href="./beyond-the-bug-ape.pdf" title="Read the PDF" class="quarto-navigation-tool px-1" aria-label="Read the PDF"><i class="bi bi-file-earmark-pdf"></i></a>
-    <a href="./beyond-the-bug-ape.epub" title="Download ePub" class="quarto-navigation-tool px-1" aria-label="Download ePub"><i class="bi bi-journal"></i></a>
-</div>
-    </div>
-      </div>
-        <div class="mt-2 flex-shrink-0 align-items-center">
-        <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Search"></div>
+<div class="mobile-nav" role="region" aria-label="Reading tools"><details name="reader-menu"><summary>APE contents <svg class="icon down" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><div class="drawer"><div class="book-id">
+          <a class="binding" href="index.html">
+            <img src="cover.jpg" width="952" height="1232" alt="Beyond the Bug · APE overview">
+          </a>
+          <div><a class="volume-title" href="index.html">Data integration</a>
+            <p>APE</p><div class="formats"><a href="beyond-the-bug-ape.pdf" aria-label="APE as PDF">PDF</a><a href="beyond-the-bug-ape.epub" aria-label="APE as EPUB">EPUB</a></div></div>
         </div>
+      <nav class="chapters" aria-label="Chapters">
+        <h2>Contents</h2><ul><li><a href="index.html" title="About the guide">Overview</a></li><li class="group">Reading the data</li><li><a href="question.html" title="1. Which records reached the export?"><span>1</span> Export contents</a></li><li><a href="methods.html" title="2. Scope and methods"><span>2</span> Scope and methods</a></li><li><a href="selection.html" title="3. Reconstructing an export"><span>3</span> Reconstructing an export</a></li><li class="group">From source to release</li><li><a href="observations.html" title="4. Preserving relationships between observations"><span>4</span> Linking observations</a></li><li><a href="export.html" title="5. From source files to a reviewed export"><span>5</span> Reviewing the export</a></li><li><a href="visualization.html" aria-current="page" title="6. What a visualization can show"><span>6</span> Visualization</a></li><li><a href="release.html" title="7. Deciding who can receive a release"><span>7</span> Sharing decisions</a></li><li class="group">Evaluation</li><li><a href="evaluation.html" title="8. How to evaluate the workflow"><span>8</span> Workflow evaluation</a></li><li><a href="discussion.html" title="9. Discussion"><span>9</span> Discussion</a></li><li><a href="conclusion.html" title="10. Conclusion"><span>10</span> Conclusion</a></li><li><a href="references.html" title="References">References</a></li></ul>
+      </nav><a class="explore" href="../ile/index.html"><svg class="icon right" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 12H21M14 5l7 7-7 7"/></svg> Explore the ILE</a></div></details><details name="reader-menu"><summary>On this page <svg class="icon down" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><div class="drawer"><nav aria-label="On this page"><h2>On this page</h2><ul><li><a href="#the-limits-of-a-shared-tree">The limits of a shared tree</a></li><li><a href="#connecting-a-label-to-a-record">Connecting a label to a record</a></li><li><a href="#dates-maps-and-filters">Dates, maps, and filters</a></li><li><a href="#a-denominator-that-survives-filtering">A denominator that survives filtering</a></li></ul></nav><a class="top-link" href="#top">Back to top <svg class="icon up" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div></details></div>
+<div class="reading-grid">
+  <aside id="quarto-sidebar" class="rail" aria-label="APE navigation">
+    <div class="book-id">
+          <a class="binding" href="index.html">
+            <img src="cover.jpg" width="952" height="1232" alt="Beyond the Bug · APE overview">
+          </a>
+          <div><a class="volume-title" href="index.html">Data integration</a>
+            <p>APE</p><div class="formats"><a href="beyond-the-bug-ape.pdf" aria-label="APE as PDF">PDF</a><a href="beyond-the-bug-ape.epub" aria-label="APE as EPUB">EPUB</a></div></div>
         </div>
-    <div class="sidebar-menu-container"> 
-    <ul class="list-unstyled mt-1">
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">About the guide</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./question.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1. Which records reached the export?</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./methods.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2. Scope and methods</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./selection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3. Reconstructing an export</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./observations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4. Preserving relationships between observations</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./export.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5. From source files to a reviewed export</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./visualization.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">6. What a visualization can show</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./release.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7. Deciding who can receive a release</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./evaluation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8. How to evaluate the workflow</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./discussion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9. Discussion</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./conclusion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10. Conclusion</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">References</span></a>
-  </div>
-</li>
-    </ul>
-    </div>
-</nav>
-<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul class="collapse">
-  <li><a href="#the-limits-of-a-shared-tree" id="toc-the-limits-of-a-shared-tree" class="nav-link active" data-scroll-target="#the-limits-of-a-shared-tree">The limits of a shared tree</a></li>
-  <li><a href="#connecting-a-label-to-a-record" id="toc-connecting-a-label-to-a-record" class="nav-link" data-scroll-target="#connecting-a-label-to-a-record">Connecting a label to a record</a></li>
-  <li><a href="#dates-maps-and-filters" id="toc-dates-maps-and-filters" class="nav-link" data-scroll-target="#dates-maps-and-filters">Dates, maps, and filters</a></li>
-  <li><a href="#a-denominator-that-survives-filtering" id="toc-a-denominator-that-survives-filtering" class="nav-link" data-scroll-target="#a-denominator-that-survives-filtering">A denominator that survives filtering</a></li>
-  </ul>
-</nav>
-    </div>
-<!-- main -->
-<main class="content" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title"><span id="ch-visualization" class="quarto-section-identifier"><span class="chapter-title">6. What a visualization can show</span></span></h1>
-</div>
-
-
-
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
+      <nav class="chapters" aria-label="Chapters">
+        <h2>Contents</h2><ul><li><a href="index.html" title="About the guide">Overview</a></li><li class="group">Reading the data</li><li><a href="question.html" title="1. Which records reached the export?"><span>1</span> Export contents</a></li><li><a href="methods.html" title="2. Scope and methods"><span>2</span> Scope and methods</a></li><li><a href="selection.html" title="3. Reconstructing an export"><span>3</span> Reconstructing an export</a></li><li class="group">From source to release</li><li><a href="observations.html" title="4. Preserving relationships between observations"><span>4</span> Linking observations</a></li><li><a href="export.html" title="5. From source files to a reviewed export"><span>5</span> Reviewing the export</a></li><li><a href="visualization.html" aria-current="page" title="6. What a visualization can show"><span>6</span> Visualization</a></li><li><a href="release.html" title="7. Deciding who can receive a release"><span>7</span> Sharing decisions</a></li><li class="group">Evaluation</li><li><a href="evaluation.html" title="8. How to evaluate the workflow"><span>8</span> Workflow evaluation</a></li><li><a href="discussion.html" title="9. Discussion"><span>9</span> Discussion</a></li><li><a href="conclusion.html" title="10. Conclusion"><span>10</span> Conclusion</a></li><li><a href="references.html" title="References">References</a></li></ul>
+      </nav><a class="explore" href="../ile/index.html"><svg class="icon right" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 12H21M14 5l7 7-7 7"/></svg> Explore the ILE</a>
+  </aside>
+  <div class="column">
+    <main id="quarto-document-content" class="content" tabindex="-1">
+      <header id="title-block-header"><p class="label">APE <span>/</span> From source to release</p><h1 class="title"><span id="ch-visualization" class="quarto-section-identifier"><span class="chapter-title">6. What a visualization can show</span></span></h1></header>
 <section id="the-limits-of-a-shared-tree" class="level2">
 <h2 class="anchored" data-anchor-id="the-limits-of-a-shared-tree">The limits of a shared tree</h2>
 <p>Suppose a designer attaches two independently estimated trees to a new root so both will fit in one panel. The layout now connects the groups. No analysis has estimated the relationship represented by that new branch. A reader measuring a path across the two trees would be interpreting a design choice as evidence.</p>
 <p>The proposed alternative gives each comparison its own view, legend, and statement of scope. A shared index can help users move between views. Within each, the reviewer needs to know which organisms and records were eligible, what a tip represents, which analytical version was accepted, and what the branch lengths mean. A reference included for context must be recognizable as such and excluded from local surveillance counts. A failed analysis remains in the inventory with its status visible. Absence from the tree leaves relatedness unresolved.</p>
-<p>A comparison may raise several different epidemiological questions. A small distance can justify reviewing shared exposures under stated assumptions. In a model of outbreaks from a single food or environmental source, expected distances varied with outbreak duration and mutation rate. The model excluded person-to-person transmission (<a href="./references.html#bib-duval-2023">Duval et al., 2023</a>). Applying it to infer who infected whom in a hospital would exceed its scope. A shared gene across species raises a different question again. In a published investigation involving 19 isolates from 15 patients across seven species, investigators considered both bacterial and plasmid relationships alongside epidemiological evidence (<a href="./references.html#bib-raabe-2024">Raabe et al., 2024</a>). A matching gene name in two rows would supply only part of that evidence.</p>
+<p>A comparison may raise several different epidemiological questions. A small distance can justify reviewing shared exposures under stated assumptions. In a model of outbreaks from a single food or environmental source, expected distances varied with outbreak duration and mutation rate. The model excluded person-to-person transmission (<a id="cite-1-duval-2023" class="citation" href="references.html#bib-duval-2023">Duval et al., 2023</a>). Applying it to infer who infected whom in a hospital would exceed its scope. A shared gene across species raises a different question again. In a published investigation involving 19 isolates from 15 patients across seven species, investigators considered both bacterial and plasmid relationships alongside epidemiological evidence (<a id="cite-1-raabe-2024" class="citation" href="references.html#bib-raabe-2024">Raabe et al., 2024</a>). A matching gene name in two rows would supply only part of that evidence.</p>
 </section>
 <section id="connecting-a-label-to-a-record" class="level2">
 <h2 class="anchored" data-anchor-id="connecting-a-label-to-a-record">Connecting a label to a record</h2>
 <p>The proposed review starts with the original labels of the accepted analysis. Every displayed tip should resolve to the intended analytical record. In the other direction, every eligible record absent from the view needs an explanation. Background references, unresolved identifiers, failed analyses, and deliberately omitted observations require distinct explanations. If two source labels become identical after a change in formatting, their identity remains unresolved until a reviewer can distinguish them.</p>
-<p>This distinction protects the interpretation of a linked display. Selecting a tip in Microreact can bring its associated time, place, and other information into view (<a href="./references.html#bib-argimon-2016">Argimón et al., 2016</a>). A false match can therefore create agreement across several panels at once. Seeing a consistent date, map point, and organism after a selection offers little reassurance if all three came from the same incorrectly linked row.</p>
+<p>This distinction protects the interpretation of a linked display. Selecting a tip in Microreact can bring its associated time, place, and other information into view (<a id="cite-1-argimon-2016" class="citation" href="references.html#bib-argimon-2016">Argimón et al., 2016</a>). A false match can therefore create agreement across several panels at once. Seeing a consistent date, map point, and organism after a selection offers little reassurance if all three came from the same incorrectly linked row.</p>
 </section>
 <section id="dates-maps-and-filters" class="level2">
 <h2 class="anchored" data-anchor-id="dates-maps-and-filters">Dates, maps, and filters</h2>
 <p>A collection date marks a sampling event. A notification date marks when information reached a recipient. A switch between them can alter the apparent pace of an investigation. A timeline should identify the event it uses and account for records that lack a usable date. If only the month is known, the display needs to reflect that uncertainty.</p>
-<p>Likewise, assigning a point from a ZIP lookup does not establish a residence, facility visit, or place of acquisition. The Census Bureau describes ZIP Code Tabulation Areas as generalized geographic representations. Some represent ZIP codes used only for post office boxes, and some valid ZIP codes have no corresponding area (<a href="./references.html#bib-uscensusbureau-2023">U.S. Census Bureau, 2023</a>). If a lookup fails, check the code, reference file, and geographic vintage before assigning a cause.</p>
-<p>Each panel should identify its unit, eligible records, filters, and definitions of time and place. A custom chart should respond predictably to changes in eligibility (<a href="./references.html#bib-cgps-ndb">Centre for Genomic Pathogen Surveillance, n.d.-b</a>; <a href="./references.html#bib-vegalite-nd">Vega-Lite, n.d.</a>). An empty group needs a different label from a group with no detections.</p>
+<p>Likewise, assigning a point from a ZIP lookup does not establish a residence, facility visit, or place of acquisition. The Census Bureau describes ZIP Code Tabulation Areas as generalized geographic representations. Some represent ZIP codes used only for post office boxes, and some valid ZIP codes have no corresponding area (<a id="cite-1-uscensusbureau-2023" class="citation" href="references.html#bib-uscensusbureau-2023">U.S. Census Bureau, 2023</a>). If a lookup fails, check the code, reference file, and geographic vintage before assigning a cause.</p>
+<p>Each panel should identify its unit, eligible records, filters, and definitions of time and place. A custom chart should respond predictably to changes in eligibility (<a id="cite-1-cgps-ndb" class="citation" href="references.html#bib-cgps-ndb">Centre for Genomic Pathogen Surveillance, n.d.-b</a>; <a id="cite-1-vegalite-nd" class="citation" href="references.html#bib-vegalite-nd">Vega-Lite, n.d.</a>). An empty group needs a different label from a group with no detections.</p>
 </section>
 <section id="a-denominator-that-survives-filtering" class="level2">
 <h2 class="anchored" data-anchor-id="a-denominator-that-survives-filtering">A denominator that survives filtering</h2>
 <p><a href="#diagram-targets">Figure 3</a> illustrates the issue with six invented isolates, independent of the example in <a href="./observations.html#diagram-join">Figure 2</a>. Four have interpretable results for both targets. Two have both targets detected, one has KPC alone, and one has NDM alone. Of the two others, one was untested and the other has a pending result.</p>
 <div id="diagram-targets" class="book-exhibit">
 <p><strong>Figure 3. Two overlapping findings in a six-isolate example</strong></p>
-<p><a href="figures/targets.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="figures/targets.svg" class="img-fluid" style="width:100.0%" alt="Isolates 1 and 2 have both targets. Isolate 3 has KPC only and 4 has NDM only. Isolate 5 was untested. Isolate 6 is pending."></a></p>
-<p><em>Note.</em> Original synthetic illustration. KPC denotes <em>Klebsiella pneumoniae</em> carbapenemase and NDM denotes New Delhi metallo-β-lactamase (<a href="./references.html#bib-cdc-2026">Centers for Disease Control and Prevention, 2026</a>). The same two isolates contribute to both detection counts. The untested and pending records remain visible outside the denominator.</p>
+<p><a href="figures/targets.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="figures/targets.svg" class="img-fluid" style="width:100.0%" alt="Isolates 1 and 2 have both targets. Isolate 3 has KPC only and 4 has NDM only. Isolate 5 was untested. Isolate 6 is pending."><span class="magnify"><svg class="icon zoom" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.3 16.3 22 22M18.5 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0M6.5 10.5h8M10.5 6.5v8"/></svg> Enlarge figure</span></a></p>
+<p><em>Note.</em> Original synthetic illustration. KPC denotes <em>Klebsiella pneumoniae</em> carbapenemase and NDM denotes New Delhi metallo-β-lactamase (<a id="cite-1-cdc-2026" class="citation" href="references.html#bib-cdc-2026">Centers for Disease Control and Prevention, 2026</a>). The same two isolates contribute to both detection counts. The untested and pending records remain visible outside the denominator.</p>
 </div>
 <p>Each target appears in three of the four interpretable isolates, or 75%. The percentages add to 150% because the categories overlap. Dividing by six would answer a different question about documented findings among all records. When targets have different testing coverage, the calculation requires a separate eligible denominator for each. An author can make this distinction visible by printing the fraction beside the percentage.</p>
 <p>Filter the example to isolates 3 and 4. Each target now appears in one of the two interpretable isolates. If the view contains only isolates 5 and 6, neither target has an eligible result. Display “No interpretable results” for that view. Reporting 0% would imply that a test answered the question.</p>
-<p>A reader should also be able to recover the result without relying on color or hovering over a mark. A short text explanation and a table of values support that reading. Keyboard access, contrast, and the behavior of interactive controls still require evaluation in the environment in which people use the display (<a href="./references.html#bib-worldwidewebconsortium-2024">World Wide Web Consortium, 2024</a>).</p>
+<p>A reader should also be able to recover the result without relying on color or hovering over a mark. A short text explanation and a table of values support that reading. Keyboard access, contrast, and the behavior of interactive controls still require evaluation in the environment in which people use the display (<a id="cite-1-worldwidewebconsortium-2024" class="citation" href="references.html#bib-worldwidewebconsortium-2024">World Wide Web Consortium, 2024</a>).</p>
 
 
 </section>
-
-</main> <!-- /main -->
-<script id="quarto-html-after-body" type="application/javascript">
-  window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
-      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
-      var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/thethunda01\.github\.io\/beyond-the-bug\/ape\/");
-      var isInternal = (href) => {
-          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
-      }
-      // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
-      for (var i=0; i<links.length; i++) {
-        const link = links[i];
-        if (!isInternal(link.href)) {
-          // undo the damage that might have been done by quarto-nav.js in the case of
-          // links that we want to consider external
-          if (link.dataset.originalHref !== undefined) {
-            link.href = link.dataset.originalHref;
-          }
-        }
-      }
-    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-      const config = {
-        allowHTML: true,
-        maxWidth: 500,
-        delay: 100,
-        arrow: false,
-        appendTo: function(el) {
-            return el.parentElement;
-        },
-        interactive: true,
-        interactiveBorder: 10,
-        theme: 'quarto',
-        placement: 'bottom-start',
-      };
-      if (contentFn) {
-        config.content = contentFn;
-      }
-      if (onTriggerFn) {
-        config.onTrigger = onTriggerFn;
-      }
-      if (onUntriggerFn) {
-        config.onUntrigger = onUntriggerFn;
-      }
-      window.tippy(el, config); 
-    }
-    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-    for (var i=0; i<noterefs.length; i++) {
-      const ref = noterefs[i];
-      tippyHover(ref, function() {
-        // use id or data attribute instead here
-        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-        try { href = new URL(href).hash; } catch {}
-        const id = href.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note) {
-          return note.innerHTML;
-        } else {
-          return "";
-        }
-      });
-    }
-    const xrefs = window.document.querySelectorAll('a.quarto-xref');
-    const processXRef = (id, note) => {
-      // Strip column container classes
-      const stripColumnClz = (el) => {
-        el.classList.remove("page-full", "page-columns");
-        if (el.children) {
-          for (const child of el.children) {
-            stripColumnClz(child);
-          }
-        }
-      }
-      stripColumnClz(note)
-      if (id === null || id.startsWith('sec-')) {
-        // Special case sections, only their first couple elements
-        const container = document.createElement("div");
-        if (note.children && note.children.length > 2) {
-          container.appendChild(note.children[0].cloneNode(true));
-          for (let i = 1; i < note.children.length; i++) {
-            const child = note.children[i];
-            if (child.tagName === "P" && child.innerText === "") {
-              continue;
-            } else {
-              container.appendChild(child.cloneNode(true));
-              break;
-            }
-          }
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(container);
-          }
-          return container.innerHTML
-        } else {
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(note);
-          }
-          return note.innerHTML;
-        }
-      } else {
-        // Remove any anchor links if they are present
-        const anchorLink = note.querySelector('a.anchorjs-link');
-        if (anchorLink) {
-          anchorLink.remove();
-        }
-        if (window.Quarto?.typesetMath) {
-          window.Quarto.typesetMath(note);
-        }
-        if (note.classList.contains("callout")) {
-          return note.outerHTML;
-        } else {
-          return note.innerHTML;
-        }
-      }
-    }
-    for (var i=0; i<xrefs.length; i++) {
-      const xref = xrefs[i];
-      tippyHover(xref, undefined, function(instance) {
-        instance.disable();
-        let url = xref.getAttribute('href');
-        let hash = undefined; 
-        if (url.startsWith('#')) {
-          hash = url;
-        } else {
-          try { hash = new URL(url).hash; } catch {}
-        }
-        if (hash) {
-          const id = hash.replace(/^#\/?/, "");
-          const note = window.document.getElementById(id);
-          if (note !== null) {
-            try {
-              const html = processXRef(id, note.cloneNode(true));
-              instance.setContent(html);
-            } finally {
-              instance.enable();
-              instance.show();
-            }
-          } else {
-            // See if we can fetch this
-            fetch(url.split('#')[0])
-            .then(res => res.text())
-            .then(html => {
-              const parser = new DOMParser();
-              const htmlDoc = parser.parseFromString(html, "text/html");
-              const note = htmlDoc.getElementById(id);
-              if (note !== null) {
-                const html = processXRef(id, note);
-                instance.setContent(html);
-              } 
-            }).finally(() => {
-              instance.enable();
-              instance.show();
-            });
-          }
-        } else {
-          // See if we can fetch a full url (with no hash to target)
-          // This is a special case and we should probably do some content thinning / targeting
-          fetch(url)
-          .then(res => res.text())
-          .then(html => {
-            const parser = new DOMParser();
-            const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.querySelector('main.content');
-            if (note !== null) {
-              // This should only happen for chapter cross references
-              // (since there is no id in the URL)
-              // remove the first header
-              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-                note.children[0].remove();
-              }
-              const html = processXRef(null, note);
-              instance.setContent(html);
-            } 
-          }).finally(() => {
-            instance.enable();
-            instance.show();
-          });
-        }
-      }, function(instance) {
-      });
-    }
-        let selectedAnnoteEl;
-        const selectorForAnnotation = ( cell, annotation) => {
-          let cellAttr = 'data-code-cell="' + cell + '"';
-          let lineAttr = 'data-code-annotation="' +  annotation + '"';
-          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-          return selector;
-        }
-        const selectCodeLines = (annoteEl) => {
-          const doc = window.document;
-          const targetCell = annoteEl.getAttribute("data-target-cell");
-          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-          const lineIds = lines.map((line) => {
-            return targetCell + "-" + line;
-          })
-          let top = null;
-          let height = null;
-          let parent = null;
-          if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
-            }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
-            }
-            selectedAnnoteEl = annoteEl;
-          }
-        };
-        const unselectCodeLines = () => {
-          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-          elementsIds.forEach((elId) => {
-            const div = window.document.getElementById(elId);
-            if (div) {
-              div.remove();
-            }
-          });
-          selectedAnnoteEl = undefined;
-        };
-          // Handle positioning of the toggle
-      window.addEventListener(
-        "resize",
-        throttle(() => {
-          elRect = undefined;
-          if (selectedAnnoteEl) {
-            selectCodeLines(selectedAnnoteEl);
-          }
-        }, 10)
-      );
-      function throttle(fn, ms) {
-      let throttle = false;
-      let timer;
-        return (...args) => {
-          if(!throttle) { // first call gets through
-              fn.apply(this, args);
-              throttle = true;
-          } else { // all the others get throttled
-              if(timer) clearTimeout(timer); // cancel #2
-              timer = setTimeout(() => {
-                fn.apply(this, args);
-                timer = throttle = false;
-              }, ms);
-          }
-        };
-      }
-        // Attach click handler to the DT
-        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-        for (const annoteDlNode of annoteDls) {
-          annoteDlNode.addEventListener('click', (event) => {
-            const clickedEl = event.target;
-            if (clickedEl !== selectedAnnoteEl) {
-              unselectCodeLines();
-              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-              if (activeEl) {
-                activeEl.classList.remove('code-annotation-active');
-              }
-              selectCodeLines(clickedEl);
-              clickedEl.classList.add('code-annotation-active');
-            } else {
-              // Unselect the line
-              unselectCodeLines();
-              clickedEl.classList.remove('code-annotation-active');
-            }
-          });
-        }
-    const findCites = (el) => {
-      const parentEl = el.parentElement;
-      if (parentEl) {
-        const cites = parentEl.dataset.cites;
-        if (cites) {
-          return {
-            el,
-            cites: cites.split(' ')
-          };
-        } else {
-          return findCites(el.parentElement)
-        }
-      } else {
-        return undefined;
-      }
-    };
-    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-    for (var i=0; i<bibliorefs.length; i++) {
-      const ref = bibliorefs[i];
-      const citeInfo = findCites(ref);
-      if (citeInfo) {
-        tippyHover(citeInfo.el, function() {
-          var popup = window.document.createElement('div');
-          citeInfo.cites.forEach(function(cite) {
-            var citeDiv = window.document.createElement('div');
-            citeDiv.classList.add('hanging-indent');
-            citeDiv.classList.add('csl-entry');
-            var biblioDiv = window.document.getElementById('ref-' + cite);
-            if (biblioDiv) {
-              citeDiv.innerHTML = biblioDiv.innerHTML;
-            }
-            popup.appendChild(citeDiv);
-          });
-          return popup.innerHTML;
-        });
-      }
-    }
-  });
-  </script>
-<nav class="page-navigation" aria-label="Previous and next chapter">
-  <div class="nav-page nav-page-previous">
-      <a href="./export.html" class="pagination-link" aria-label="5. From source files to a reviewed export">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">5. From source files to a reviewed export</span></span>
-      </a>          
+    </main>
+    <nav class="pagination" aria-label="Previous and next chapter"><a href="export.html" rel="prev"><span><svg class="icon left" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.2 12H3m7-7-7 7 7 7"/></svg> Previous</span>5. From source files to a reviewed export</a><a href="release.html" rel="next"><span>Next <svg class="icon right" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 12H21M14 5l7 7-7 7"/></svg></span>7. Deciding who can receive a release</a></nav>
   </div>
-  <div class="nav-page nav-page-next">
-      <a href="./release.html" class="pagination-link" aria-label="7. Deciding who can receive a release">
-        <span class="nav-page-text"><span class="chapter-title">7. Deciding who can receive a release</span></span> <i class="bi bi-arrow-right-short"></i>
-      </a>
-  </div>
-</nav>
-</div> <!-- /content -->
-<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
-(function() {
-  let previousOnload = window.onload;
-  window.onload = () => {
-    if (previousOnload) {
-      previousOnload();
-    }
-    lightboxQuarto.on('slide_before_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      const href = trigger.getAttribute('href');
-      if (href !== null) {
-        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
-        if (imgEl !== null) {
-          const srcAttr = imgEl.getAttribute("src");
-          if (srcAttr && srcAttr.startsWith("data:")) {
-            slideConfig.href = srcAttr;
-          }
-        }
-      } 
-    });
-  
-    lightboxQuarto.on('slide_after_load', (data) => {
-      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(slideNode);
-      }
-    });
-  
-  };
-  
-})();
-          </script>
-
-
-
-
-</body></html>
+  <aside class="section-links" id="TOC" aria-label="Section navigation"><nav aria-label="On this page"><h2>On this page</h2><ul><li><a href="#the-limits-of-a-shared-tree">The limits of a shared tree</a></li><li><a href="#connecting-a-label-to-a-record">Connecting a label to a record</a></li><li><a href="#dates-maps-and-filters">Dates, maps, and filters</a></li><li><a href="#a-denominator-that-survives-filtering">A denominator that survives filtering</a></li></ul></nav><a class="top-link" href="#top">Back to top <svg class="icon up" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></aside>
+</div>
+<footer class="site-footer"><div class="bar">
+  <a href="https://github.com/TheThunda01">Brandon Huynh</a><a class="top-link" href="#top">Back to top <svg class="icon up" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+</div></footer>
+<dialog id="search-dialog" aria-labelledby="search-title">
+  <div class="dialog-header"><h2 id="search-title">Search books and studies</h2>
+    <button type="button" class="dismiss" aria-label="Close search"><svg class="icon close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <label class="search-field"><svg class="icon search" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.3 16.3 22 22M18.5 10.5a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg>
+    <input id="query" type="search" autocomplete="off" aria-label="Search books and studies"
+      placeholder="Search for a chapter, topic or author" maxlength="150" autofocus>
+  </label>
+  <p role="status" id="search-status"></p>
+  <ol id="results"></ol>
+</dialog>
+<dialog id="zoom-dialog" aria-labelledby="zoom-title">
+  <div class="dialog-header"><h2 id="zoom-title">Figure</h2>
+    <button type="button" id="enlarge">Zoom in</button>
+    <button type="button" class="dismiss" aria-label="Close figure" autofocus><svg class="icon close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <div class="full-figure"></div>
+</dialog>
+</body>
+</html>
