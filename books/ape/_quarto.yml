@@ -14,19 +14,6 @@ book:
   description: "An applied guide to selecting, linking and displaying antimicrobial resistance observations, with synthetic examples by Brandon Huynh."
   output-file: "beyond-the-bug-ape"
   site-url: "https://thethunda01.github.io/beyond-the-bug/ape/"
-  downloads: [epub]
-  search: true
-  page-navigation: true
-  sidebar:
-    title: "APE · Data integration"
-    collapse-level: 2
-    tools:
-      - icon: collection
-        text: "All books and studies"
-        href: "../index.html"
-      - icon: file-earmark-pdf
-        text: "Read the PDF"
-        href: "beyond-the-bug-ape.pdf"
   chapters:
     - index.qmd
     - question.qmd
@@ -51,7 +38,6 @@ format:
     theme: cosmo
     toc: true
     toc-depth: 2
-    css: reader.css
     toc-title: "On this page"
     anchor-sections: true
     lightbox: true
@@ -63,7 +49,7 @@ format:
     toc-depth: 1
     css: epub.css
     epub-title-page: true
-    epub-cover-image: cover.png
+    epub-cover-image: cover.jpg
     epub-metadata: catalog.xml
   typst:
     toc: true

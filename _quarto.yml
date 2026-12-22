@@ -1,6 +1,8 @@
 project:
   type: book
   resources:
+    - data/glass-participation.csv
+    - figures/glass-participation.svg
     - scripts/overlap.js
     - scripts/panel-data.js
     - scripts/panel.js
@@ -17,14 +19,6 @@ book:
   title: "Beyond the Bug"
   subtitle: "Reading antimicrobial resistance surveillance"
   description: "Two books by Brandon Huynh on interpreting antimicrobial resistance data, with worked examples, teaching datasets and interactive studies."
-  sidebar:
-    tools:
-      - icon: collection
-        text: "Books and studies"
-        href: index.qmd
-      - icon: github
-        text: "Source files on GitHub"
-        href: https://github.com/TheThunda01/beyond-the-bug
   chapters:
     - index.qmd
     - chapters/reporting.md
@@ -34,5 +28,4 @@ format:
   html:
     theme: cosmo
     lang: en
-    css: styles.css
     toc-title: "On this page"

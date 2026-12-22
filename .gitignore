@@ -7,7 +7,6 @@ __pycache__/
 
 /books/*/_book/
 /books/*/.quarto/
-/books/*/reader.css
 /books/*/epub.css
 /books/*/index.typ
 /books/*/cover.png

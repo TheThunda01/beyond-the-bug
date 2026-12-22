@@ -4,6 +4,11 @@ Brandon Huynh · Antimicrobial resistance surveillance
 
 [Open the library](https://thethunda01.github.io/beyond-the-bug/) · [Try the interactive studies](https://thethunda01.github.io/beyond-the-bug/#studies) · [Build the books](#build-the-books)
 
+<p align="center">
+  <a href="https://thethunda01.github.io/beyond-the-bug/ape/"><img src="books/ape/cover.jpg" width="36%" alt="Read Beyond the Bug — Applied Practice Experience (APE) on data integration"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://thethunda01.github.io/beyond-the-bug/ile/"><img src="books/ile/cover.jpg" width="36%" alt="Read Beyond the Bug — Integrative Learning Experience (ILE) on genomic epidemiology"></a>
+</p>
+
 ## Applied Practice Experience
 
 ### A Reproducible Framework for Antimicrobial Resistance Data Integration and Genomic Visualization
@@ -48,9 +53,17 @@ The [World Health Organization (WHO)](https://www.who.int/news/item/13-10-2025-w
 
 ## Build the books
 
-Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). The workflow uses Quarto 1.9.37, including its bundled Typst compiler. No additional Python packages are required. From the repository root run `quarto render`. It builds the companion chapters and then the two [standalone books](books). Each has its own contents, search, references, PDF, and EPUB.
+Install Python 3.9 or later and [Quarto](https://quarto.org/docs/get-started/). The workflow uses Quarto 1.9.37, including its bundled Typst compiler. No additional Python packages are required. From the repository root run `quarto render`. It builds the companion chapters and then the two [standalone books](books). Each book has its own contents, references, PDF, and EPUB. Library search spans both books and the studies.
 
-Open `_book/index.html` to start reading. To use search locally, serve the output with `python3 -m http.server --bind 127.0.0.1 --directory _book` and open the local library at `http://127.0.0.1:8000/`. The individual projects can also be built by running `quarto render` inside `books/ape` or `books/ile`. The link to the library requires the full site.
+Open `_book/index.html` to start reading. Select **Search** or press `Ctrl+K` (on a Mac, `⌘K`) to find a topic, figure or author. The index loads on demand and works from a local copy. Use **Contents** on narrow screens to switch chapters. A source in either bibliography links back to every passage citing it.
+
+To build just one volume, run `quarto render` inside `books/ape` or `books/ile`. This also builds a local search index limited to that volume. Its library links open the published site.
+
+### Cover and type
+
+Both covers use the [same Typst template](books/layout.typ) as the PDFs. The JPEG displayed here is also the cover inside the corresponding EPUB. After changing a subtitle, cover layout or illustration, run `python3 ../../scripts/edition_styles.py --refresh-cover` from each affected volume directory with [ImageMagick](https://imagemagick.org/) installed. Commit the updated `cover.jpg` alongside its sources. The render checks that the JPEG matches the current cover inputs.
+
+The website serves [Source Serif 4](https://github.com/adobe-fonts/source-serif) locally. The [font license](web/fonts/OFL.txt) accompanies the roman and italic files.
 
 ### Check the books
 

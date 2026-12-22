@@ -1,11 +1,5 @@
 # About the guide {.unnumbered}
 
-::: {.content-visible when-format="html" unless-format="epub"}
-::: {.edition-links}
-[All books](../index.html) [PDF](beyond-the-bug-ape.pdf){download="beyond-the-bug-ape.pdf"} [EPUB](beyond-the-bug-ape.epub){download="beyond-the-bug-ape.epub"}
-:::
-:::
-
 **Applied Practice Experience (APE)**\
 Original capstone, December 2025. Public teaching edition, December 2026.
 
